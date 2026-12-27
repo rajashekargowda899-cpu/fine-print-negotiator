@@ -1,4 +1,5 @@
 import os
+import time
 import base64
 import streamlit as st
 from sarvamai import SarvamAI
@@ -11,39 +12,88 @@ with open(".env", encoding="utf-8-sig") as f:
 
 client = SarvamAI(api_subscription_key=os.environ["SARVAM_API_KEY"])
 
-st.title("Rental Clause Checker")
-st.write("Paste one clause from a rental agreement to check its risk. "
-         "This is practice help, not legal advice.")
-clause = st.text_area("Clause", placeholder="e.g. The deposit is non-refundable.")
+def ask(prompt):
+    r = client.chat.completions(
+        model="sarvam-105b", reasoning_effort=None,
+        messages=[{"role": "user", "content": prompt}])
+    return r.choices[0].message.content
 
-if st.button("Check clause"):
-    if not clause.strip():
-        st.warning("Please paste a clause first.")
-    else:
-        with st.spinner("Checking..."):
-            r = client.chat.completions(
-                model="sarvam-105b",
-                reasoning_effort=None,
-                messages=[{"role": "user", "content":
-                    "Rate this rental clause's risk for a tenant and give one "
-                    "negotiation line. Do not cite laws. Under 60 words: " + clause}],
-            )
-            answer = r.choices[0].message.content
-            t = client.text.translate(
-                input=answer[:900],
-                source_language_code="en-IN",
-                target_language_code="kn-IN",
-            )
-        st.subheader("English")
-        st.write(answer)
-        st.subheader("ಕನ್ನಡ")
-        st.write(t.translated_text)
+def kannada(text):
+    t = None
+    for model in ["sarvam-translate:v1", "mayura:v1", "sarvam-translate:v1"]:
+        try:
+            out = client.text.translate(
+                input=text[:900], source_language_code="en-IN",
+                target_language_code="kn-IN", model=model).translated_text
+            if any("\u0c00" <= ch <= "\u0c7f" for ch in out):
+                raise ValueError("Telugu letters in output")
+            t = out
+            break
+        except Exception as e:
+            print("Translate error:", model, e)
+            time.sleep(2)
+    if t is None:
+        return "Kannada is unavailable right now.", None
+    try:
+        s = client.text_to_speech.convert(
+            text=t[:2000], language_code="kn-IN",
+            model="bulbul:v3", speaker="shubh")
+        return t, base64.b64decode(s.audios[0])
+    except Exception as e:
+        print("Audio error:", e)
+        return t, None
 
-        with st.spinner("Creating audio..."):
-            speech = client.text_to_speech.convert(
-                text=t.translated_text[:2000],
-                language_code="kn-IN",
-                model="bulbul:v3",
-                speaker="shubh",
-            )
-        st.audio(base64.b64decode(speech.audios[0]), format="audio/wav")
+def show(m):
+    with st.chat_message(m["role"]):
+        st.write(m["en"])
+        if m.get("kn"):
+            st.write(m["kn"])
+        if m.get("audio"):
+            st.audio(m["audio"], format="audio/wav")
+        if m.get("coach"):
+            st.info("Coach: " + m["coach"])
+
+st.title("Rental Clause Coach")
+state = st.session_state
+if st.button("Start over"):
+    state.clear()
+state.setdefault("chat", [])
+state.setdefault("clause", None)
+
+with st.chat_message("assistant"):
+    st.write("Paste one clause from your rental agreement, for example: "
+             "*The deposit is non-refundable.* I'll check it, then you can "
+             "practise negotiating. This is not legal advice.")
+for m in state.chat:
+    show(m)
+
+msg = st.chat_input("Type here")
+if msg:
+    user = {"role": "user", "en": msg}
+    show(user)
+    coach = None
+    with st.spinner("Thinking..."):
+        if state.clause is None:
+            en = ask("Rate this rental clause's risk for a tenant and give one "
+                     "negotiation line. Do not cite laws. Under 60 words: " + msg)
+            en += "\n\nNow tell your landlord what you want changed."
+            state.clause = msg
+        else:
+            history = "\n".join(
+                ("Tenant: " if m["role"] == "user" else "Landlord: ") + m["en"]
+                for m in state.chat[2:])
+            en = ask(
+                f"You play a firm but reasonable landlord. Clause: {state.clause}\n"
+                f"Chat so far:\n{history}\nTenant says: {msg}\n"
+                "Reply as the landlord in under 40 words. Give only the reply.")
+            coach = ask(
+                f"You coach a TENANT negotiating this clause: {state.clause}\n"
+                f"Tenant said: {msg}\n"
+                "Say one thing the tenant did well, if anything, then give one "
+                "stronger line that protects the tenant. No score. "
+                "Do not cite laws. Under 50 words.")
+        kn, audio = kannada(en)
+    reply = {"role": "assistant", "en": en, "kn": kn,
+             "audio": audio, "coach": coach}
+    show(reply)
+    state.chat += [user, reply]
