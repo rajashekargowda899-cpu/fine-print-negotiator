@@ -68,6 +68,19 @@ for m in state.chat:
     show(m)
 
 msg = st.chat_input("Type here")
+
+if state.clause:
+    mic = st.audio_input("Or speak your reply (under 30 seconds)",
+                         key=f"mic{len(state.chat)}")
+    if mic and not msg:
+        try:
+            msg = client.speech_to_text.transcribe(
+                file=("reply.wav", mic.getvalue(), "audio/wav"),
+                model="saaras:v3", mode="translate").transcript
+        except Exception as e:
+            st.warning("Couldn't process the audio. Try again or type.")
+            print("Speech error:", e)
+
 if msg:
     user = {"role": "user", "en": msg}
     show(user)
@@ -75,7 +88,8 @@ if msg:
     with st.spinner("Thinking..."):
         if state.clause is None:
             en = ask("Rate this rental clause's risk for a tenant and give one "
-                     "negotiation line. Do not cite laws. Under 60 words: " + msg)
+                     "negotiation line. Do not cite laws. Never accept the "
+                     "unfair term. Write in English only. Under 60 words: " + msg)
             en += "\n\nNow tell your landlord what you want changed."
             state.clause = msg
         else:
@@ -85,7 +99,8 @@ if msg:
             en = ask(
                 f"You play a firm but reasonable landlord. Clause: {state.clause}\n"
                 f"Chat so far:\n{history}\nTenant says: {msg}\n"
-                "Reply as the landlord in under 40 words. Give only the reply.")
+                "Reply as the landlord in under 40 words. "
+                "Write in English only. Give only the reply.")
             coach = ask(
                 f"You coach a TENANT negotiating this clause: {state.clause}\n"
                 f"Tenant said: {msg}\n"
@@ -93,7 +108,6 @@ if msg:
                 "stronger line that protects the tenant. No score. "
                 "Do not cite laws. Under 50 words.")
         kn, audio = kannada(en)
-    reply = {"role": "assistant", "en": en, "kn": kn,
-             "audio": audio, "coach": coach}
-    show(reply)
-    state.chat += [user, reply]
+    state.chat += [user, {"role": "assistant", "en": en, "kn": kn,
+                          "audio": audio, "coach": coach}]
+    st.rerun()
