@@ -3,6 +3,7 @@ import time
 import base64
 import streamlit as st
 from sarvamai import SarvamAI
+from pypdf import PdfReader
 
 with open(".env", encoding="utf-8-sig") as f:
     for line in f:
@@ -64,6 +65,20 @@ with st.chat_message("assistant"):
     st.write("Paste one clause from your rental agreement, for example: "
              "*The deposit is non-refundable.* I'll check it, then you can "
              "practise negotiating. This is not legal advice.")
+pdf = st.file_uploader("Or upload an agreement (PDF)", type="pdf")
+if pdf and st.button("Scan agreement"):
+    text = "\n".join(p.extract_text() or "" for p in PdfReader(pdf).pages)
+    if not text.strip():
+        st.warning("No text found. Scanned or photo PDFs won't work.")
+    else:
+        with st.spinner("Scanning..."):
+            state.scan = ask(
+                "List up to 5 clauses in this rental agreement that are risky "
+                "for the tenant, riskiest first. Quote each exactly and give a "
+                "one-line reason. Do not cite laws.\n\n" + text[:8000])
+if state.get("scan"):
+    st.markdown(state.scan)
+    st.info("Copy one clause into the chat box to practise.")
 for m in state.chat:
     show(m)
 
