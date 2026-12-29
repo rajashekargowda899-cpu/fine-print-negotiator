@@ -19,14 +19,14 @@ def ask(prompt):
         messages=[{"role": "user", "content": prompt}])
     return r.choices[0].message.content
 
-def kannada(text):
+def kannada(text, code):
     t = None
     for model in ["sarvam-translate:v1", "mayura:v1", "sarvam-translate:v1"]:
         try:
             out = client.text.translate(
                 input=text[:900], source_language_code="en-IN",
-                target_language_code="kn-IN", model=model).translated_text
-            if any("\u0c00" <= ch <= "\u0c7f" for ch in out):
+                target_language_code=code, model=model).translated_text
+            if code == "kn-IN" and any("\u0c00" <= ch <= "\u0c7f" for ch in out):
                 raise ValueError("Telugu letters in output")
             t = out
             break
@@ -34,11 +34,11 @@ def kannada(text):
             print("Translate error:", model, e)
             time.sleep(2)
     if t is None:
-        return "Kannada is unavailable right now.", None
+        return "Translation is unavailable right now.", None
     for attempt in range(3):
         try:
             s = client.text_to_speech.convert(
-                text=t[:2000], language_code="kn-IN",
+                text=t[:2000], language_code=code,
                 model="bulbul:v3", speaker="shubh")
             return t, base64.b64decode(s.audios[0])
         except Exception as e:
@@ -62,6 +62,8 @@ if st.button("Start over"):
     state.clear()
 state.setdefault("chat", [])
 state.setdefault("clause", None)
+LANGS = {"Kannada": "kn-IN", "Hindi": "hi-IN", "Tamil": "ta-IN", "Telugu": "te-IN"}
+lang = st.selectbox("Reply language", list(LANGS))
 
 with st.chat_message("assistant"):
     st.write("Paste one clause from your rental agreement, for example: "
@@ -124,7 +126,7 @@ if msg:
                 "Say one thing the tenant did well, if anything, then give one "
                 "stronger line that protects the tenant. No score. "
                 "Do not cite laws. Under 50 words.")
-        kn, audio = kannada(en)
+        kn, audio = kannada(en, LANGS[lang])
     state.chat += [user, {"role": "assistant", "en": en, "kn": kn,
                           "audio": audio, "coach": coach}]
     st.rerun()
