@@ -1,4 +1,7 @@
 # Rental Clause Coach
+
+Live app: https://rental-clause-coach.streamlit.app
+
 Check a rental agreement clause for risk, hear the advice in Kannada, Hindi, Tamil or Telugu,
 and practise negotiating with an AI landlord. Not legal advice.
 
@@ -19,3 +22,4 @@ and practise negotiating with an AI landlord. Not legal advice.
    ```
    python -m streamlit run ui.py
    ```
+
