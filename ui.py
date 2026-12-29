@@ -35,14 +35,16 @@ def kannada(text):
             time.sleep(2)
     if t is None:
         return "Kannada is unavailable right now.", None
-    try:
-        s = client.text_to_speech.convert(
-            text=t[:2000], language_code="kn-IN",
-            model="bulbul:v3", speaker="shubh")
-        return t, base64.b64decode(s.audios[0])
-    except Exception as e:
-        print("Audio error:", e)
-        return t, None
+    for attempt in range(3):
+        try:
+            s = client.text_to_speech.convert(
+                text=t[:2000], language_code="kn-IN",
+                model="bulbul:v3", speaker="shubh")
+            return t, base64.b64decode(s.audios[0])
+        except Exception as e:
+            print("Audio error:", e)
+            time.sleep(2)
+    return t, None
 
 def show(m):
     with st.chat_message(m["role"]):
