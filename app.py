@@ -7,7 +7,7 @@ with open(".env", encoding="utf-8-sig") as f:
             k, v = line.strip().split("=", 1)
             os.environ.setdefault(k, v)
 
-client = SarvamAI(api_subscription_key=os.environ["SARVAM_API_KEY"])
+client = SarvamAI(api_subscription_key=os.environ["sk_mzxtsa5s_E4mv2eVdjwfXrP1ObZ81blKq"])
 
 clauses = [
     "The deposit is non-refundable.",
