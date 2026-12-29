@@ -6,6 +6,8 @@ and practise negotiating with an AI landlord. Not legal advice.
 - Sarvam 105B: risk check, landlord and coach
 - Sarvam Translate (Mayura as fallback): English to Kannada
 - Bulbul v3: Kannada speech
+- Saaras v3: voice replies in your language
+- Upload an agreement PDF to find risky clauses (Sarvam 105B)
 
 ## Run
 1. Install the packages:
