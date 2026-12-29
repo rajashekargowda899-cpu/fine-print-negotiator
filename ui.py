@@ -5,7 +5,7 @@ import streamlit as st
 from sarvamai import SarvamAI
 from pypdf import PdfReader
 
-with open(".env", encoding="utf-8-sig") as f:
+with open(".env" if os.path.exists(".env") else os.devnull, encoding="utf-8-sig") as f:
     for line in f:
         if "=" in line:
             k, v = line.strip().split("=", 1)
