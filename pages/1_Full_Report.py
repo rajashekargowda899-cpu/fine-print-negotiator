@@ -38,22 +38,31 @@ def check(part):
     return [x for x in items if isinstance(x, dict)]
 
 def missing(text):
+    topics = ["deposit refund deadline", "allowed deductions",
+              "repair responsibility", "notice period",
+              "rent increase limit", "landlord entry notice"]
     answer = ask(
-        "Read the rental agreement below. For each topic, decide whether "
-        "the agreement covers it, even if the term is unfair. Topics: "
-        "deposit refund deadline, allowed deductions, repair responsibility, "
-        "notice period, rent increase limit, landlord entry notice. Return "
-        "only a JSON array, one item per topic, with keys topic, covered "
-        "(true or false) and suggestion (if not covered, a complete clause "
-        "to add, otherwise empty). Do not cite laws.\n\nAGREEMENT:\n"
-        + text[:12000], 1500)
+        "For each topic, copy the exact sentence from the agreement that "
+        "settles it, even if unfair. A sentence that only mentions the "
+        "subject does not count. If there is none, leave quote empty. "
+        "Return only a JSON array with keys topic, quote and suggestion "
+        "(a complete clause to add if quote is empty). Use these topics "
+        f"exactly: {', '.join(topics)}. Do not cite laws.\n\nAGREEMENT:\n"
+        + text[:12000], 2000)
     print("Missing answer:", answer)
     items = json.loads(answer[answer.find("["):answer.rfind("]") + 1])
-    if len(items) < 6:
-        raise ValueError("Not all topics were checked")
-    lines = [f"- **{x.get('topic')}:** {x.get('suggestion')}"
-             for x in items if str(x.get("covered")).lower() != "true"]
-    return "\n".join(lines) or "None found."
+    found = {x.get("topic"): x for x in items}
+    clean = " ".join(text.split()).lower()
+    lines = []
+    for topic in topics:
+        x = found.get(topic, {})
+        quote = " ".join(str(x.get("quote", "")).split())
+        if quote and quote.lower() in clean:
+            lines.append(f"- **{topic}:** covered by “{quote}”")
+        else:
+            lines.append(f"- **{topic}:** not confirmed. "
+                         f"{x.get('suggestion') or 'Check manually.'}")
+    return "\n".join(lines)
 
 
 st.title("Full Agreement Report")
@@ -92,7 +101,7 @@ if pdf and st.button("Create report"):
                    f"**Fairer wording:** {x.get('rewrite')}\n")
 
     try:
-        report += "\n## Possibly missing\n\n" + (missing(text) or "Check failed.") + "\n"
+        report += "\n## Key terms check\n\n" + (missing(text) or "Check failed.") + "\n"
     except Exception as e:
         print("Missing check error:", e)
         report += "\n**Missing-clause check failed.**\n"
