@@ -52,15 +52,16 @@ flowchart TD
 
 ## Experimental Evaluation
 
-The evaluation compares binary clause classification with and without legal reference retrieval using labelled fair and risky rental clauses. Risky is treated as the positive class for the reported metrics.
+The classification system was evaluated with and without
+legal document retrieval to measure the impact of
+Retrieval-Augmented Generation (RAG).
 
-| Metric | Without retrieval | With retrieval |
-| --- | ---: | ---: |
-| Precision | 82% | 56% |
-| Recall | 91% | 100% |
-| F1-score (approx.) | 86.3% | 71.8% |
-| Incorrect predictions reported | 10 | 28 |
-| Skipped predictions | 0 | 0 |
+| Metric | Without Retrieval | With Retrieval |
+|--------|------------------:|---------------:|
+| Precision | 96% | 88% |
+| Recall | 77% | 83% |
+| F1-Score (Approx.) | 85.46% | 85.43% |
+| Skipped Predictions | 0 | 0 |
 
 ### Findings
 
