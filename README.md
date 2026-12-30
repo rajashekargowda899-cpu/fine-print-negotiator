@@ -134,7 +134,7 @@ Both models perform at chance on clause pairs that differ only in a key
 term, which suggests they rely on wording. The clauses are partly or fully
 AI-generated, and independent label agreement has not been measured.
 
-![Results](results.png)
+![Results](C:\Users\HP\Downloads\Mobile Devices\fine-print-negotiator\results.png)
 
 ## Future Improvements
 
