@@ -50,18 +50,21 @@ flowchart TD
     I --> G
 ```
 
-## Experimental Evaluation
+## Experimental Evaluation: Sarvam 105B
 
-The classification system was evaluated with and without
-legal document retrieval to measure the impact of
-Retrieval-Augmented Generation (RAG).
+Tested with and without retrieval on 68 labelled clauses (`test.csv`).
 
 | Metric | Without Retrieval | With Retrieval |
-|--------|------------------:|---------------:|
+|---|---:|---:|
 | Precision | 96% | 88% |
 | Recall | 77% | 83% |
-| F1-Score (Approx.) | 85.46% | 85.43% |
-| Skipped Predictions | 0 | 0 |
+| F1-score (approx.) | 85% | 85% |
+| Skipped predictions | 0 | 0 |
+
+Retrieval raised recall by 6 points but lowered precision by 8 points,
+leaving F1 almost unchanged. The prompt was tuned after reviewing mistakes
+on this test set, so these results are not from unseen data. They are not
+directly comparable with the 490-clause model comparison.
 
 ### Findings
 
@@ -121,14 +124,25 @@ fine-print-negotiator/
 ├── .gitignore
 └── README.md
 ```
+## Model comparison (5-fold cross-validation, 490 clauses)
+| Model | Macro F1 | Risky recall | Contrast-pair accuracy |
+|---|---|---|---|
+| TF-IDF + logistic regression | 0.84 | 0.84 | 0.50 |
+| XLM-RoBERTa (fine-tuned) | 0.78 | 0.72 | 0.48 |
+
+Both models perform at chance on clause pairs that differ only in a key
+term, which suggests they rely on wording. The clauses are partly or fully
+AI-generated, and independent label agreement has not been measured.
+
+![Results](results.png)
 
 ## Future Improvements
 
-- Expand the labelled evaluation dataset to 400–500 diverse clauses.
-- Independently review a sample of labels and measure annotator agreement.
-- Improve retrieval relevance and reduce false positives using contrastive retrieval and reranking.
-- Evaluate performance separately for different clause types and languages.
-- Improve source attribution and handling of ambiguous or jurisdiction-dependent clauses.
+- Add many more contrast pairs, especially with different numbers and time limits.
+- Have an independent reviewer label a sample and measure agreement.
+- Compare Sarvam 105B with both models on the contrast pairs.
+- Improve retrieval relevance and reduce false positives.
+- Evaluate separately by clause type and language.
 
 ## Disclaimer
 
