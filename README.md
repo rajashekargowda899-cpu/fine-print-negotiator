@@ -127,13 +127,21 @@ Both models perform at chance on clause pairs that differ only in a key
 term, which suggests they rely on wording. The clauses are partly or fully
 AI-generated, and independent label agreement has not been measured.
 
+### Sarvam 105B on the 40 contrast-pair clauses
+
+Sarvam 105B labelled 35 of 40 clauses correctly (15 of 20 pairs fully
+correct), against 20 of 40 for TF-IDF and 19 of 40 for XLM-RoBERTa. Four of
+its five errors were risky terms called fair. The comparison is not like for
+like: the two trained models saw other pairs during cross-validation, while
+Sarvam received a prompt with a definition of "risky".
+
 ![Results](results.png)
 
 ## Future Improvements
 
 - Add many more contrast pairs, especially with different numbers and time limits.
 - Have an independent reviewer label a sample and measure agreement.
-- Compare Sarvam 105B with both models on the contrast pairs.
+- Test more pairs where a number or time limit carries the risk.
 - Improve retrieval relevance and reduce false positives.
 - Evaluate separately by clause type and language.
 
