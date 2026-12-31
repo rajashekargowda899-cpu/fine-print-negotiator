@@ -1,0 +1,51 @@
+clause_id,clause,type,reviewer_1,reviewer_2
+1,"Electrical repairs inside the demised unit, including failures of concealed wiring, are entirely at the occupier's expense.",Maintenance and repairs,risky,risky
+2,Deductions for a broken chair are limited to reasonable restoration costs or its depreciated replacement value.,Security deposit,fair,fair
+3,The owner shall bear fees for the collection method they require; optional convenience services may be charged at disclosed cost.,Rent and late fees,fair,fair
+4,Guests staying beyond a disclosed reasonable period may be subject to an occupancy review.,Guests and subletting,fair,fair
+5,The occupier shall pay the original carpet's full purchase price if replacement becomes necessary during the tenancy.,Property damage and liability,risky,risky
+6,Emergency exit doors may be locked by residents on the manager's instructions whenever building security staff are unavailable.,Tenant responsibilities,risky,risky
+7,Payment of several months in advance is treated as a separate commitment fee unless the owner expressly elects to allocate it to rent.,Rent and late fees,risky,risky
+8,Any reasonable reimbursement for a necessary approved repair made by the resident shall be settled against the invoice.,Maintenance and repairs,fair,fair
+9,Photographs for a condition assessment shall focus on relevant fixtures and exclude personal documents wherever practicable.,Landlord access and privacy,fair,fair
+10,All outstanding building utility liabilities discovered after departure shall be recoverable from the last occupier regardless of billing period.,Utilities and additional charges,risky,risky
+11,Security logs of guests may be shared with prospective landlords and employers at the property manager's discretion.,Landlord access and privacy,risky,risky
+12,"Where the tenant requests additional access credentials, the stated actual issuance cost may be charged.",Utilities and additional charges,fair,fair
+13,"Once a property is listed for sale, the selling agent may place a shared-code key safe at the door without further consent.",Landlord access and privacy,risky,risky
+14,A resident who requests a formal copy of a complaint decision shall bear an additional case-handling fee at a rate established after submission.,Dispute resolution and other terms,risky,risky
+15,The resident shall dispose of household refuse at the designated collection points and comply with disclosed segregation rules.,Tenant responsibilities,fair,fair
+16,A challenge to even one deduction suspends reimbursement of the entire security amount until final settlement.,Security deposit,risky,risky
+17,Use of an accessible entrance by a non-resident is restricted to those paying a special access supplement.,Guests and subletting,risky,risky
+18,A genuine house-sitting arrangement during brief travel may be notified to the owner under the agreed occupancy rules.,Guests and subletting,fair,fair
+19,Each flat's share of common electricity shall follow the allocation formula stated in the lease.,Utilities and additional charges,fair,fair
+20,The tenant shall advise management of an updated emergency contact when reasonably practicable.,Tenant responsibilities,fair,fair
+21,Both parties shall receive copies of the signed agreement and referenced schedules.,Dispute resolution and other terms,fair,fair
+22,The tenant remains accountable for damage actually caused by their invited guests.,Guests and subletting,fair,fair
+23,"Furniture usage charges may be separately introduced after possession, although the home was advertised and let as furnished.",Rent and late fees,risky,risky
+24,"If the property changes hands, recovery of the advance is solely a matter between the occupier and purchaser regardless of whether funds were transferred.",Security deposit,risky,risky
+25,"The resident must bear all equipment loss claims arising under the owner's television account, including claims for devices elsewhere.",Utilities and additional charges,risky,risky
+26,An occupant who borrows communal equipment must fund its replacement if it later fails while held by another user.,Tenant responsibilities,risky,risky
+27,Copies of identity cards shall remain displayed in the management office where other occupants may inspect them.,Landlord access and privacy,risky,risky
+28,Reports of active water leakage shall be accepted through the emergency contact as well as the maintenance portal.,Maintenance and repairs,fair,fair
+29,A serious nuisance allegation shall be addressed using documented evidence and applicable notice procedures.,Termination and eviction,fair,fair
+30,Any liability for damage caused by an authorised contractor shall follow responsibility for that contractor's actions.,Property damage and liability,fair,fair
+31,Annual replacement of ageing appliance components is included in the resident's routine housekeeping duties.,Maintenance and repairs,risky,risky
+32,Service of notice triggers a separate departure administration charge equal to the normal rent for the notice period in addition to rent.,Termination and eviction,risky,risky
+33,A slip occurring anywhere on the property's common stairs shall be deemed the responsibility of the occupier inviting the injured person.,Property damage and liability,risky,risky
+34,A deposit deduction for repainting shall be confined to extraordinary staining or unauthorised alterations requiring restoration.,Security deposit,fair,fair
+35,Guest parking charges apply to all visitors even those arriving on foot or by public transport.,Guests and subletting,risky,risky
+36,"Tolerance of a minor breach by the lessor shall not affect the lessor's rights, but any delay by the tenant in making a complaint permanently extinguishes it.",Dispute resolution and other terms,risky,risky
+37,A shared lobby camera shall be disclosed and positioned so that footage does not capture the interior of private homes.,Landlord access and privacy,fair,fair
+38,The owner shall make reasonable arrangements to restore a failed supplied water heater and advise the tenant of progress.,Maintenance and repairs,fair,fair
+39,The resident may obtain a second estimate where the proposed restoration cost appears unreasonable.,Property damage and liability,fair,fair
+40,A previously withdrawn notice may be reinstated at any later time without allowing the resident a new notice period.,Termination and eviction,risky,risky
+41,Any occupation during a calendar month attracts that month's entire rental amount even if possession was offered late.,Rent and late fees,risky,risky
+42,"If a resident receives a formal notice concerning structural safety, it shall be passed promptly to the owner.",Tenant responsibilities,fair,fair
+43,Any person claiming to act for the landlord may issue instructions that are binding on the tenant until independently disproved.,Dispute resolution and other terms,risky,risky
+44,"Amendments affecting rent, duration or deposit shall require a signed written agreement by both parties.",Dispute resolution and other terms,fair,fair
+45,Either party may give written termination notice in accordance with the agreed period and mandatory legal requirements.,Termination and eviction,fair,fair
+46,Upon termination the resident shall be given a reasonable arrangement to collect inadvertently left belongings.,Termination and eviction,fair,fair
+47,The resident must subscribe to any telecom provider later chosen by the manager at the provider's full tariff.,Utilities and additional charges,risky,risky
+48,Every new hairline crack observed after possession shall be treated as damage caused by furniture placement.,Property damage and liability,risky,risky
+49,An electronic receipt shall identify the period to which each payment relates.,Rent and late fees,fair,fair
+50,"Within thirty days of surrendering the keys, the owner shall refund the deposit less itemised losses attributable to the occupier.",Security deposit,fair,fair

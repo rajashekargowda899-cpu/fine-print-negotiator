@@ -143,7 +143,6 @@ Sarvam received a prompt with a definition of "risky".
 
 - Add many more contrast pairs, especially with different numbers and time limits.
 - Have an independent reviewer label a sample and measure agreement.
-- Test more pairs where a number or time limit carries the risk.
 - Improve retrieval relevance and reduce false positives.
 - Evaluate separately by clause type and language.
 
