@@ -145,8 +145,7 @@ The recorded annotations demonstrate complete agreement across the validation sa
 ![Results](results.png)
 ### Meaning sensitivity: paraphrase and flip test (Sarvam 105B, English)
 
-20 validated clauses, each with one paraphrase and one meaning-flipping edit
-(40 variants, AI-drafted, checked by two reviewers).
+Across 20 contrast pairs, TF-IDF assigned the same label to both clauses in 16 pairs, and XLM-RoBERTa did so in 14. The models correctly classified both members of only 2 and 4 pairs, respectively. This suggests that both models often missed changes in wording that altered the assigned risk label.
 
 - Reviewer agreement: 100% (40 of 40)
 - Variants excluded after review: 0
