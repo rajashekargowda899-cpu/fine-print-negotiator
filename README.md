@@ -127,6 +127,8 @@ Both models perform at chance on clause pairs that differ only in a key
 term, which suggests they rely on wording. The clauses are partly or fully
 AI-generated, and independent label agreement has not been measured.
 
+![Results](results.png)
+
 ### Sarvam 105B on the 40 contrast-pair clauses
 
 Sarvam 105B labelled 35 of 40 clauses correctly (15 of 20 pairs fully
@@ -135,7 +137,7 @@ its five errors were risky terms called fair. The comparison is not like for
 like: the two trained models saw other pairs during cross-validation, while
 Sarvam received a prompt with a definition of "risky".
 
-![Results](results.png)
+
 
 ## Future Improvements
 
