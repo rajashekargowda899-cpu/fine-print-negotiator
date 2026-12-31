@@ -44,18 +44,23 @@ clause = st.text_area("Clause")
 if st.button("Compare") and clause.strip():
     hits = retrieve(clause, load_chunks())
     context = "\n\n".join(f"[Page {n}] {t}" for n, t in hits)
-    r = client.chat.completions(
-        model="sarvam-105b", reasoning_effort=None,
-        messages=[{"role": "user", "content":
-            "Using ONLY the excerpts, say whether the clause differs from "
-            "them. Read each provision to its end, including items (a) and "
-            "(b) and any limits. A clause that exceeds a limit Differs, even "
-            "if the excerpts say the parties may agree the amount. Quote the "
-            "words that state the limit. Return only JSON with keys verdict "
-            "(Differs, Consistent or Not covered), why (one sentence) and "
-            "quote (copied exactly from the excerpts)."
-            "Call the source a model law, not a statutory limit. "
-            f"\n\nCLAUSE: {clause}\n\nEXCERPTS:\n{context}"}])
+    try:
+        r = client.chat.completions(
+            model="sarvam-105b", reasoning_effort=None,
+            messages=[{"role": "user", "content":
+                "Using ONLY the excerpts, say whether the clause differs from "
+                "them. Read each provision to its end, including items (a) and "
+                "(b) and any limits. A clause that exceeds a limit Differs, even "
+                "if the excerpts say the parties may agree the amount. Quote the "
+                "words that state the limit. Return only JSON with keys verdict "
+                "(Differs, Consistent or Not covered), why (one sentence) and "
+                "quote (copied exactly from the excerpts). "
+                "Call the source a model law, not a statutory limit."
+                f"\n\nCLAUSE: {clause}\n\nEXCERPTS:\n{context}"}])
+    except Exception as e:
+        print("Chat error:", e)
+        st.error("Sarvam is not responding right now. Please try again.")
+        st.stop()
     answer = r.choices[0].message.content or ""
     try:
         x = json.loads(answer[answer.find("{"):answer.rfind("}") + 1])

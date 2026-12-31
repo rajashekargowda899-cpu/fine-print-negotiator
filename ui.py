@@ -14,10 +14,19 @@ with open(".env" if os.path.exists(".env") else os.devnull, encoding="utf-8-sig"
 client = SarvamAI(api_subscription_key=os.environ["SARVAM_API_KEY"])
 
 def ask(prompt):
-    r = client.chat.completions(
-        model="sarvam-105b", reasoning_effort=None,
-        messages=[{"role": "user", "content": prompt}])
-    return r.choices[0].message.content
+    for attempt in range(3):
+        try:
+            r = client.chat.completions(
+                model="sarvam-105b", reasoning_effort=None,
+                messages=[{"role": "user", "content": prompt}])
+            answer = r.choices[0].message.content
+            if answer:
+                return answer
+        except Exception as e:
+            print("Chat error:", e)
+        time.sleep(2 * (attempt + 1))
+    st.error("Sarvam is not responding right now. Please try again in a minute.")
+    st.stop()
 
 def kannada(text, code):
     t = None
