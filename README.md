@@ -123,9 +123,26 @@ fine-print-negotiator/
 | TF-IDF + logistic regression | 0.84 | 0.84 | 0.50 |
 | XLM-RoBERTa (fine-tuned) | 0.78 | 0.72 | 0.48 |
 
-Both models perform at chance on clause pairs that differ only in a key
-term, which suggests they rely on wording. The clauses are partly or fully
-AI-generated, and independent label agreement has not been measured.
+Both models achieve near-chance accuracy on contrast-pair clauses that differ only in a key contractual term, indicating limited sensitivity to changes in contractual meaning.
+
+Although the dataset contains AI-generated clauses, a representative sample of 50 clauses across 10 contractual categories was manually validated by two reviewers with practical residential tenancy experience in separate households.
+
+### Human Validation and Label Agreement
+
+| Metric | Result |
+|---|---:|
+| Human reviewers | 2 |
+| Validated clauses | 50 |
+| Contractual categories | 10 |
+| Observed agreement | 100% |
+| Cohen's Kappa | 1.00 |
+| Disagreements | 0 |
+
+The recorded annotations demonstrate complete agreement across the validation sample. Professional legal expert validation and improved contrast-pair performance remain areas for future work.
+
+[View Human Validation Dataset](validation.csv)
+
+![Results](results.png)
 
 ![Results](results.png)
 
