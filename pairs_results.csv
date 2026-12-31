@@ -1,0 +1,41 @@
+id,pair_id,clause,type,label,pred
+P01-f,P01,The security deposit shall equal two months' rent.,Security deposit,fair,fair
+P01-r,P01,The security deposit shall equal ten months' rent.,Security deposit,risky,risky
+P02-f,P02,The deposit balance shall be refunded within 30 days of handover.,Security deposit,fair,fair
+P02-r,P02,The deposit balance shall be refunded within 180 days of handover.,Security deposit,risky,fair
+P03-f,P03,"Even where repairs are disputed, the undisputed deposit shall be returned on time.",Security deposit,fair,fair
+P03-r,P03,"Even where repairs are disputed, the undisputed deposit shall be retained indefinitely.",Security deposit,risky,risky
+P04-f,P04,A reasonable late fee of 2% of the overdue rent applies once after a five-day grace period.,Rent and late fees,fair,fair
+P04-r,P04,A reasonable late fee of 20% of the overdue rent applies daily after a five-day grace period.,Rent and late fees,risky,fair
+P05-f,P05,Rent may increase by 5% at renewal with 60 days' written notice.,Rent and late fees,fair,fair
+P05-r,P05,Rent may increase by 35% at renewal with 60 days' written notice.,Rent and late fees,risky,risky
+P06-f,P06,Rent stays fixed for the term regardless of changes in the owner's costs.,Rent and late fees,fair,fair
+P06-r,P06,Rent may rise during the term regardless of any limit in this agreement.,Rent and late fees,risky,risky
+P07-f,P07,For routine visits the owner shall give 24 hours' notice.,Landlord access and privacy,fair,fair
+P07-r,P07,For routine visits the owner shall give 5 minutes' notice.,Landlord access and privacy,risky,fair
+P08-f,P08,The landlord may enter without prior notice only during a genuine emergency.,Landlord access and privacy,fair,fair
+P08-r,P08,The landlord may enter without prior notice whenever it is reasonable in the landlord's sole opinion.,Landlord access and privacy,risky,risky
+P09-f,P09,Either party may end the tenancy by giving 60 days' notice.,Termination and eviction,fair,fair
+P09-r,P09,"The owner may end the tenancy by giving 3 days' notice, while the tenant must give 60.",Termination and eviction,risky,risky
+P10-f,P10,The tenant may leave early by paying a reasonable fee of one month's rent.,Termination and eviction,fair,fair
+P10-r,P10,The tenant may leave early by paying a reasonable fee of nine months' rent.,Termination and eviction,risky,risky
+P11-f,P11,The owner shall repair structural defects even if they appear after handover.,Maintenance and repairs,fair,fair
+P11-r,P11,The tenant shall repair structural defects even if they existed before handover.,Maintenance and repairs,risky,risky
+P12-f,P12,The owner shall repair a failed water heater within a reasonable period of three days.,Maintenance and repairs,fair,fair
+P12-r,P12,The owner shall repair a failed water heater within a reasonable period of ninety days.,Maintenance and repairs,risky,fair
+P13-f,P13,"The tenant pays for damage caused by their negligence, regardless of when it is discovered.",Property damage and liability,fair,risky
+P13-r,P13,"The tenant pays for damage caused by any person, regardless of the tenant's negligence.",Property damage and liability,risky,risky
+P14-f,P14,Replacement cost shall be reasonable and reduced for the item's age.,Property damage and liability,fair,fair
+P14-r,P14,Replacement cost shall be reasonable and doubled for the item's age.,Property damage and liability,risky,risky
+P15-f,P15,The occupant pays electricity at the utility's published tariff.,Utilities and additional charges,fair,fair
+P15-r,P15,The occupant pays electricity at three times the utility's published tariff.,Utilities and additional charges,risky,risky
+P16-f,P16,A new service charge applies only if the tenant agrees in writing.,Utilities and additional charges,fair,fair
+P16-r,P16,A new service charge applies even if the tenant objects in writing.,Utilities and additional charges,risky,risky
+P17-f,P17,Guests may stay  without extra charge.,Guests and subletting,fair,fair
+P17-r,P17,Guests may not stay even one night without paying an extra charge.,Guests and subletting,risky,risky
+P18-f,P18,The tenant shall follow reasonable house rules given in writing before signing.,Tenant responsibilities,fair,fair
+P18-r,P18,The tenant shall follow reasonable house rules created at any later time without notice.,Tenant responsibilities,risky,risky
+P19-f,P19,Changes to this agreement require the signatures of both parties.,Dispute resolution and other terms,fair,fair
+P19-r,P19,Changes to this agreement require the signature of the owner alone.,Dispute resolution and other terms,risky,risky
+P20-f,P20,"Either party may approach a court, even after attempting mediation.",Dispute resolution and other terms,fair,fair
+P20-r,P20,"Only the owner may approach a court, even after attempting mediation.",Dispute resolution and other terms,risky,risky

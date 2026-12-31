@@ -66,12 +66,6 @@ leaving F1 almost unchanged. The prompt was tuned after reviewing mistakes
 on this test set, so these results are not from unseen data. They are not
 directly comparable with the 490-clause model comparison.
 
-### Findings
-
-Retrieval increased recall by 9 percentage points but reduced precision by 26 percentage points. The retrieved-context configuration flagged more fair clauses as risky, indicating a possible risk-classification bias. The baseline currently achieves the stronger F1-score.
-
-These preliminary results highlight the importance of retrieval relevance, protective conditions in contractual language, and balanced classification prompts. F1-scores are calculated from rounded reported metrics. The evaluation has not been independently validated.
-
 ## Run Locally
 
 ### 1. Install dependencies
@@ -112,7 +106,6 @@ python evaluate.py
 
 ```text
 fine-print-negotiator/
-├── app.py
 ├── ui.py
 ├── pages/
 │   ├── 1_Full_Report.py
