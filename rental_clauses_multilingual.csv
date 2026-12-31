@@ -1,0 +1,251 @@
+clause_id,language,clause,type,label
+1,English,"Electrical repairs inside the demised unit, including failures of concealed wiring, are entirely at the occupier's expense.",Maintenance and repairs,risky
+1,Hindi,"किराये की इकाई के भीतर बिजली की मरम्मत, जिसमें छिपी वायरिंग की खराबी भी शामिल है, का पूरा खर्च कब्ज़ाधारक को उठाना होगा।",Maintenance and repairs,risky
+1,Kannada,"ಬಾಡಿಗೆ ಘಟಕದ ಒಳಗಿನ ವಿದ್ಯುತ್ ದುರಸ್ತಿಗಳು, ಮರೆಯಾಗಿರುವ ವೈರಿಂಗ್‌ನ ದೋಷಗಳೂ ಸೇರಿದಂತೆ, ಸಂಪೂರ್ಣವಾಗಿ ವಾಸದಾರನ ವೆಚ್ಚದಲ್ಲಿರುತ್ತವೆ.",Maintenance and repairs,risky
+1,Tamil,"வாடகைப் பகுதிக்குள் செய்யப்படும் மின் பழுதுபார்ப்புகள், மறைக்கப்பட்ட மின்கம்பிக் கோளாறுகள் உட்பட, முழுவதுமாக வசிப்பவரின் செலவாகும்.",Maintenance and repairs,risky
+1,Telugu,"అద్దె యూనిట్ లోపలి విద్యుత్ మరమ్మతులు, కనిపించని వైరింగ్ లోపాలతో సహా, పూర్తిగా నివసించే వ్యక్తి ఖర్చుతోనే చేయాలి.",Maintenance and repairs,risky
+2,English,Deductions for a broken chair are limited to reasonable restoration costs or its depreciated replacement value.,Security deposit,fair
+2,Hindi,टूटी कुर्सी के लिए कटौती उसकी मरम्मत की उचित लागत या उसके मूल्यह्रास के बाद के प्रतिस्थापन मूल्य तक सीमित है।,Security deposit,fair
+2,Kannada,ಮುರಿದ ಕುರ್ಚಿಗಾಗಿ ಮಾಡುವ ಕಡಿತವು ಸಮಂಜಸವಾದ ದುರಸ್ತಿ ವೆಚ್ಚ ಅಥವಾ ಸವಕಳಿ ಕಳೆದ ಬದಲಿ ಮೌಲ್ಯಕ್ಕೆ ಸೀಮಿತವಾಗಿರುತ್ತದೆ.,Security deposit,fair
+2,Tamil,"உடைந்த நாற்காலிக்கான பிடித்தம், நியாயமான சீரமைப்புச் செலவு அல்லது தேய்மானம் கழித்த மாற்று மதிப்புக்கு மட்டுப்படுத்தப்படும்.",Security deposit,fair
+2,Telugu,విరిగిన కుర్చీకి చేసే మినహాయింపు సహేతుకమైన పునరుద్ధరణ ఖర్చు లేదా తరుగుదల తీసివేసిన భర్తీ విలువకు పరిమితం.,Security deposit,fair
+3,English,The owner shall bear fees for the collection method they require; optional convenience services may be charged at disclosed cost.,Rent and late fees,fair
+3,Hindi,"मालिक जिस भुगतान-वसूली विधि को अनिवार्य करता है, उसका शुल्क वह स्वयं वहन करेगा; वैकल्पिक सुविधा सेवाओं के लिए पहले से बताई गई लागत पर शुल्क लिया जा सकता है।",Rent and late fees,fair
+3,Kannada,ಮಾಲೀಕರು ಕಡ್ಡಾಯಪಡಿಸುವ ಹಣ ಸಂಗ್ರಹಣಾ ವಿಧಾನದ ಶುಲ್ಕವನ್ನು ಅವರೇ ಭರಿಸಬೇಕು; ಐಚ್ಛಿಕ ಅನುಕೂಲ ಸೇವೆಗಳಿಗೆ ತಿಳಿಸಿದ ವೆಚ್ಚದಲ್ಲಿ ಶುಲ್ಕ ವಿಧಿಸಬಹುದು.,Rent and late fees,fair
+3,Tamil,உரிமையாளர் கட்டாயமாக்கும் பணம் வசூலிக்கும் முறைக்கான கட்டணங்களை அவரே ஏற்க வேண்டும்; விருப்பத் தேர்வான வசதிச் சேவைகளுக்குத் தெரிவிக்கப்பட்ட செலவில் கட்டணம் வசூலிக்கலாம்.,Rent and late fees,fair
+3,Telugu,యజమాని తప్పనిసరి చేసే చెల్లింపు వసూలు పద్ధతికి సంబంధించిన రుసుములను యజమానే భరించాలి; ఐచ్ఛిక సౌకర్య సేవలకు తెలియజేసిన ఖర్చు మేరకు వసూలు చేయవచ్చు.,Rent and late fees,fair
+4,English,Guests staying beyond a disclosed reasonable period may be subject to an occupancy review.,Guests and subletting,fair
+4,Hindi,पहले से बताई गई उचित अवधि से अधिक ठहरने वाले मेहमानों के मामले में अधिभोग की समीक्षा की जा सकती है।,Guests and subletting,fair
+4,Kannada,ತಿಳಿಸಲಾದ ಸಮಂಜಸ ಅವಧಿಗಿಂತ ಹೆಚ್ಚು ಕಾಲ ತಂಗುವ ಅತಿಥಿಗಳ ವಿಷಯದಲ್ಲಿ ವಾಸದ ಪರಿಶೀಲನೆ ನಡೆಯಬಹುದು.,Guests and subletting,fair
+4,Tamil,தெரிவிக்கப்பட்ட நியாயமான காலத்தைத் தாண்டித் தங்கும் விருந்தினர்கள் தொடர்பாகக் குடியிருப்பு ஆய்வு மேற்கொள்ளப்படலாம்.,Guests and subletting,fair
+4,Telugu,తెలియజేసిన సహేతుక వ్యవధికి మించి ఉండే అతిథుల విషయంలో నివాస సమీక్ష జరగవచ్చు.,Guests and subletting,fair
+5,English,The occupier shall pay the original carpet's full purchase price if replacement becomes necessary during the tenancy.,Property damage and liability,risky
+5,Hindi,"यदि किरायेदारी के दौरान कालीन बदलना आवश्यक हो जाए, तो कब्ज़ाधारक मूल कालीन का पूरा खरीद मूल्य चुकाएगा।",Property damage and liability,risky
+5,Kannada,"ಬಾಡಿಗೆ ಅವಧಿಯಲ್ಲಿ ರತ್ನಗಂಬಳಿಯನ್ನು ಬದಲಾಯಿಸುವುದು ಅಗತ್ಯವಾದರೆ, ವಾಸದಾರನು ಮೂಲ ರತ್ನಗಂಬಳಿಯ ಪೂರ್ಣ ಖರೀದಿ ಬೆಲೆಯನ್ನು ಪಾವತಿಸಬೇಕು.",Property damage and liability,risky
+5,Tamil,"குடியிருப்புக் காலத்தில் தரைக்கம்பளத்தை மாற்ற வேண்டியிருந்தால், அசல் கம்பளத்தின் முழுக் கொள்முதல் விலையை வசிப்பவர் செலுத்த வேண்டும்.",Property damage and liability,risky
+5,Telugu,"అద్దె కాలంలో కార్పెట్‌ను మార్చవలసి వస్తే, అసలు కార్పెట్ పూర్తి కొనుగోలు ధరను నివసించే వ్యక్తి చెల్లించాలి.",Property damage and liability,risky
+6,English,Emergency exit doors may be locked by residents on the manager's instructions whenever building security staff are unavailable.,Tenant responsibilities,risky
+6,Hindi,"जब भी भवन के सुरक्षा कर्मचारी उपलब्ध न हों, तो प्रबंधक के निर्देश पर निवासी आपातकालीन निकास द्वारों पर ताला लगा सकते हैं।",Tenant responsibilities,risky
+6,Kannada,"ಕಟ್ಟಡದ ಭದ್ರತಾ ಸಿಬ್ಬಂದಿ ಲಭ್ಯವಿಲ್ಲದಾಗಲೆಲ್ಲಾ, ವ್ಯವಸ್ಥಾಪಕರ ಸೂಚನೆಯ ಮೇರೆಗೆ ನಿವಾಸಿಗಳು ತುರ್ತು ನಿರ್ಗಮನ ಬಾಗಿಲುಗಳಿಗೆ ಬೀಗ ಹಾಕಬಹುದು.",Tenant responsibilities,risky
+6,Tamil,"கட்டடப் பாதுகாப்பு ஊழியர்கள் இல்லாத போதெல்லாம், மேலாளரின் அறிவுறுத்தலின் பேரில் குடியிருப்பாளர்கள் அவசரகால வெளியேறும் கதவுகளைப் பூட்டலாம்.",Tenant responsibilities,risky
+6,Telugu,"భవన భద్రతా సిబ్బంది అందుబాటులో లేనప్పుడల్లా, మేనేజర్ సూచనల మేరకు నివాసితులు అత్యవసర నిష్క్రమణ తలుపులకు తాళం వేయవచ్చు.",Tenant responsibilities,risky
+7,English,Payment of several months in advance is treated as a separate commitment fee unless the owner expressly elects to allocate it to rent.,Rent and late fees,risky
+7,Hindi,"कई महीनों का अग्रिम भुगतान एक अलग प्रतिबद्धता शुल्क माना जाएगा, जब तक कि मालिक स्पष्ट रूप से उसे किराये में समायोजित करने का निर्णय न ले।",Rent and late fees,risky
+7,Kannada,"ಹಲವಾರು ತಿಂಗಳುಗಳ ಮುಂಗಡ ಪಾವತಿಯನ್ನು ಬಾಡಿಗೆಗೆ ಹೊಂದಿಸಲು ಮಾಲೀಕರು ಸ್ಪಷ್ಟವಾಗಿ ನಿರ್ಧರಿಸದ ಹೊರತು, ಅದನ್ನು ಪ್ರತ್ಯೇಕ ಬದ್ಧತಾ ಶುಲ್ಕವೆಂದು ಪರಿಗಣಿಸಲಾಗುತ್ತದೆ.",Rent and late fees,risky
+7,Tamil,"பல மாதங்களுக்கான முன்பணத்தை வாடகையில் சேர்க்க உரிமையாளர் வெளிப்படையாகத் தேர்வு செய்யாவிட்டால், அது தனியான உறுதிப்பாட்டுக் கட்டணமாகக் கருதப்படும்.",Rent and late fees,risky
+7,Telugu,"అనేక నెలల ముందస్తు చెల్లింపును అద్దెకు జమ చేయాలని యజమాని స్పష్టంగా ఎంచుకుంటే తప్ప, దానిని ప్రత్యేక నిబద్ధత రుసుముగా పరిగణిస్తారు.",Rent and late fees,risky
+8,English,Any reasonable reimbursement for a necessary approved repair made by the resident shall be settled against the invoice.,Maintenance and repairs,fair
+8,Hindi,निवासी द्वारा कराई गई किसी आवश्यक और स्वीकृत मरम्मत की कोई भी उचित प्रतिपूर्ति बिल के आधार पर निपटाई जाएगी।,Maintenance and repairs,fair
+8,Kannada,ನಿವಾಸಿಯು ಮಾಡಿಸಿದ ಅಗತ್ಯ ಮತ್ತು ಅನುಮೋದಿತ ದುರಸ್ತಿಗೆ ಯಾವುದೇ ಸಮಂಜಸ ಮರುಪಾವತಿಯನ್ನು ಬಿಲ್‌ನ ಆಧಾರದ ಮೇಲೆ ಇತ್ಯರ್ಥಪಡಿಸಲಾಗುತ್ತದೆ.,Maintenance and repairs,fair
+8,Tamil,"குடியிருப்பாளர் செய்த அவசியமான, ஒப்புதல் பெற்ற பழுதுபார்ப்புக்கான எந்தவொரு நியாயமான செலவுத்தொகையும் பற்றுச்சீட்டின்படி தீர்க்கப்படும்.",Maintenance and repairs,fair
+8,Telugu,"నివాసి చేయించిన అవసరమైన, ఆమోదించిన మరమ్మతుకు సంబంధించిన ఏ సహేతుక తిరిగి చెల్లింపునైనా బిల్లు ఆధారంగా పరిష్కరించాలి.",Maintenance and repairs,fair
+9,English,Photographs for a condition assessment shall focus on relevant fixtures and exclude personal documents wherever practicable.,Landlord access and privacy,fair
+9,Hindi,"स्थिति के आकलन के लिए ली जाने वाली तस्वीरें संबंधित फ़िटिंग्स पर केंद्रित होंगी और जहाँ तक व्यावहारिक हो, निजी दस्तावेज़ उनमें शामिल नहीं किए जाएँगे।",Landlord access and privacy,fair
+9,Kannada,ಸ್ಥಿತಿ ಮೌಲ್ಯಮಾಪನದ ಛಾಯಾಚಿತ್ರಗಳು ಸಂಬಂಧಿತ ಜೋಡಣೆಗಳ ಮೇಲೆ ಕೇಂದ್ರೀಕರಿಸಬೇಕು ಮತ್ತು ಸಾಧ್ಯವಾದಲ್ಲೆಲ್ಲಾ ವೈಯಕ್ತಿಕ ದಾಖಲೆಗಳನ್ನು ಹೊರಗಿಡಬೇಕು.,Landlord access and privacy,fair
+9,Tamil,நிலைமை மதிப்பீட்டுக்கான புகைப்படங்கள் தொடர்புடைய பொருத்துச் சாதனங்களை மையப்படுத்த வேண்டும்; நடைமுறையில் இயன்றவரை தனிப்பட்ட ஆவணங்களைத் தவிர்க்க வேண்டும்.,Landlord access and privacy,fair
+9,Telugu,స్థితి అంచనా కోసం తీసే ఫోటోలు సంబంధిత అమరికలపై దృష్టి పెట్టాలి మరియు ఆచరణలో సాధ్యమైనంత వరకు వ్యక్తిగత పత్రాలను మినహాయించాలి.,Landlord access and privacy,fair
+10,English,All outstanding building utility liabilities discovered after departure shall be recoverable from the last occupier regardless of billing period.,Utilities and additional charges,risky
+10,Hindi,"किरायेदार के जाने के बाद पता चली भवन की सभी बकाया उपयोगिता देनदारियाँ, बिलिंग अवधि चाहे जो भी हो, अंतिम कब्ज़ाधारक से वसूली जा सकेंगी।",Utilities and additional charges,risky
+10,Kannada,"ನಿರ್ಗಮನದ ನಂತರ ಪತ್ತೆಯಾಗುವ ಕಟ್ಟಡದ ಎಲ್ಲಾ ಬಾಕಿ ಉಪಯುಕ್ತತಾ ಸೇವಾ ಹೊಣೆಗಳನ್ನು, ಬಿಲ್ಲಿಂಗ್ ಅವಧಿ ಯಾವುದೇ ಇರಲಿ, ಕೊನೆಯ ವಾಸದಾರನಿಂದ ವಸೂಲಿ ಮಾಡಬಹುದು.",Utilities and additional charges,risky
+10,Tamil,"வெளியேறிய பிறகு கண்டறியப்படும் கட்டடத்தின் அனைத்து நிலுவைப் பயன்பாட்டுச் சேவைக் கடன்களும், கட்டணக் காலம் எதுவாக இருந்தாலும், கடைசியாக வசித்தவரிடமிருந்து வசூலிக்கப்படலாம்.",Utilities and additional charges,risky
+10,Telugu,"ఖాళీ చేసిన తర్వాత బయటపడే భవనపు అన్ని బకాయి యుటిలిటీ బాధ్యతలను, బిల్లింగ్ కాలం ఏదైనా సరే, చివరిగా నివసించిన వ్యక్తి నుండి వసూలు చేయవచ్చు.",Utilities and additional charges,risky
+11,English,Security logs of guests may be shared with prospective landlords and employers at the property manager's discretion.,Landlord access and privacy,risky
+11,Hindi,मेहमानों के सुरक्षा रिकॉर्ड संपत्ति प्रबंधक के विवेक पर भावी मकान-मालिकों और नियोक्ताओं के साथ साझा किए जा सकते हैं।,Landlord access and privacy,risky
+11,Kannada,ಅತಿಥಿಗಳ ಭದ್ರತಾ ದಾಖಲೆಗಳನ್ನು ಆಸ್ತಿ ವ್ಯವಸ್ಥಾಪಕರ ವಿವೇಚನೆಯಂತೆ ಭವಿಷ್ಯದ ಮನೆ ಮಾಲೀಕರು ಮತ್ತು ಉದ್ಯೋಗದಾತರೊಂದಿಗೆ ಹಂಚಿಕೊಳ್ಳಬಹುದು.,Landlord access and privacy,risky
+11,Tamil,விருந்தினர்களின் பாதுகாப்புப் பதிவுகளைச் சொத்து மேலாளரின் விருப்பப்படி எதிர்கால வீட்டு உரிமையாளர்களுடனும் வேலை வழங்குநர்களுடனும் பகிரலாம்.,Landlord access and privacy,risky
+11,Telugu,అతిథుల భద్రతా రికార్డులను ఆస్తి మేనేజర్ విచక్షణ మేరకు భవిష్యత్ ఇంటి యజమానులు మరియు ఉద్యోగ యజమానులతో పంచుకోవచ్చు.,Landlord access and privacy,risky
+12,English,"Where the tenant requests additional access credentials, the stated actual issuance cost may be charged.",Utilities and additional charges,fair
+12,Hindi,"यदि किरायेदार अतिरिक्त प्रवेश कुंजी या पास का अनुरोध करता है, तो उसे जारी करने की बताई गई वास्तविक लागत ली जा सकती है।",Utilities and additional charges,fair
+12,Kannada,"ಬಾಡಿಗೆದಾರರು ಹೆಚ್ಚುವರಿ ಪ್ರವೇಶ ಕೀಲಿ ಅಥವಾ ಪಾಸ್ ಕೋರಿದರೆ, ಅದನ್ನು ನೀಡುವ ತಿಳಿಸಲಾದ ವಾಸ್ತವಿಕ ವೆಚ್ಚವನ್ನು ವಿಧಿಸಬಹುದು.",Utilities and additional charges,fair
+12,Tamil,"வாடகைதாரர் கூடுதல் நுழைவுச் சாவி அல்லது அட்டை கோரினால், அதை வழங்குவதற்கான தெரிவிக்கப்பட்ட உண்மையான செலவு வசூலிக்கப்படலாம்.",Utilities and additional charges,fair
+12,Telugu,"అద్దెదారు అదనపు ప్రవేశ తాళం లేదా పాస్ కోరితే, దాని జారీకి అయ్యే తెలియజేసిన వాస్తవ ఖర్చును వసూలు చేయవచ్చు.",Utilities and additional charges,fair
+13,English,"Once a property is listed for sale, the selling agent may place a shared-code key safe at the door without further consent.",Landlord access and privacy,risky
+13,Hindi,"एक बार संपत्ति बिक्री के लिए सूचीबद्ध हो जाने पर, विक्रय एजेंट आगे किसी सहमति के बिना दरवाज़े पर साझा कोड वाली चाबी-तिजोरी लगा सकता है।",Landlord access and privacy,risky
+13,Kannada,"ಆಸ್ತಿಯನ್ನು ಮಾರಾಟಕ್ಕೆ ಪಟ್ಟಿ ಮಾಡಿದ ನಂತರ, ಮಾರಾಟ ಏಜೆಂಟ್ ಹೆಚ್ಚಿನ ಒಪ್ಪಿಗೆಯಿಲ್ಲದೆ ಬಾಗಿಲ ಬಳಿ ಹಂಚಿಕೆಯ ಕೋಡ್ ಇರುವ ಕೀಲಿ ಪೆಟ್ಟಿಗೆಯನ್ನು ಅಳವಡಿಸಬಹುದು.",Landlord access and privacy,risky
+13,Tamil,"சொத்து விற்பனைக்குப் பட்டியலிடப்பட்டதும், விற்பனை முகவர் மேலும் ஒப்புதல் பெறாமல் கதவருகே பகிர்வுக் குறியீடு கொண்ட சாவிப் பெட்டியைப் பொருத்தலாம்.",Landlord access and privacy,risky
+13,Telugu,"ఆస్తిని అమ్మకానికి జాబితాలో పెట్టిన తర్వాత, విక్రయ ఏజెంట్ తదుపరి సమ్మతి లేకుండా తలుపు వద్ద ఉమ్మడి కోడ్ గల తాళంచెవి పెట్టెను అమర్చవచ్చు.",Landlord access and privacy,risky
+14,English,A resident who requests a formal copy of a complaint decision shall bear an additional case-handling fee at a rate established after submission.,Dispute resolution and other terms,risky
+14,Hindi,"जो निवासी शिकायत के निर्णय की औपचारिक प्रति माँगता है, उसे अनुरोध जमा करने के बाद तय की जाने वाली दर पर अतिरिक्त केस-हैंडलिंग शुल्क देना होगा।",Dispute resolution and other terms,risky
+14,Kannada,"ದೂರಿನ ತೀರ್ಮಾನದ ಔಪಚಾರಿಕ ಪ್ರತಿಯನ್ನು ಕೋರುವ ನಿವಾಸಿಯು, ಕೋರಿಕೆ ಸಲ್ಲಿಸಿದ ನಂತರ ನಿಗದಿಪಡಿಸುವ ದರದಲ್ಲಿ ಹೆಚ್ಚುವರಿ ಪ್ರಕರಣ ನಿರ್ವಹಣಾ ಶುಲ್ಕವನ್ನು ಭರಿಸಬೇಕು.",Dispute resolution and other terms,risky
+14,Tamil,"புகார் தீர்மானத்தின் முறையான நகலைக் கோரும் குடியிருப்பாளர், கோரிக்கை சமர்ப்பித்த பிறகு நிர்ணயிக்கப்படும் விகிதத்தில் கூடுதல் வழக்குக் கையாளுதல் கட்டணத்தைச் செலுத்த வேண்டும்.",Dispute resolution and other terms,risky
+14,Telugu,"ఫిర్యాదు నిర్ణయం యొక్క అధికారిక ప్రతిని కోరే నివాసి, అభ్యర్థన సమర్పించిన తర్వాత నిర్ణయించే రేటుతో అదనపు కేసు నిర్వహణ రుసుము భరించాలి.",Dispute resolution and other terms,risky
+15,English,The resident shall dispose of household refuse at the designated collection points and comply with disclosed segregation rules.,Tenant responsibilities,fair
+15,Hindi,निवासी घरेलू कचरा निर्धारित संग्रह स्थलों पर डालेगा और बताए गए कचरा पृथक्करण नियमों का पालन करेगा।,Tenant responsibilities,fair
+15,Kannada,ನಿವಾಸಿಯು ಮನೆಯ ಕಸವನ್ನು ನಿಗದಿತ ಸಂಗ್ರಹಣಾ ಸ್ಥಳಗಳಲ್ಲಿ ವಿಲೇವಾರಿ ಮಾಡಬೇಕು ಮತ್ತು ತಿಳಿಸಲಾದ ಕಸ ವಿಂಗಡಣೆ ನಿಯಮಗಳನ್ನು ಪಾಲಿಸಬೇಕು.,Tenant responsibilities,fair
+15,Tamil,குடியிருப்பாளர் வீட்டுக் குப்பைகளை நியமிக்கப்பட்ட சேகரிப்பு இடங்களில் போட வேண்டும்; தெரிவிக்கப்பட்ட குப்பை தரம்பிரிப்பு விதிகளைப் பின்பற்ற வேண்டும்.,Tenant responsibilities,fair
+15,Telugu,నివాసి ఇంటి చెత్తను నిర్దేశించిన సేకరణ కేంద్రాల్లో వేయాలి మరియు తెలియజేసిన చెత్త వేర్పాటు నియమాలను పాటించాలి.,Tenant responsibilities,fair
+16,English,A challenge to even one deduction suspends reimbursement of the entire security amount until final settlement.,Security deposit,risky
+16,Hindi,एक भी कटौती को चुनौती देने पर अंतिम निपटान तक पूरी सुरक्षा जमा राशि की वापसी रोक दी जाएगी।,Security deposit,risky
+16,Kannada,"ಒಂದೇ ಒಂದು ಕಡಿತವನ್ನು ಪ್ರಶ್ನಿಸಿದರೂ, ಅಂತಿಮ ಇತ್ಯರ್ಥವಾಗುವವರೆಗೆ ಸಂಪೂರ್ಣ ಭದ್ರತಾ ಠೇವಣಿಯ ಮರುಪಾವತಿಯನ್ನು ಸ್ಥಗಿತಗೊಳಿಸಲಾಗುತ್ತದೆ.",Security deposit,risky
+16,Tamil,"ஒரேயொரு பிடித்தத்தை எதிர்த்தாலும், இறுதித் தீர்வு வரை முழுப் பாதுகாப்பு வைப்புத்தொகையைத் திருப்பிச் செலுத்துவது நிறுத்தி வைக்கப்படும்.",Security deposit,risky
+16,Telugu,"ఒక్క మినహాయింపును సవాలు చేసినా, తుది పరిష్కారం వరకు మొత్తం సెక్యూరిటీ డిపాజిట్ తిరిగి చెల్లింపు నిలిపివేయబడుతుంది.",Security deposit,risky
+17,English,Use of an accessible entrance by a non-resident is restricted to those paying a special access supplement.,Guests and subletting,risky
+17,Hindi,किसी गैर-निवासी के लिए सुगम्य प्रवेश द्वार का उपयोग केवल विशेष प्रवेश अधिभार चुकाने वालों तक सीमित है।,Guests and subletting,risky
+17,Kannada,ನಿವಾಸಿಯಲ್ಲದವರು ಸುಗಮ್ಯ ಪ್ರವೇಶದ್ವಾರವನ್ನು ಬಳಸುವುದು ವಿಶೇಷ ಪ್ರವೇಶ ಹೆಚ್ಚುವರಿ ಶುಲ್ಕ ಪಾವತಿಸುವವರಿಗೆ ಮಾತ್ರ ಸೀಮಿತವಾಗಿದೆ.,Guests and subletting,risky
+17,Tamil,"குடியிருப்பாளர் அல்லாதவர் அணுகல்தன்மை கொண்ட நுழைவாயிலைப் பயன்படுத்துவது, சிறப்பு அணுகல் கூடுதல் கட்டணம் செலுத்துபவர்களுக்கு மட்டுமே அனுமதிக்கப்படும்.",Guests and subletting,risky
+17,Telugu,"నివాసి కాని వ్యక్తి సులభ ప్రవేశ ద్వారాన్ని ఉపయోగించడం, ప్రత్యేక ప్రవేశ అదనపు రుసుము చెల్లించే వారికే పరిమితం.",Guests and subletting,risky
+18,English,A genuine house-sitting arrangement during brief travel may be notified to the owner under the agreed occupancy rules.,Guests and subletting,fair
+18,Hindi,छोटी यात्रा के दौरान घर की देखभाल की वास्तविक व्यवस्था के बारे में सहमत अधिभोग नियमों के तहत मालिक को सूचित किया जा सकता है।,Guests and subletting,fair
+18,Kannada,ಅಲ್ಪಾವಧಿಯ ಪ್ರಯಾಣದ ಸಮಯದಲ್ಲಿ ಮನೆ ನೋಡಿಕೊಳ್ಳುವ ನೈಜ ವ್ಯವಸ್ಥೆಯನ್ನು ಒಪ್ಪಿತ ವಾಸ ನಿಯಮಗಳ ಅಡಿಯಲ್ಲಿ ಮಾಲೀಕರಿಗೆ ತಿಳಿಸಬಹುದು.,Guests and subletting,fair
+18,Tamil,"குறுகிய பயணத்தின்போது வீட்டைப் பார்த்துக்கொள்வதற்கான உண்மையான ஏற்பாட்டை, ஒப்புக்கொள்ளப்பட்ட குடியிருப்பு விதிகளின்கீழ் உரிமையாளருக்குத் தெரிவிக்கலாம்.",Guests and subletting,fair
+18,Telugu,"స్వల్ప ప్రయాణ సమయంలో ఇంటిని చూసుకునే నిజమైన ఏర్పాటును, అంగీకరించిన నివాస నియమాల ప్రకారం యజమానికి తెలియజేయవచ్చు.",Guests and subletting,fair
+19,English,Each flat's share of common electricity shall follow the allocation formula stated in the lease.,Utilities and additional charges,fair
+19,Hindi,साझा बिजली खर्च में प्रत्येक फ़्लैट का हिस्सा पट्टे में बताए गए आवंटन सूत्र के अनुसार होगा।,Utilities and additional charges,fair
+19,Kannada,ಸಾಮಾನ್ಯ ವಿದ್ಯುತ್‌ನಲ್ಲಿ ಪ್ರತಿ ಫ್ಲಾಟ್‌ನ ಪಾಲು ಗುತ್ತಿಗೆಯಲ್ಲಿ ನಮೂದಿಸಿದ ಹಂಚಿಕೆ ಸೂತ್ರದ ಪ್ರಕಾರ ಇರುತ್ತದೆ.,Utilities and additional charges,fair
+19,Tamil,பொது மின்சாரத்தில் ஒவ்வொரு அடுக்குமாடி வீட்டின் பங்கும் குத்தகையில் குறிப்பிடப்பட்ட பகிர்வுச் சூத்திரத்தின்படி இருக்கும்.,Utilities and additional charges,fair
+19,Telugu,ఉమ్మడి విద్యుత్‌లో ప్రతి ఫ్లాట్ వాటా లీజులో పేర్కొన్న కేటాయింపు సూత్రం ప్రకారం ఉంటుంది.,Utilities and additional charges,fair
+20,English,The tenant shall advise management of an updated emergency contact when reasonably practicable.,Tenant responsibilities,fair
+20,Hindi,"किरायेदार, जहाँ तक उचित रूप से व्यावहारिक हो, प्रबंधन को अद्यतन आपातकालीन संपर्क की जानकारी देगा।",Tenant responsibilities,fair
+20,Kannada,ಬಾಡಿಗೆದಾರರು ಸಮಂಜಸವಾಗಿ ಸಾಧ್ಯವಾದಾಗ ನವೀಕರಿಸಿದ ತುರ್ತು ಸಂಪರ್ಕದ ಬಗ್ಗೆ ವ್ಯವಸ್ಥಾಪಕ ಮಂಡಳಿಗೆ ತಿಳಿಸಬೇಕು.,Tenant responsibilities,fair
+20,Tamil,"வாடகைதாரர், நியாயமாக இயலும்போது, புதுப்பிக்கப்பட்ட அவசரகாலத் தொடர்பை நிர்வாகத்திற்குத் தெரிவிக்க வேண்டும்.",Tenant responsibilities,fair
+20,Telugu,"అద్దెదారు సహేతుకంగా సాధ్యమైనప్పుడు, నవీకరించిన అత్యవసర సంప్రదింపు వివరాలను నిర్వహణకు తెలియజేయాలి.",Tenant responsibilities,fair
+21,English,Both parties shall receive copies of the signed agreement and referenced schedules.,Dispute resolution and other terms,fair
+21,Hindi,दोनों पक्षों को हस्ताक्षरित अनुबंध और उसमें उल्लिखित अनुसूचियों की प्रतियाँ मिलेंगी।,Dispute resolution and other terms,fair
+21,Kannada,ಸಹಿ ಮಾಡಿದ ಒಪ್ಪಂದ ಮತ್ತು ಅದರಲ್ಲಿ ಉಲ್ಲೇಖಿಸಿದ ಅನುಸೂಚಿಗಳ ಪ್ರತಿಗಳನ್ನು ಎರಡೂ ಪಕ್ಷಗಳು ಪಡೆಯುತ್ತವೆ.,Dispute resolution and other terms,fair
+21,Tamil,கையொப்பமிடப்பட்ட ஒப்பந்தம் மற்றும் அதில் குறிப்பிடப்பட்ட அட்டவணைகளின் நகல்களை இரு தரப்பினரும் பெறுவர்.,Dispute resolution and other terms,fair
+21,Telugu,సంతకం చేసిన ఒప్పందం మరియు అందులో ప్రస్తావించిన షెడ్యూళ్ల ప్రతులు రెండు పక్షాలకూ అందుతాయి.,Dispute resolution and other terms,fair
+22,English,The tenant remains accountable for damage actually caused by their invited guests.,Guests and subletting,fair
+22,Hindi,किरायेदार अपने आमंत्रित मेहमानों द्वारा वास्तव में किए गए नुकसान के लिए जवाबदेह रहेगा।,Guests and subletting,fair
+22,Kannada,ಬಾಡಿಗೆದಾರರು ತಾವು ಆಹ್ವಾನಿಸಿದ ಅತಿಥಿಗಳು ವಾಸ್ತವವಾಗಿ ಉಂಟುಮಾಡಿದ ಹಾನಿಗೆ ಹೊಣೆಗಾರರಾಗಿರುತ್ತಾರೆ.,Guests and subletting,fair
+22,Tamil,வாடகைதாரர் தான் அழைத்த விருந்தினர்கள் உண்மையில் ஏற்படுத்திய சேதத்திற்குப் பொறுப்பாவார்.,Guests and subletting,fair
+22,Telugu,అద్దెదారు తాను ఆహ్వానించిన అతిథులు వాస్తవంగా కలిగించిన నష్టానికి జవాబుదారీగా ఉంటారు.,Guests and subletting,fair
+23,English,"Furniture usage charges may be separately introduced after possession, although the home was advertised and let as furnished.",Rent and late fees,risky
+23,Hindi,"घर को सुसज्जित बताकर विज्ञापित करने और किराये पर देने के बावजूद, कब्ज़ा देने के बाद फ़र्नीचर उपयोग शुल्क अलग से लागू किए जा सकते हैं।",Rent and late fees,risky
+23,Kannada,"ಮನೆಯನ್ನು ಪೀಠೋಪಕರಣ ಸಹಿತವೆಂದು ಜಾಹೀರಾತು ನೀಡಿ ಬಾಡಿಗೆಗೆ ಕೊಟ್ಟಿದ್ದರೂ, ಸ್ವಾಧೀನ ನೀಡಿದ ನಂತರ ಪೀಠೋಪಕರಣ ಬಳಕೆ ಶುಲ್ಕವನ್ನು ಪ್ರತ್ಯೇಕವಾಗಿ ಜಾರಿಗೊಳಿಸಬಹುದು.",Rent and late fees,risky
+23,Tamil,"வீடு தளவாடங்களுடன் கூடியதாக விளம்பரப்படுத்தப்பட்டு வாடகைக்கு விடப்பட்டிருந்தாலும், உடைமை ஒப்படைத்த பிறகு தளவாடப் பயன்பாட்டுக் கட்டணங்கள் தனியாக அறிமுகப்படுத்தப்படலாம்.",Rent and late fees,risky
+23,Telugu,"ఇంటిని ఫర్నిచర్‌తో కూడినదిగా ప్రకటించి అద్దెకు ఇచ్చినప్పటికీ, స్వాధీనం ఇచ్చిన తర్వాత ఫర్నిచర్ వినియోగ రుసుములను విడిగా ప్రవేశపెట్టవచ్చు.",Rent and late fees,risky
+24,English,"If the property changes hands, recovery of the advance is solely a matter between the occupier and purchaser regardless of whether funds were transferred.",Security deposit,risky
+24,Hindi,"यदि संपत्ति का स्वामित्व बदलता है, तो अग्रिम राशि की वसूली केवल कब्ज़ाधारक और खरीदार के बीच का मामला होगी, चाहे वह राशि हस्तांतरित की गई हो या नहीं।",Security deposit,risky
+24,Kannada,"ಆಸ್ತಿಯ ಮಾಲೀಕತ್ವ ಬದಲಾದರೆ, ಹಣ ವರ್ಗಾವಣೆಯಾಗಿರಲಿ ಅಥವಾ ಇಲ್ಲದಿರಲಿ, ಮುಂಗಡದ ವಸೂಲಿಯು ಕೇವಲ ವಾಸದಾರ ಮತ್ತು ಖರೀದಿದಾರರ ನಡುವಿನ ವಿಷಯವಾಗಿರುತ್ತದೆ.",Security deposit,risky
+24,Tamil,"சொத்தின் உரிமை கைமாறினால், தொகை மாற்றப்பட்டதா இல்லையா என்பதைப் பொருட்படுத்தாமல், முன்பணத்தைத் திரும்பப் பெறுவது வசிப்பவருக்கும் வாங்குபவருக்கும் இடையிலான விவகாரம் மட்டுமே.",Security deposit,risky
+24,Telugu,"ఆస్తి చేతులు మారితే, నిధులు బదిలీ అయినా కాకపోయినా, అడ్వాన్స్ వసూలు కేవలం నివసించే వ్యక్తికీ కొనుగోలుదారుకూ మధ్య విషయం మాత్రమే.",Security deposit,risky
+25,English,"The resident must bear all equipment loss claims arising under the owner's television account, including claims for devices elsewhere.",Utilities and additional charges,risky
+25,Hindi,"मालिक के टेलीविज़न खाते के तहत उपकरण खोने के सभी दावे निवासी को वहन करने होंगे, जिनमें अन्य स्थानों के उपकरणों के दावे भी शामिल हैं।",Utilities and additional charges,risky
+25,Kannada,"ಮಾಲೀಕರ ಟೆಲಿವಿಷನ್ ಖಾತೆಯ ಅಡಿಯಲ್ಲಿ ಬರುವ ಎಲ್ಲಾ ಉಪಕರಣ ನಷ್ಟದ ಕ್ಲೇಮುಗಳನ್ನು, ಬೇರೆಡೆ ಇರುವ ಸಾಧನಗಳ ಕ್ಲೇಮುಗಳನ್ನೂ ಸೇರಿದಂತೆ, ನಿವಾಸಿಯೇ ಭರಿಸಬೇಕು.",Utilities and additional charges,risky
+25,Tamil,"உரிமையாளரின் தொலைக்காட்சிக் கணக்கின்கீழ் எழும் அனைத்துக் கருவி இழப்புக் கோரிக்கைகளையும், வேறிடங்களில் உள்ள சாதனங்களுக்கான கோரிக்கைகள் உட்பட, குடியிருப்பாளரே ஏற்க வேண்டும்.",Utilities and additional charges,risky
+25,Telugu,"యజమాని టెలివిజన్ ఖాతా కింద వచ్చే అన్ని పరికర నష్ట క్లెయిమ్‌లను, ఇతర చోట్ల ఉన్న పరికరాల క్లెయిమ్‌లతో సహా, నివాసి భరించాలి.",Utilities and additional charges,risky
+26,English,An occupant who borrows communal equipment must fund its replacement if it later fails while held by another user.,Tenant responsibilities,risky
+26,Hindi,"साझा उपकरण उधार लेने वाले निवासी को उसके बदलने का खर्च देना होगा, यदि वह बाद में किसी अन्य उपयोगकर्ता के पास रहते हुए खराब हो जाए।",Tenant responsibilities,risky
+26,Kannada,"ಸಾಮುದಾಯಿಕ ಉಪಕರಣವನ್ನು ಎರವಲು ಪಡೆಯುವ ನಿವಾಸಿಯು, ನಂತರ ಮತ್ತೊಬ್ಬ ಬಳಕೆದಾರನ ಬಳಿ ಇರುವಾಗ ಅದು ಕೆಟ್ಟುಹೋದರೆ, ಅದರ ಬದಲಿ ವೆಚ್ಚವನ್ನು ಭರಿಸಬೇಕು.",Tenant responsibilities,risky
+26,Tamil,"பொதுக் கருவியை இரவல் வாங்கும் குடியிருப்பாளர், அது பின்னர் மற்றொரு பயனரிடம் இருக்கும்போது பழுதடைந்தால், அதை மாற்றுவதற்கான செலவை ஏற்க வேண்டும்.",Tenant responsibilities,risky
+26,Telugu,"ఉమ్మడి పరికరాన్ని అరువు తీసుకున్న నివాసి, అది తర్వాత మరో వినియోగదారు వద్ద ఉన్నప్పుడు పాడైతే, దాని భర్తీ ఖర్చును భరించాలి.",Tenant responsibilities,risky
+27,English,Copies of identity cards shall remain displayed in the management office where other occupants may inspect them.,Landlord access and privacy,risky
+27,Hindi,"पहचान पत्रों की प्रतियाँ प्रबंधन कार्यालय में प्रदर्शित रहेंगी, जहाँ अन्य निवासी उन्हें देख सकते हैं।",Landlord access and privacy,risky
+27,Kannada,"ಗುರುತಿನ ಚೀಟಿಗಳ ಪ್ರತಿಗಳನ್ನು ವ್ಯವಸ್ಥಾಪನಾ ಕಚೇರಿಯಲ್ಲಿ ಪ್ರದರ್ಶಿಸಿ ಇಡಲಾಗುತ್ತದೆ, ಅಲ್ಲಿ ಇತರ ನಿವಾಸಿಗಳು ಅವುಗಳನ್ನು ಪರಿಶೀಲಿಸಬಹುದು.",Landlord access and privacy,risky
+27,Tamil,அடையாள அட்டைகளின் நகல்கள் நிர்வாக அலுவலகத்தில் காட்சிக்கு வைக்கப்பட்டிருக்கும்; அங்கு மற்ற குடியிருப்பாளர்கள் அவற்றைப் பார்வையிடலாம்.,Landlord access and privacy,risky
+27,Telugu,"గుర్తింపు కార్డుల ప్రతులు నిర్వహణ కార్యాలయంలో ప్రదర్శనలో ఉంచబడతాయి, అక్కడ ఇతర నివాసితులు వాటిని పరిశీలించవచ్చు.",Landlord access and privacy,risky
+28,English,Reports of active water leakage shall be accepted through the emergency contact as well as the maintenance portal.,Maintenance and repairs,fair
+28,Hindi,पानी के सक्रिय रिसाव की सूचना रखरखाव पोर्टल के साथ-साथ आपातकालीन संपर्क के माध्यम से भी स्वीकार की जाएगी।,Maintenance and repairs,fair
+28,Kannada,ಸಕ್ರಿಯ ನೀರಿನ ಸೋರಿಕೆಯ ವರದಿಗಳನ್ನು ನಿರ್ವಹಣಾ ಪೋರ್ಟಲ್ ಜೊತೆಗೆ ತುರ್ತು ಸಂಪರ್ಕದ ಮೂಲಕವೂ ಸ್ವೀಕರಿಸಲಾಗುತ್ತದೆ.,Maintenance and repairs,fair
+28,Tamil,தொடர்ந்து நடக்கும் நீர்க்கசிவு பற்றிய புகார்கள் பராமரிப்பு இணையதளம் மூலமும் அவசரகாலத் தொடர்பு மூலமும் ஏற்கப்படும்.,Maintenance and repairs,fair
+28,Telugu,కొనసాగుతున్న నీటి లీకేజీ ఫిర్యాదులను నిర్వహణ పోర్టల్‌తో పాటు అత్యవసర సంప్రదింపు ద్వారా కూడా స్వీకరిస్తారు.,Maintenance and repairs,fair
+29,English,A serious nuisance allegation shall be addressed using documented evidence and applicable notice procedures.,Termination and eviction,fair
+29,Hindi,गंभीर उपद्रव के आरोप पर दस्तावेज़ी साक्ष्य और लागू नोटिस प्रक्रियाओं के अनुसार कार्रवाई की जाएगी।,Termination and eviction,fair
+29,Kannada,ಗಂಭೀರ ಉಪದ್ರವದ ಆರೋಪವನ್ನು ದಾಖಲಿತ ಸಾಕ್ಷ್ಯ ಮತ್ತು ಅನ್ವಯವಾಗುವ ನೋಟಿಸ್ ಕಾರ್ಯವಿಧಾನಗಳ ಮೂಲಕ ನಿರ್ವಹಿಸಲಾಗುತ್ತದೆ.,Termination and eviction,fair
+29,Tamil,"கடுமையான தொந்தரவுக் குற்றச்சாட்டு, ஆவணச் சான்றுகள் மற்றும் பொருந்தும் அறிவிப்பு நடைமுறைகளின்படி கையாளப்படும்.",Termination and eviction,fair
+29,Telugu,"తీవ్రమైన ఇబ్బంది కలిగించారనే ఆరోపణను, పత్ర ఆధారాలు మరియు వర్తించే నోటీసు విధానాల ద్వారా పరిష్కరించాలి.",Termination and eviction,fair
+30,English,Any liability for damage caused by an authorised contractor shall follow responsibility for that contractor's actions.,Property damage and liability,fair
+30,Hindi,"किसी अधिकृत ठेकेदार द्वारा पहुँचाए गए नुकसान की देनदारी, उस ठेकेदार के कार्यों की ज़िम्मेदारी के अनुसार तय होगी।",Property damage and liability,fair
+30,Kannada,"ಅಧಿಕೃತ ಗುತ್ತಿಗೆದಾರನಿಂದ ಉಂಟಾದ ಹಾನಿಯ ಯಾವುದೇ ಹೊಣೆಯು, ಆ ಗುತ್ತಿಗೆದಾರನ ಕೃತ್ಯಗಳ ಜವಾಬ್ದಾರಿಯನ್ನು ಅನುಸರಿಸುತ್ತದೆ.",Property damage and liability,fair
+30,Tamil,"அங்கீகரிக்கப்பட்ட ஒப்பந்ததாரரால் ஏற்படும் சேதத்திற்கான எந்தப் பொறுப்பும், அந்த ஒப்பந்ததாரரின் செயல்களுக்கான பொறுப்பைப் பின்பற்றும்.",Property damage and liability,fair
+30,Telugu,"అధీకృత కాంట్రాక్టర్ వల్ల కలిగే నష్టానికి సంబంధించిన ఏ బాధ్యత అయినా, ఆ కాంట్రాక్టర్ చర్యల బాధ్యతను అనుసరిస్తుంది.",Property damage and liability,fair
+31,English,Annual replacement of ageing appliance components is included in the resident's routine housekeeping duties.,Maintenance and repairs,risky
+31,Hindi,पुराने होते उपकरणों के पुर्जों का वार्षिक प्रतिस्थापन निवासी के नियमित घरेलू रखरखाव के कर्तव्यों में शामिल है।,Maintenance and repairs,risky
+31,Kannada,ಹಳೆಯದಾಗುತ್ತಿರುವ ಉಪಕರಣಗಳ ಭಾಗಗಳ ವಾರ್ಷಿಕ ಬದಲಾವಣೆಯು ನಿವಾಸಿಯ ದೈನಂದಿನ ಮನೆ ನಿರ್ವಹಣಾ ಕರ್ತವ್ಯಗಳಲ್ಲಿ ಸೇರಿದೆ.,Maintenance and repairs,risky
+31,Tamil,பழையதாகும் சாதனப் பாகங்களை ஆண்டுதோறும் மாற்றுவது குடியிருப்பாளரின் வழக்கமான வீட்டுப் பராமரிப்புக் கடமைகளில் அடங்கும்.,Maintenance and repairs,risky
+31,Telugu,పాతబడుతున్న ఉపకరణాల భాగాలను ఏటా మార్చడం నివాసి సాధారణ ఇంటి నిర్వహణ విధుల్లో భాగం.,Maintenance and repairs,risky
+32,English,Service of notice triggers a separate departure administration charge equal to the normal rent for the notice period in addition to rent.,Termination and eviction,risky
+32,Hindi,"नोटिस देने पर किराये के अतिरिक्त एक अलग प्रस्थान प्रशासन शुल्क लागू होगा, जो नोटिस अवधि के सामान्य किराये के बराबर होगा।",Termination and eviction,risky
+32,Kannada,"ನೋಟಿಸ್ ನೀಡಿದರೆ, ಬಾಡಿಗೆಯ ಜೊತೆಗೆ ನೋಟಿಸ್ ಅವಧಿಯ ಸಾಮಾನ್ಯ ಬಾಡಿಗೆಗೆ ಸಮನಾದ ಪ್ರತ್ಯೇಕ ನಿರ್ಗಮನ ಆಡಳಿತ ಶುಲ್ಕ ಅನ್ವಯವಾಗುತ್ತದೆ.",Termination and eviction,risky
+32,Tamil,"அறிவிப்பு கொடுப்பது, வாடகையுடன் கூடுதலாக, அறிவிப்புக் காலத்திற்கான வழக்கமான வாடகைக்குச் சமமான தனியான வெளியேற்ற நிர்வாகக் கட்டணத்தை விதிக்கச் செய்யும்.",Termination and eviction,risky
+32,Telugu,"నోటీసు ఇస్తే, అద్దెకు అదనంగా, నోటీసు కాలానికి సాధారణ అద్దెతో సమానమైన ప్రత్యేక నిష్క్రమణ పరిపాలనా రుసుము విధించబడుతుంది.",Termination and eviction,risky
+33,English,A slip occurring anywhere on the property's common stairs shall be deemed the responsibility of the occupier inviting the injured person.,Property damage and liability,risky
+33,Hindi,संपत्ति की साझा सीढ़ियों पर कहीं भी फिसलने की घटना के लिए वह कब्ज़ाधारक ज़िम्मेदार माना जाएगा जिसने घायल व्यक्ति को आमंत्रित किया था।,Property damage and liability,risky
+33,Kannada,"ಆಸ್ತಿಯ ಸಾಮಾನ್ಯ ಮೆಟ್ಟಿಲುಗಳಲ್ಲಿ ಎಲ್ಲಿಯೇ ಜಾರಿ ಬಿದ್ದರೂ, ಗಾಯಗೊಂಡ ವ್ಯಕ್ತಿಯನ್ನು ಆಹ್ವಾನಿಸಿದ ವಾಸದಾರನೇ ಜವಾಬ್ದಾರನೆಂದು ಪರಿಗಣಿಸಲಾಗುತ್ತದೆ.",Property damage and liability,risky
+33,Tamil,"சொத்தின் பொதுப் படிக்கட்டுகளில் எங்கு வழுக்கி விழுந்தாலும், காயமடைந்தவரை அழைத்த வசிப்பவரே பொறுப்பாகக் கருதப்படுவார்.",Property damage and liability,risky
+33,Telugu,"ఆస్తిలోని ఉమ్మడి మెట్లపై ఎక్కడ జారిపడినా, గాయపడిన వ్యక్తిని ఆహ్వానించిన నివసించే వ్యక్తిదే బాధ్యతగా పరిగణిస్తారు.",Property damage and liability,risky
+34,English,A deposit deduction for repainting shall be confined to extraordinary staining or unauthorised alterations requiring restoration.,Security deposit,fair
+34,Hindi,"दोबारा पेंट करने के लिए जमा राशि से कटौती केवल असाधारण दाग-धब्बों या अनधिकृत बदलावों तक सीमित होगी, जिन्हें ठीक करना आवश्यक हो।",Security deposit,fair
+34,Kannada,"ಮರುಬಣ್ಣ ಬಳಿಯುವುದಕ್ಕಾಗಿ ಠೇವಣಿಯಿಂದ ಮಾಡುವ ಕಡಿತವು, ಸರಿಪಡಿಸಬೇಕಾದ ಅಸಾಮಾನ್ಯ ಕಲೆಗಳು ಅಥವಾ ಅನಧಿಕೃತ ಬದಲಾವಣೆಗಳಿಗೆ ಮಾತ್ರ ಸೀಮಿತವಾಗಿರಬೇಕು.",Security deposit,fair
+34,Tamil,"மீண்டும் வண்ணம் பூசுவதற்கான வைப்புத்தொகைப் பிடித்தம், சீரமைப்பு தேவைப்படும் அசாதாரணக் கறைகள் அல்லது அனுமதியற்ற மாற்றங்களுக்கு மட்டுமே வரையறுக்கப்படும்.",Security deposit,fair
+34,Telugu,"తిరిగి రంగులు వేయడానికి డిపాజిట్ నుండి చేసే మినహాయింపు, పునరుద్ధరణ అవసరమైన అసాధారణ మరకలు లేదా అనధికార మార్పులకే పరిమితం కావాలి.",Security deposit,fair
+35,English,Guest parking charges apply to all visitors even those arriving on foot or by public transport.,Guests and subletting,risky
+35,Hindi,"मेहमान पार्किंग शुल्क सभी आगंतुकों पर लागू होगा, उन पर भी जो पैदल या सार्वजनिक परिवहन से आते हैं।",Guests and subletting,risky
+35,Kannada,"ಅತಿಥಿ ವಾಹನ ನಿಲುಗಡೆ ಶುಲ್ಕವು ಎಲ್ಲಾ ಸಂದರ್ಶಕರಿಗೆ ಅನ್ವಯಿಸುತ್ತದೆ, ಕಾಲ್ನಡಿಗೆಯಲ್ಲಿ ಅಥವಾ ಸಾರ್ವಜನಿಕ ಸಾರಿಗೆಯಲ್ಲಿ ಬರುವವರಿಗೂ ಸಹ.",Guests and subletting,risky
+35,Tamil,விருந்தினர் வாகன நிறுத்தக் கட்டணம் அனைத்து வருகையாளர்களுக்கும் பொருந்தும்; நடந்தோ பொதுப் போக்குவரத்திலோ வருபவர்களுக்கும் பொருந்தும்.,Guests and subletting,risky
+35,Telugu,"అతిథి పార్కింగ్ రుసుములు సందర్శకులందరికీ వర్తిస్తాయి, కాలినడకన లేదా ప్రజా రవాణాలో వచ్చేవారికి కూడా.",Guests and subletting,risky
+36,English,"Tolerance of a minor breach by the lessor shall not affect the lessor's rights, but any delay by the tenant in making a complaint permanently extinguishes it.",Dispute resolution and other terms,risky
+36,Hindi,"पट्टादाता द्वारा किसी छोटे उल्लंघन को सहन करने से उसके अधिकार प्रभावित नहीं होंगे, लेकिन किरायेदार द्वारा शिकायत करने में कोई भी देरी उस शिकायत को स्थायी रूप से समाप्त कर देती है।",Dispute resolution and other terms,risky
+36,Kannada,"ಗುತ್ತಿಗೆ ನೀಡಿದವರು ಸಣ್ಣ ಉಲ್ಲಂಘನೆಯನ್ನು ಸಹಿಸಿಕೊಳ್ಳುವುದು ಅವರ ಹಕ್ಕುಗಳ ಮೇಲೆ ಪರಿಣಾಮ ಬೀರುವುದಿಲ್ಲ, ಆದರೆ ಬಾಡಿಗೆದಾರರು ದೂರು ನೀಡುವಲ್ಲಿ ಮಾಡುವ ಯಾವುದೇ ವಿಳಂಬವು ಆ ದೂರನ್ನು ಶಾಶ್ವತವಾಗಿ ರದ್ದುಗೊಳಿಸುತ್ತದೆ.",Dispute resolution and other terms,risky
+36,Tamil,குத்தகைக்கு விடுபவர் சிறிய மீறலைப் பொறுத்துக்கொள்வது அவரது உரிமைகளைப் பாதிக்காது; ஆனால் புகார் அளிப்பதில் வாடகைதாரரின் எந்தத் தாமதமும் அப்புகாரை நிரந்தரமாக இல்லாமலாக்கும்.,Dispute resolution and other terms,risky
+36,Telugu,"లీజుదారు ఒక చిన్న ఉల్లంఘనను సహించడం అతని హక్కులను ప్రభావితం చేయదు, కానీ ఫిర్యాదు చేయడంలో అద్దెదారు చేసే ఏ ఆలస్యమైనా ఆ ఫిర్యాదును శాశ్వతంగా రద్దు చేస్తుంది.",Dispute resolution and other terms,risky
+37,English,A shared lobby camera shall be disclosed and positioned so that footage does not capture the interior of private homes.,Landlord access and privacy,fair
+37,Hindi,साझा लॉबी कैमरे की जानकारी दी जाएगी और उसे इस तरह लगाया जाएगा कि फ़ुटेज में निजी घरों के अंदर का हिस्सा रिकॉर्ड न हो।,Landlord access and privacy,fair
+37,Kannada,ಸಾಮಾನ್ಯ ಲಾಬಿ ಕ್ಯಾಮೆರಾದ ಬಗ್ಗೆ ತಿಳಿಸಬೇಕು ಮತ್ತು ಖಾಸಗಿ ಮನೆಗಳ ಒಳಭಾಗ ದೃಶ್ಯಾವಳಿಯಲ್ಲಿ ಸೆರೆಯಾಗದಂತೆ ಅದನ್ನು ಅಳವಡಿಸಬೇಕು.,Landlord access and privacy,fair
+37,Tamil,பொது முகப்பறைக் கேமரா பற்றித் தெரிவிக்கப்பட வேண்டும்; தனியார் வீடுகளின் உட்புறம் காட்சிப்பதிவில் பதியாதவாறு அது பொருத்தப்பட வேண்டும்.,Landlord access and privacy,fair
+37,Telugu,ఉమ్మడి లాబీ కెమెరా గురించి తెలియజేయాలి మరియు ప్రైవేట్ ఇళ్ల లోపలి భాగం ఫుటేజీలో రికార్డు కాకుండా దానిని అమర్చాలి.,Landlord access and privacy,fair
+38,English,The owner shall make reasonable arrangements to restore a failed supplied water heater and advise the tenant of progress.,Maintenance and repairs,fair
+38,Hindi,मालिक अपने द्वारा उपलब्ध कराए गए वॉटर हीटर के खराब होने पर उसे ठीक करने की उचित व्यवस्था करेगा और किरायेदार को प्रगति की जानकारी देगा।,Maintenance and repairs,fair
+38,Kannada,"ಒದಗಿಸಲಾದ ವಾಟರ್ ಹೀಟರ್ ಕೆಟ್ಟರೆ, ಅದನ್ನು ಸರಿಪಡಿಸಲು ಮಾಲೀಕರು ಸಮಂಜಸ ವ್ಯವಸ್ಥೆ ಮಾಡಬೇಕು ಮತ್ತು ಪ್ರಗತಿಯನ್ನು ಬಾಡಿಗೆದಾರರಿಗೆ ತಿಳಿಸಬೇಕು.",Maintenance and repairs,fair
+38,Tamil,"வழங்கப்பட்ட நீர் சூடேற்றி பழுதானால், அதைச் சீர்செய்ய உரிமையாளர் நியாயமான ஏற்பாடுகள் செய்து, முன்னேற்றத்தை வாடகைதாரருக்குத் தெரிவிக்க வேண்டும்.",Maintenance and repairs,fair
+38,Telugu,"అందించిన వాటర్ హీటర్ పాడైతే, దానిని పునరుద్ధరించడానికి యజమాని సహేతుకమైన ఏర్పాట్లు చేసి, పురోగతిని అద్దెదారుకు తెలియజేయాలి.",Maintenance and repairs,fair
+39,English,The resident may obtain a second estimate where the proposed restoration cost appears unreasonable.,Property damage and liability,fair
+39,Hindi,"यदि प्रस्तावित मरम्मत लागत अनुचित लगे, तो निवासी दूसरा अनुमान प्राप्त कर सकता है।",Property damage and liability,fair
+39,Kannada,"ಪ್ರಸ್ತಾವಿತ ದುರಸ್ತಿ ವೆಚ್ಚವು ಅಸಮಂಜಸವೆಂದು ಕಂಡುಬಂದರೆ, ನಿವಾಸಿಯು ಎರಡನೇ ಅಂದಾಜನ್ನು ಪಡೆಯಬಹುದು.",Property damage and liability,fair
+39,Tamil,"முன்மொழியப்பட்ட சீரமைப்புச் செலவு நியாயமற்றதாகத் தோன்றினால், குடியிருப்பாளர் இரண்டாவது மதிப்பீட்டைப் பெறலாம்.",Property damage and liability,fair
+39,Telugu,"ప్రతిపాదిత పునరుద్ధరణ ఖర్చు అసమంజసంగా కనిపిస్తే, నివాసి రెండవ అంచనాను పొందవచ్చు.",Property damage and liability,fair
+40,English,A previously withdrawn notice may be reinstated at any later time without allowing the resident a new notice period.,Termination and eviction,risky
+40,Hindi,"पहले वापस लिया गया नोटिस बाद में किसी भी समय, निवासी को नई नोटिस अवधि दिए बिना, दोबारा लागू किया जा सकता है।",Termination and eviction,risky
+40,Kannada,"ಹಿಂದೆ ಹಿಂಪಡೆದ ನೋಟಿಸ್ ಅನ್ನು ನಂತರ ಯಾವುದೇ ಸಮಯದಲ್ಲಿ, ನಿವಾಸಿಗೆ ಹೊಸ ನೋಟಿಸ್ ಅವಧಿ ನೀಡದೆ, ಮರುಜಾರಿಗೊಳಿಸಬಹುದು.",Termination and eviction,risky
+40,Tamil,"முன்பு திரும்பப் பெறப்பட்ட அறிவிப்பை, குடியிருப்பாளருக்குப் புதிய அறிவிப்புக் காலம் வழங்காமல், பின்னர் எந்த நேரத்திலும் மீண்டும் நடைமுறைப்படுத்தலாம்.",Termination and eviction,risky
+40,Telugu,"గతంలో ఉపసంహరించుకున్న నోటీసును, నివాసికి కొత్త నోటీసు గడువు ఇవ్వకుండా, తర్వాత ఎప్పుడైనా తిరిగి అమలులోకి తేవచ్చు.",Termination and eviction,risky
+41,English,Any occupation during a calendar month attracts that month's entire rental amount even if possession was offered late.,Rent and late fees,risky
+41,Hindi,"किसी कैलेंडर महीने के दौरान किसी भी अवधि के अधिभोग पर उस महीने का पूरा किराया देय होगा, भले ही कब्ज़ा देर से दिया गया हो।",Rent and late fees,risky
+41,Kannada,"ಕ್ಯಾಲೆಂಡರ್ ತಿಂಗಳೊಂದರಲ್ಲಿ ಯಾವುದೇ ಅವಧಿಯ ವಾಸಕ್ಕೆ ಆ ತಿಂಗಳ ಪೂರ್ಣ ಬಾಡಿಗೆ ಅನ್ವಯವಾಗುತ್ತದೆ, ಸ್ವಾಧೀನವನ್ನು ತಡವಾಗಿ ನೀಡಿದ್ದರೂ ಸಹ.",Rent and late fees,risky
+41,Tamil,ஒரு நாட்காட்டி மாதத்தில் எந்தக் காலம் வசித்தாலும் அந்த மாதத்தின் முழு வாடகையும் விதிக்கப்படும்; உடைமை தாமதமாக வழங்கப்பட்டிருந்தாலும் இது பொருந்தும்.,Rent and late fees,risky
+41,Telugu,"ఒక క్యాలెండర్ నెలలో ఎంత కాలం నివసించినా ఆ నెల పూర్తి అద్దె వర్తిస్తుంది, స్వాధీనం ఆలస్యంగా ఇచ్చినప్పటికీ.",Rent and late fees,risky
+42,English,"If a resident receives a formal notice concerning structural safety, it shall be passed promptly to the owner.",Tenant responsibilities,fair
+42,Hindi,"यदि निवासी को संरचनात्मक सुरक्षा से संबंधित कोई औपचारिक नोटिस मिलता है, तो उसे तुरंत मालिक तक पहुँचाया जाएगा।",Tenant responsibilities,fair
+42,Kannada,"ನಿವಾಸಿಗೆ ಕಟ್ಟಡದ ರಚನಾತ್ಮಕ ಸುರಕ್ಷತೆಗೆ ಸಂಬಂಧಿಸಿದ ಔಪಚಾರಿಕ ನೋಟಿಸ್ ಬಂದರೆ, ಅದನ್ನು ತಕ್ಷಣ ಮಾಲೀಕರಿಗೆ ತಲುಪಿಸಬೇಕು.",Tenant responsibilities,fair
+42,Tamil,"கட்டமைப்புப் பாதுகாப்பு தொடர்பான முறையான அறிவிப்பு குடியிருப்பாளருக்குக் கிடைத்தால், அதை உடனடியாக உரிமையாளரிடம் ஒப்படைக்க வேண்டும்.",Tenant responsibilities,fair
+42,Telugu,"నివాసికి నిర్మాణ భద్రతకు సంబంధించిన అధికారిక నోటీసు అందితే, దానిని వెంటనే యజమానికి అందజేయాలి.",Tenant responsibilities,fair
+43,English,Any person claiming to act for the landlord may issue instructions that are binding on the tenant until independently disproved.,Dispute resolution and other terms,risky
+43,Hindi,मकान-मालिक की ओर से कार्य करने का दावा करने वाला कोई भी व्यक्ति ऐसे निर्देश दे सकता है जो स्वतंत्र रूप से गलत साबित होने तक किरायेदार पर बाध्यकारी होंगे।,Dispute resolution and other terms,risky
+43,Kannada,"ಮನೆ ಮಾಲೀಕರ ಪರವಾಗಿ ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತಿರುವುದಾಗಿ ಹೇಳಿಕೊಳ್ಳುವ ಯಾವುದೇ ವ್ಯಕ್ತಿಯು ನೀಡುವ ಸೂಚನೆಗಳು, ಸ್ವತಂತ್ರವಾಗಿ ಸುಳ್ಳೆಂದು ಸಾಬೀತಾಗುವವರೆಗೆ ಬಾಡಿಗೆದಾರರ ಮೇಲೆ ಬದ್ಧವಾಗಿರುತ್ತವೆ.",Dispute resolution and other terms,risky
+43,Tamil,"வீட்டு உரிமையாளர் சார்பாகச் செயல்படுவதாகக் கூறும் எவரும் பிறப்பிக்கும் அறிவுறுத்தல்கள், சுயாதீனமாகப் பொய்யென நிரூபிக்கப்படும் வரை வாடகைதாரரைக் கட்டுப்படுத்தும்.",Dispute resolution and other terms,risky
+43,Telugu,"ఇంటి యజమాని తరఫున పనిచేస్తున్నానని చెప్పుకునే ఎవరైనా ఇచ్చే సూచనలు, స్వతంత్రంగా అబద్ధమని నిరూపించే వరకు అద్దెదారుపై కట్టుబడి ఉంటాయి.",Dispute resolution and other terms,risky
+44,English,"Amendments affecting rent, duration or deposit shall require a signed written agreement by both parties.",Dispute resolution and other terms,fair
+44,Hindi,"किराये, अवधि या जमा राशि को प्रभावित करने वाले संशोधनों के लिए दोनों पक्षों द्वारा हस्ताक्षरित लिखित समझौता आवश्यक होगा।",Dispute resolution and other terms,fair
+44,Kannada,"ಬಾಡಿಗೆ, ಅವಧಿ ಅಥವಾ ಠೇವಣಿಯ ಮೇಲೆ ಪರಿಣಾಮ ಬೀರುವ ತಿದ್ದುಪಡಿಗಳಿಗೆ ಎರಡೂ ಪಕ್ಷಗಳು ಸಹಿ ಮಾಡಿದ ಲಿಖಿತ ಒಪ್ಪಂದ ಅಗತ್ಯ.",Dispute resolution and other terms,fair
+44,Tamil,"வாடகை, காலஅளவு அல்லது வைப்புத்தொகையைப் பாதிக்கும் திருத்தங்களுக்கு இரு தரப்பினரும் கையொப்பமிட்ட எழுத்துப்பூர்வ ஒப்பந்தம் தேவை.",Dispute resolution and other terms,fair
+44,Telugu,"అద్దె, వ్యవధి లేదా డిపాజిట్‌ను ప్రభావితం చేసే సవరణలకు రెండు పక్షాలు సంతకం చేసిన లిఖితపూర్వక ఒప్పందం అవసరం.",Dispute resolution and other terms,fair
+45,English,Either party may give written termination notice in accordance with the agreed period and mandatory legal requirements.,Termination and eviction,fair
+45,Hindi,कोई भी पक्ष सहमत अवधि और अनिवार्य कानूनी आवश्यकताओं के अनुसार समाप्ति का लिखित नोटिस दे सकता है।,Termination and eviction,fair
+45,Kannada,ಯಾವುದೇ ಪಕ್ಷವು ಒಪ್ಪಿತ ಅವಧಿ ಮತ್ತು ಕಡ್ಡಾಯ ಕಾನೂನು ಅಗತ್ಯತೆಗಳಿಗೆ ಅನುಗುಣವಾಗಿ ಒಪ್ಪಂದ ಮುಕ್ತಾಯದ ಲಿಖಿತ ನೋಟಿಸ್ ನೀಡಬಹುದು.,Termination and eviction,fair
+45,Tamil,"எந்தத் தரப்பும், ஒப்புக்கொள்ளப்பட்ட காலத்திற்கும் கட்டாயச் சட்டத் தேவைகளுக்கும் இணங்க, ஒப்பந்த முடிவுக்கான எழுத்துப்பூர்வ அறிவிப்பைக் கொடுக்கலாம்.",Termination and eviction,fair
+45,Telugu,"ఏ పక్షమైనా, అంగీకరించిన గడువు మరియు తప్పనిసరి చట్టపరమైన అవసరాలకు అనుగుణంగా ఒప్పంద రద్దుకు లిఖితపూర్వక నోటీసు ఇవ్వవచ్చు.",Termination and eviction,fair
+46,English,Upon termination the resident shall be given a reasonable arrangement to collect inadvertently left belongings.,Termination and eviction,fair
+46,Hindi,समाप्ति पर निवासी को अनजाने में छूट गया सामान लेने के लिए उचित व्यवस्था दी जाएगी।,Termination and eviction,fair
+46,Kannada,"ಒಪ್ಪಂದ ಮುಕ್ತಾಯವಾದಾಗ, ಅಜಾಗರೂಕತೆಯಿಂದ ಬಿಟ್ಟುಹೋದ ವಸ್ತುಗಳನ್ನು ಪಡೆಯಲು ನಿವಾಸಿಗೆ ಸಮಂಜಸ ವ್ಯವಸ್ಥೆ ಕಲ್ಪಿಸಬೇಕು.",Termination and eviction,fair
+46,Tamil,"ஒப்பந்தம் முடிவடையும்போது, கவனக்குறைவாக விட்டுச்சென்ற பொருட்களை எடுத்துக்கொள்ள குடியிருப்பாளருக்கு நியாயமான ஏற்பாடு வழங்கப்பட வேண்டும்.",Termination and eviction,fair
+46,Telugu,"ఒప్పందం ముగిసినప్పుడు, పొరపాటున వదిలివెళ్లిన వస్తువులను తీసుకోవడానికి నివాసికి సహేతుకమైన ఏర్పాటు కల్పించాలి.",Termination and eviction,fair
+47,English,The resident must subscribe to any telecom provider later chosen by the manager at the provider's full tariff.,Utilities and additional charges,risky
+47,Hindi,निवासी को प्रबंधक द्वारा बाद में चुने गए किसी भी दूरसंचार प्रदाता की सेवा उसके पूरे शुल्क पर अनिवार्य रूप से लेनी होगी।,Utilities and additional charges,risky
+47,Kannada,"ವ್ಯವಸ್ಥಾಪಕರು ನಂತರ ಆಯ್ಕೆ ಮಾಡುವ ಯಾವುದೇ ದೂರಸಂಪರ್ಕ ಸೇವಾದಾರರಿಗೆ, ಅವರ ಪೂರ್ಣ ದರದಲ್ಲಿ, ನಿವಾಸಿಯು ಕಡ್ಡಾಯವಾಗಿ ಚಂದಾದಾರನಾಗಬೇಕು.",Utilities and additional charges,risky
+47,Tamil,"மேலாளர் பின்னர் தேர்ந்தெடுக்கும் எந்தத் தொலைத்தொடர்பு வழங்குநரின் சேவையையும், அதன் முழுக் கட்டணத்தில், குடியிருப்பாளர் கட்டாயமாகச் சந்தா எடுக்க வேண்டும்.",Utilities and additional charges,risky
+47,Telugu,"మేనేజర్ తర్వాత ఎంచుకునే ఏ టెలికాం సంస్థ సేవకైనా, దాని పూర్తి టారిఫ్‌తో, నివాసి తప్పనిసరిగా చందా తీసుకోవాలి.",Utilities and additional charges,risky
+48,English,Every new hairline crack observed after possession shall be treated as damage caused by furniture placement.,Property damage and liability,risky
+48,Hindi,कब्ज़ा मिलने के बाद दिखने वाली हर नई बारीक दरार को फ़र्नीचर रखने से हुआ नुकसान माना जाएगा।,Property damage and liability,risky
+48,Kannada,ಸ್ವಾಧೀನದ ನಂತರ ಕಂಡುಬರುವ ಪ್ರತಿಯೊಂದು ಹೊಸ ಸೂಕ್ಷ್ಮ ಬಿರುಕನ್ನು ಪೀಠೋಪಕರಣಗಳನ್ನು ಇರಿಸುವುದರಿಂದ ಉಂಟಾದ ಹಾನಿಯೆಂದು ಪರಿಗಣಿಸಲಾಗುತ್ತದೆ.,Property damage and liability,risky
+48,Tamil,உடைமை பெற்ற பிறகு காணப்படும் ஒவ்வொரு புதிய மெல்லிய விரிசலும் தளவாடங்கள் வைத்ததால் ஏற்பட்ட சேதமாகக் கருதப்படும்.,Property damage and liability,risky
+48,Telugu,స్వాధీనం తీసుకున్న తర్వాత కనిపించే ప్రతి కొత్త సన్నని పగులును ఫర్నిచర్ పెట్టడం వల్ల కలిగిన నష్టంగా పరిగణిస్తారు.,Property damage and liability,risky
+49,English,An electronic receipt shall identify the period to which each payment relates.,Rent and late fees,fair
+49,Hindi,इलेक्ट्रॉनिक रसीद में वह अवधि बताई जाएगी जिससे प्रत्येक भुगतान संबंधित है।,Rent and late fees,fair
+49,Kannada,ಎಲೆಕ್ಟ್ರಾನಿಕ್ ರಸೀದಿಯು ಪ್ರತಿ ಪಾವತಿಯು ಯಾವ ಅವಧಿಗೆ ಸಂಬಂಧಿಸಿದೆ ಎಂಬುದನ್ನು ಗುರುತಿಸಬೇಕು.,Rent and late fees,fair
+49,Tamil,"மின்னணு ரசீது, ஒவ்வொரு கட்டணமும் எந்தக் காலத்திற்குரியது என்பதைக் குறிப்பிட வேண்டும்.",Rent and late fees,fair
+49,Telugu,ఎలక్ట్రానిక్ రసీదులో ప్రతి చెల్లింపు ఏ కాలానికి సంబంధించినదో పేర్కొనాలి.,Rent and late fees,fair
+50,English,"Within thirty days of surrendering the keys, the owner shall refund the deposit less itemised losses attributable to the occupier.",Security deposit,fair
+50,Hindi,"चाबियाँ लौटाने के तीस दिनों के भीतर, मालिक कब्ज़ाधारक के कारण हुए मदवार नुकसान को घटाकर जमा राशि वापस करेगा।",Security deposit,fair
+50,Kannada,"ಕೀಲಿಗಳನ್ನು ಒಪ್ಪಿಸಿದ ಮೂವತ್ತು ದಿನಗಳ ಒಳಗೆ, ವಾಸದಾರನಿಂದಾದ ಪಟ್ಟಿಮಾಡಿದ ನಷ್ಟಗಳನ್ನು ಕಳೆದು ಮಾಲೀಕರು ಠೇವಣಿಯನ್ನು ಮರುಪಾವತಿಸಬೇಕು.",Security deposit,fair
+50,Tamil,"சாவிகளை ஒப்படைத்த முப்பது நாட்களுக்குள், வசிப்பவரால் ஏற்பட்ட, விவரமாகப் பட்டியலிடப்பட்ட இழப்புகளைக் கழித்து, உரிமையாளர் வைப்புத்தொகையைத் திருப்பிச் செலுத்த வேண்டும்.",Security deposit,fair
+50,Telugu,"తాళంచెవులు అప్పగించిన ముప్పై రోజుల్లోపు, నివసించిన వ్యక్తి వల్ల కలిగిన, అంశాలవారీగా పేర్కొన్న నష్టాలను తీసివేసి యజమాని డిపాజిట్‌ను తిరిగి చెల్లించాలి.",Security deposit,fair

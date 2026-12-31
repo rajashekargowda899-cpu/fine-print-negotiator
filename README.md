@@ -50,6 +50,55 @@ flowchart TD
     I --> G
 ```
 
+## Run Locally
+
+### 1. Install dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### 2. Configure your API key
+
+Create a `.env` file in the project root:
+
+```env
+SARVAM_API_KEY=your_key
+```
+
+Never commit your API key or `.env` file to GitHub.
+
+### 3. Launch the application
+
+```bash
+python -m streamlit run ui.py
+```
+
+### 4. Run the classification evaluation
+
+```bash
+python evaluate.py
+```
+
+## Project Structure
+
+```text
+fine-print-negotiator/
+├── ui.py                          # Streamlit app
+├── pages/                         # Full report and grounded check
+├── evaluate.py                    # Retrieval comparison (test.csv)
+├── pairs_eval.py                  # Sarvam 105B on contrast pairs
+├── model_comparison.ipynb         # TF-IDF and XLM-RoBERTa
+├── multilingual_eval.py           # Multilingual classification
+├── resume_multilingual_eval.py    # Resumes a multilingual run
+├── stage4_sensitivity.py          # Paraphrase and flip test
+├── rental_clauses_multilingual.csv
+├── dataset.csv, contrast_pairs.csv, validation.csv, sensitivity_variants.csv
+├── results/                       # Predictions, tables and charts
+├── reference.pdf
+└── requirements.txt               # App dependencies
+```
+
 ## Evaluation
 
 The studies below use different test sets, so compare numbers only within a table.
@@ -73,7 +122,7 @@ Per-category scores are in [results/category_results.csv](results/category_resul
 
 Sarvam 105B labelled 35 of 40 clauses correctly (15 of 20 pairs). Four of its five errors were risky terms called fair. This is not a like-for-like comparison: the trained models saw other pairs during cross-validation, while Sarvam received a prompt defining "risky". Code: `pairs_eval.py`.
 
-### Multilingual classification with a Sarvam model (50 clauses)
+### Multilingual classification with Sarvam 105B (50 clauses)
 
 | Language | Accuracy | Risky recall | Fair clauses called risky |
 |---|---:|---:|---:|
@@ -83,7 +132,7 @@ Sarvam 105B labelled 35 of 40 clauses correctly (15 of 20 pairs). Four of its fi
 | Tamil | 84% | 96% | 7 |
 | Hindi | 82% | 100% | 9 |
 
-All five languages gave the same label on 36 of 50 clauses, and all five were correct on 34. With 50 clauses, one clause is worth 2 points, so small differences between languages are not meaningful. Translation quality was not separately measured. The base script defining the model and prompt (`multilingual_eval.py`) is not yet in this repository.
+All five languages gave the same label on 36 of 50 clauses, and all five were correct on 34. With 50 clauses, one clause is worth 2 points, so small differences between languages are not meaningful. Translation quality was not separately measured. Code: `multilingual_eval.py`, with `resume_multilingual_eval.py` to resume and retry a run. Input: `rental_clauses_multilingual.csv`. These scripts also need `pandas`, `matplotlib` and `scikit-learn`. The prompt differs from the one used for the contrast pairs, so do not compare the two scores directly.
 
 ### Sarvam 105B with and without retrieval (68 clauses)
 
