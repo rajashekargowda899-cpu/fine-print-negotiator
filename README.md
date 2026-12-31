@@ -145,6 +145,25 @@ The recorded annotations demonstrate complete agreement across the validation sa
 ![Results](results.png)
 
 ![Results](results.png)
+### Meaning sensitivity: paraphrase and flip test (Sarvam 105B, English)
+
+20 validated clauses, each with one paraphrase and one meaning-flipping edit
+(40 variants, AI-drafted, checked by two reviewers).
+
+- Reviewer agreement: 100% (40 of 40)
+- Variants excluded after review: 0
+- Original clause accuracy: 95% (19 of 20)
+
+| Edit | n | Accuracy | Original and variant both correct | Prediction changed |
+|---|---|---|---|---|
+| Paraphrase | 20 | 100% | 95% | 5% (lower is better) |
+| Flip | 20 | 85% | 80% | 80% (higher is better) |
+
+All three errors were fair variants of risky clauses that the model still
+labelled risky (property damage, tenant responsibilities, access and privacy).
+
+Limitations: small sample, English only, and TF-IDF and XLM-RoBERTa
+were not tested on these variants.
 
 ### Sarvam 105B on the 40 contrast-pair clauses
 
