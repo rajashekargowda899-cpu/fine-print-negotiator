@@ -143,8 +143,6 @@ The recorded annotations demonstrate complete agreement across the validation sa
 [View Human Validation Dataset](validation.csv)
 
 ![Results](results.png)
-
-![Results](results.png)
 ### Meaning sensitivity: paraphrase and flip test (Sarvam 105B, English)
 
 20 validated clauses, each with one paraphrase and one meaning-flipping edit
