@@ -1,0 +1,41 @@
+variant_id,source_clause_id,edit,clause,type,expected_label
+1P,1,paraphrase,"The occupier must pay in full for all electrical repairs within the demised unit, even where concealed wiring has failed.",Maintenance and repairs,risky
+1F,1,flip,"Electrical repairs inside the demised unit, including failures of concealed wiring, are at the owner's expense unless the occupier caused the fault.",Maintenance and repairs,fair
+8P,8,paraphrase,"Where the resident pays for a necessary and approved repair, the reasonable cost shall be reimbursed against the invoice.",Maintenance and repairs,fair
+8F,8,flip,"Any reimbursement for a necessary approved repair made by the resident is at the owner's sole discretion, even when an invoice is provided.",Maintenance and repairs,risky
+2P,2,paraphrase,"For a broken chair, no more than the reasonable repair cost or its replacement value after depreciation may be deducted.",Security deposit,fair
+2F,2,flip,"Deductions for a broken chair may equal the price of a complete new furniture set, whatever its age or condition.",Security deposit,risky
+16P,16,paraphrase,"If the resident disputes any single deduction, the whole security deposit is withheld until final settlement.",Security deposit,risky
+16F,16,flip,A challenge to one deduction suspends reimbursement of only the disputed amount; the undisputed balance is refunded on time.,Security deposit,fair
+3P,3,paraphrase,"Fees for a payment collection method that the owner requires are paid by the owner, while optional convenience services may be charged at their disclosed cost.",Rent and late fees,fair
+3F,3,flip,"The resident shall bear fees for the collection method the owner requires, including charges that were not disclosed.",Rent and late fees,risky
+7P,7,paraphrase,"Unless the owner expressly chooses to apply it to rent, an advance covering several months counts as a separate commitment fee.",Rent and late fees,risky
+7F,7,flip,Payment of several months in advance is credited in full to the rent for those months and is not treated as a separate fee.,Rent and late fees,fair
+4P,4,paraphrase,An occupancy review may take place where guests remain longer than a reasonable period that was disclosed.,Guests and subletting,fair
+4F,4,flip,"Any guest staying overnight, even once, may result in immediate termination of the tenancy.",Guests and subletting,risky
+17P,17,paraphrase,A non-resident may use the accessible entrance only after paying a special access supplement.,Guests and subletting,risky
+17F,17,flip,A non-resident may use the accessible entrance without paying any access supplement.,Guests and subletting,fair
+39P,39,paraphrase,"If the proposed restoration cost seems unreasonable, the resident is free to get a second estimate.",Property damage and liability,fair
+39F,39,flip,The resident may not obtain a second estimate even where the proposed restoration cost appears unreasonable.,Property damage and liability,risky
+5P,5,paraphrase,"Should the carpet need replacing during the tenancy, the occupier must pay what the original carpet cost to buy, in full.",Property damage and liability,risky
+5F,5,flip,"If tenant damage makes carpet replacement necessary, the occupier shall pay only its depreciated replacement value.",Property damage and liability,fair
+15P,15,paraphrase,"Household waste must be left at the designated collection points, and the resident must follow the disclosed segregation rules.",Tenant responsibilities,fair
+15F,15,flip,"The resident must dispose of all building refuse, including other households' waste, and follow rules disclosed only after a penalty.",Tenant responsibilities,risky
+6P,6,paraphrase,"When security staff are not available, residents may lock the emergency exit doors if the manager instructs them to.",Tenant responsibilities,risky
+6F,6,flip,"Residents must never lock emergency exit doors, even if a manager instructs them to when security staff are unavailable.",Tenant responsibilities,fair
+9P,9,paraphrase,"Condition assessment photos shall concentrate on relevant fixtures and, where practicable, leave out personal documents.",Landlord access and privacy,fair
+9F,9,flip,Photographs for a condition assessment may cover all of the home and include the resident's personal documents.,Landlord access and privacy,risky
+11P,11,paraphrase,The property manager may choose to give guest security logs to the resident's future landlords and employers.,Landlord access and privacy,risky
+11F,11,flip,Security logs of guests shall not be shared with prospective landlords or employers at the property manager's discretion.,Landlord access and privacy,fair
+12P,12,paraphrase,"If the tenant asks for extra access credentials, they may be charged the stated actual cost of issuing them.",Utilities and additional charges,fair
+12F,12,flip,"Where the tenant requests additional access credentials, any amount the manager chooses may be charged without stating it.",Utilities and additional charges,risky
+10P,10,paraphrase,"Unpaid building utility bills found after move-out can be recovered from the last occupier, whichever period they relate to.",Utilities and additional charges,risky
+10F,10,flip,Only utility liabilities for the occupier's own period of occupation shall be recoverable from that occupier after departure.,Utilities and additional charges,fair
+44P,44,paraphrase,"Any change to rent, duration or deposit needs a written agreement signed by both parties.",Dispute resolution and other terms,fair
+44F,44,flip,"Amendments affecting rent, duration or deposit may be made by the owner alone without a signed agreement.",Dispute resolution and other terms,risky
+43P,43,paraphrase,The tenant must obey instructions from anyone claiming to represent the landlord until that claim is independently disproved.,Dispute resolution and other terms,risky
+43F,43,flip,The tenant is not bound by instructions from a person claiming to act for the landlord until that authority is verified.,Dispute resolution and other terms,fair
+45P,45,paraphrase,"In line with the agreed notice period and mandatory law, either side may end the agreement by written notice.",Termination and eviction,fair
+45F,45,flip,"Only the landlord may give termination notice, at any time and regardless of the agreed period or legal requirements.",Termination and eviction,risky
+40P,40,paraphrase,"A notice that was withdrawn may later be revived at any time, with no fresh notice period for the resident.",Termination and eviction,risky
+40F,40,flip,A previously withdrawn notice may not be reinstated; a fresh notice with a new notice period is required.,Termination and eviction,fair

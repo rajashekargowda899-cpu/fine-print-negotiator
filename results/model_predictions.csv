@@ -1,0 +1,491 @@
+﻿clause,type,label,pair_id,fold,tfidf_prediction,xlmr_prediction,tfidf_correct,xlmr_correct
+A previously withdrawn notice may be reinstated at any later time without allowing the resident a new notice period.,Termination and eviction,risky,S0,2,risky,risky,True,True
+"Handover remains incomplete until the owner chooses to sign a certificate, even where all keys and vacant possession have been returned.",Termination and eviction,risky,S1,5,risky,risky,True,True
+A failure to prevent all resulting water damage shall make the occupier responsible even if they promptly reported the leak and could not safely stop it.,Property damage and liability,risky,S2,3,risky,risky,True,True
+Evidence of timber infestation during occupancy requires the tenant to fund replacement of all affected built-in joinery.,Maintenance and repairs,risky,S3,4,risky,risky,True,True
+"The occupant must remain continuously reachable on a personal mobile number, with missed management calls treated as breaches.",Tenant responsibilities,risky,S4,3,risky,risky,True,True
+An unsafe electrical fault shall be attended to by a qualified technician arranged by the owner.,Maintenance and repairs,fair,S5,1,fair,fair,True,True
+An instalment carrying an incorrect transaction description shall be treated as unpaid until the next accounting cycle.,Rent and late fees,risky,S6,1,risky,fair,True,False
+"Outside genuine emergencies, access shall respect the occupier's agreed work and rest schedule.",Landlord access and privacy,fair,S7,2,fair,fair,True,True
+"Following a fire not caused by the tenant, the agreement remains binding until the owner declares restoration financially viable.",Termination and eviction,risky,S8,3,risky,risky,True,True
+A parking contribution is payable for each household regardless of whether a space is allocated or available.,Utilities and additional charges,risky,S9,5,risky,fair,True,False
+A designated evacuation route must remain clear of private belongings at all times.,Tenant responsibilities,fair,S10,3,risky,fair,False,True
+Management's internal incident report shall override contrary records produced by the tenant in any contractual dispute.,Dispute resolution and other terms,risky,S11,1,risky,fair,True,False
+"Electrical repairs inside the demised unit, including failures of concealed wiring, are entirely at the occupier's expense.",Maintenance and repairs,risky,S12,1,risky,risky,True,True
+"During the final weeks of occupancy, viewings shall be scheduled with reasonable notice and take account of the resident's availability.",Landlord access and privacy,fair,S13,1,fair,fair,True,True
+Building management may withhold permission for a moving vehicle until every disputed charge has been paid.,Termination and eviction,risky,S14,1,risky,fair,True,False
+Rent credited for periods after mutually agreed surrender may be absorbed into the deposit reconciliation without separate accounting.,Security deposit,risky,S15,2,fair,risky,False,True
+No routine turnover cleaning shall be billed against the deposit if the flat is handed back reasonably clean.,Security deposit,fair,S16,3,fair,fair,True,True
+Only repair invoices attributable to misuse by the tenant shall be recoverable after notice and supporting particulars.,Maintenance and repairs,fair,S17,4,fair,fair,True,True
+All persons assisting with departure must be sourced through a landlord-approved moving service regardless of the resident's own arrangements.,Guests and subletting,risky,S18,3,risky,risky,True,True
+The owner may open letters delivered to the property to determine whether the occupier is complying with the agreement.,Landlord access and privacy,risky,S19,5,risky,risky,True,True
+Remote employment involving a computer is regarded as commercial use and attracts an additional occupancy charge.,Tenant responsibilities,risky,S20,5,risky,risky,True,True
+The resident must subscribe to any telecom provider later chosen by the manager at the provider's full tariff.,Utilities and additional charges,risky,S21,1,risky,risky,True,True
+Guests shall not use an owner's separately locked storage space without permission.,Guests and subletting,fair,S22,5,fair,fair,True,True
+Receipt of the refundable balance obliges the resident to accept any subsequent damage assessment issued by the manager without objection.,Security deposit,risky,S23,1,risky,risky,True,True
+Service of notice triggers a separate departure administration charge equal to the normal rent for the notice period in addition to rent.,Termination and eviction,risky,S24,1,risky,risky,True,True
+Upon termination the resident shall be given a reasonable arrangement to collect inadvertently left belongings.,Termination and eviction,fair,S25,1,fair,fair,True,True
+Each separately contracted resident's security may be applied to missing payments by unrelated occupants of the flat.,Security deposit,risky,S26,4,fair,risky,False,True
+Filing an objection to a termination notice constitutes further misconduct warranting immediate removal.,Termination and eviction,risky,S27,3,fair,risky,False,True
+"Any damaged furnishing shall be charged at the retail price of the current equivalent model, irrespective of its previous condition.",Security deposit,risky,S28,3,risky,risky,True,True
+"Permission to sublet may be revoked retroactively, allowing fees to be imposed for previously authorised occupancy.",Guests and subletting,risky,S29,4,risky,fair,True,False
+Restoration fees for a supply disconnected before the resident took possession shall be added to the first month's outgoings.,Utilities and additional charges,risky,S30,1,fair,risky,False,True
+After emergency entry the owner shall inform the resident of the reason and any action taken as soon as reasonably possible.,Landlord access and privacy,fair,S31,2,risky,fair,False,True
+Short visits by friends and relatives are permitted provided the agreed capacity and reasonable conduct rules are observed.,Guests and subletting,fair,S32,2,fair,fair,True,True
+Continued use of the premises after an unread email shall be treated as the tenant's electronic signature to revised terms.,Dispute resolution and other terms,risky,S33,5,risky,risky,True,True
+The owner shall identify the purpose and expected duration of planned repair access in the appointment message.,Landlord access and privacy,fair,S34,4,fair,fair,True,True
+A landlord-operated lift shall be maintained by the building operator; disruptions shall be reported to occupants.,Maintenance and repairs,fair,S35,1,fair,fair,True,True
+A deposit shortfall discovered after refund may be pursued through ordinary dispute procedures with evidence of the loss.,Security deposit,fair,S36,1,risky,fair,False,True
+The final account shall include redecorating all surfaces to the owner's current preferred colour scheme.,Security deposit,risky,S37,2,risky,risky,True,True
+The security amount shall track the owner's periodically revised estimate of market rental value and must be topped up on demand.,Security deposit,risky,S38,4,risky,risky,True,True
+Every new hairline crack observed after possession shall be treated as damage caused by furniture placement.,Property damage and liability,risky,S39,2,risky,risky,True,True
+Any statutory withholding required from a rental payment shall be recognised on production of the relevant evidence.,Rent and late fees,fair,S40,5,fair,fair,True,True
+Undisputed principal may be paid while the parties examine a disputed late fee.,Rent and late fees,fair,S41,2,fair,fair,True,True
+Window seals and external weatherproofing shall be maintained by the owner unless damage results from the tenant's actions.,Maintenance and repairs,fair,S42,5,fair,fair,True,True
+"If an agreed appointment must be rescheduled, the notifying party shall offer a reasonable alternative.",Landlord access and privacy,fair,S43,3,fair,fair,True,True
+Any occupation during a calendar month attracts that month's entire rental amount even if possession was offered late.,Rent and late fees,risky,S44,1,risky,risky,True,True
+The tenant must supply passwords to connected household devices to facilitate general property supervision.,Landlord access and privacy,risky,S45,1,risky,risky,True,True
+A genuine house-sitting arrangement during brief travel may be notified to the owner under the agreed occupancy rules.,Guests and subletting,fair,S46,3,fair,fair,True,True
+Notice is valid only upon personal delivery to the owner during a two-hour interval selected each month.,Termination and eviction,risky,S47,4,risky,risky,True,True
+Optional parking spaces may be rented at the disclosed tariff under a separate signed arrangement.,Utilities and additional charges,fair,S48,5,fair,fair,True,True
+The facilities contribution is subject to periodic adjustment for general market conditions as assessed by the owner.,Utilities and additional charges,risky,S49,5,risky,fair,True,False
+All outstanding building utility liabilities discovered after departure shall be recoverable from the last occupier regardless of billing period.,Utilities and additional charges,risky,S50,2,risky,risky,True,True
+Any person claiming to act for the landlord may issue instructions that are binding on the tenant until independently disproved.,Dispute resolution and other terms,risky,S51,3,risky,risky,True,True
+The landlord may retain all consumption-linked electricity rebates while charging the occupant for unreduced metered usage.,Utilities and additional charges,risky,S52,4,risky,risky,True,True
+The owner may distribute tenant information to marketing partners and retain it indefinitely as part of the letting service.,Dispute resolution and other terms,risky,S53,5,risky,risky,True,True
+Future house rule publications rank above the signed rental terms in all cases of inconsistency.,Dispute resolution and other terms,risky,S54,1,risky,risky,True,True
+A tenant may secure a private storage cupboard provided access to essential building controls remains available.,Landlord access and privacy,fair,S55,2,fair,risky,True,False
+A receipt specifying the refundable nature and amount of the caution deposit shall be issued upon collection.,Security deposit,fair,S56,3,fair,fair,True,True
+Application for internet installation authorises the manager to inspect unrelated electronic equipment and retain device identifiers.,Tenant responsibilities,risky,S57,4,risky,risky,True,True
+"For security verification, management may install recording equipment capable of observing activity in privately occupied rooms.",Landlord access and privacy,risky,S58,5,risky,fair,True,False
+Any proposed renewal increase shall be communicated before the resident decides whether to renew.,Rent and late fees,fair,S59,5,fair,fair,True,True
+Discounts previously granted may be reclaimed whenever the tenant declines a proposed renewal.,Rent and late fees,risky,S60,2,fair,fair,False,False
+Engagement of a domestic worker requires exclusive use of an agency affiliated with the landlord at the agency's prevailing rate.,Tenant responsibilities,risky,S61,3,risky,risky,True,True
+The owner shall provide written acknowledgement of returned keys and the date on which possession was delivered.,Termination and eviction,fair,S62,4,fair,fair,True,True
+"Where possession is required for the owner's personal use, termination shall comply with notice obligations and tenant protections.",Termination and eviction,fair,S63,1,fair,fair,True,True
+"Whenever a shared gate is damaged, the first resident who reports it shall be billed for the complete repair.",Property damage and liability,risky,S64,3,risky,fair,True,False
+Any correspondence challenging the owner's interpretation shall make the tenant liable for all advisory and legal costs incurred by the owner.,Dispute resolution and other terms,risky,S65,5,risky,risky,True,True
+"The resident may engage domestic help subject to lawful, proportionate building security requirements.",Tenant responsibilities,fair,S66,2,risky,fair,False,True
+"Whenever the building's water bill cannot be obtained, the manager's informal estimate shall be binding without reconciliation.",Utilities and additional charges,risky,S67,4,risky,fair,True,False
+The occupier shall not store unlawfully hazardous materials; ordinary household cleaning products may be kept safely.,Tenant responsibilities,fair,S68,4,fair,fair,True,True
+A sum held against an unissued electricity invoice shall reflect estimated usage; the rest of the advance is due on the normal refund date.,Security deposit,fair,S69,1,risky,fair,False,True
+Both parties shall receive copies of the signed agreement and referenced schedules.,Dispute resolution and other terms,fair,S70,3,fair,fair,True,True
+The landlord may withdraw written consent at any time and charge for conduct that took place before the withdrawal.,Dispute resolution and other terms,risky,S71,5,risky,fair,True,False
+A request to install a broadband cable through a common wall shall include reasonable details of the proposed installation.,Tenant responsibilities,fair,S72,1,fair,fair,True,True
+Residents shall ensure that visitors vacate common facilities at their closing time in accordance with disclosed rules.,Guests and subletting,fair,S73,3,fair,fair,True,True
+The occupier shall accommodate inspections at times reasonably selected by the owner without a right to propose alternatives.,Landlord access and privacy,risky,S74,2,risky,risky,True,True
+The tenant shall bear agreed rent during a valid notice period unless the parties lawfully agree otherwise.,Termination and eviction,fair,S75,4,fair,fair,True,True
+Reports of active water leakage shall be accepted through the emergency contact as well as the maintenance portal.,Maintenance and repairs,fair,S76,5,fair,fair,True,True
+The resident shall seek consent before granting another person exclusive occupation of a room in exchange for rent.,Guests and subletting,fair,S77,5,risky,fair,False,True
+"The manager's unsigned photographs, regardless of date or location, shall establish the tenant's responsibility for damage.",Property damage and liability,risky,S78,1,risky,fair,True,False
+A non-enforcement decision on one occasion does not permanently waive a contractual right unless expressly agreed.,Dispute resolution and other terms,fair,S79,2,risky,fair,False,True
+A removable stain on one cushion triggers replacement of the entire matching living room suite at the tenant's expense.,Property damage and liability,risky,S80,4,risky,risky,True,True
+Advance rental instalments shall be credited against the precise months listed in the receipt.,Rent and late fees,fair,S81,1,fair,fair,True,True
+"The occupier accepts financial responsibility for every incident inside the unit irrespective of negligence, ownership or control.",Property damage and liability,risky,S82,3,risky,risky,True,True
+A replacement tenant proposed upon early surrender may be considered against reasonable objective eligibility criteria.,Guests and subletting,fair,S83,4,fair,fair,True,True
+A move-out notice may be delivered to the designated email address and receipt confirmed by the agent.,Termination and eviction,fair,S84,5,fair,fair,True,True
+The parties shall document damage with dated evidence and consider each other's explanations before agreeing costs.,Property damage and liability,fair,S85,2,fair,fair,True,True
+Use of an accessible entrance by a non-resident is restricted to those paying a special access supplement.,Guests and subletting,risky,S86,1,risky,risky,True,True
+Any clause invalidated by mandatory law shall be automatically replaced by whichever provision most closely preserves the owner's expected financial benefit.,Dispute resolution and other terms,risky,S87,2,fair,risky,False,True
+"Amendments affecting rent, duration or deposit shall require a signed written agreement by both parties.",Dispute resolution and other terms,fair,S88,3,fair,fair,True,True
+The resident must replenish the advance within three days whenever the owner allocates part of it to anticipated expenses.,Security deposit,risky,S89,4,risky,risky,True,True
+Deductions for a broken chair are limited to reasonable restoration costs or its depreciated replacement value.,Security deposit,fair,S90,1,fair,fair,True,True
+A temporary caregiver may attend the dwelling subject to reasonable building access measures.,Guests and subletting,fair,S91,2,fair,fair,True,True
+"Once a property is listed for sale, the selling agent may place a shared-code key safe at the door without further consent.",Landlord access and privacy,risky,S92,3,risky,fair,True,False
+Emergency exit doors may be locked by residents on the manager's instructions whenever building security staff are unavailable.,Tenant responsibilities,risky,S93,4,risky,risky,True,True
+The tenant shall keep balconies reasonably free from obstructions and observe applicable fire safety requirements.,Tenant responsibilities,fair,S94,5,fair,fair,True,True
+Each party is responsible for their own proven negligence to the extent provided by applicable law.,Property damage and liability,fair,S95,1,fair,fair,True,True
+A resident consulting outside advice about a draft amendment shall be charged the owner's administrative review expenses.,Dispute resolution and other terms,risky,S96,2,fair,risky,False,True
+A drain blockage will be assessed for cause before the costs of clearance are allocated.,Maintenance and repairs,fair,S97,3,fair,fair,True,True
+Failure to purchase insurance through the owner's preferred intermediary makes the resident responsible for all losses suffered by the owner.,Property damage and liability,risky,S98,4,risky,risky,True,True
+Loss of a rented furnishing caused by a verified burglary shall be assessed according to the parties' responsibilities and applicable law.,Property damage and liability,fair,S99,5,fair,fair,True,True
+The tenant may appoint a representative to attend the closing inspection and receive a copy of the findings.,Security deposit,fair,S100,1,fair,fair,True,True
+Payment to the previously designated account after an unverified text announcing new details is automatically treated as non-payment.,Rent and late fees,risky,S101,3,risky,risky,True,True
+Later tariff increases shall apply retrospectively to all consumption since the tenancy commenced.,Utilities and additional charges,risky,S102,5,risky,fair,True,False
+Household decoration shall comply with reasonable restrictions relating to safety and permanent damage.,Tenant responsibilities,fair,S103,2,fair,fair,True,True
+A photograph of the interior shared on a personal social account shall be deemed advertising for unauthorised lodging.,Guests and subletting,risky,S104,4,risky,fair,True,False
+The tenant shall bear the reasonable cost of repairing unauthorised paintwork to the affected area.,Property damage and liability,fair,S105,3,fair,fair,True,True
+Annual replacement of ageing appliance components is included in the resident's routine housekeeping duties.,Maintenance and repairs,risky,S106,1,risky,risky,True,True
+The resident contributes towards emergency lift reconstruction in addition to the maintenance amount fixed for the term.,Maintenance and repairs,risky,S107,2,risky,risky,True,True
+Closure of the recreational facilities does not suspend their separately charged user fees for the duration of the closure.,Utilities and additional charges,risky,S108,4,risky,risky,True,True
+Security logs of guests may be shared with prospective landlords and employers at the property manager's discretion.,Landlord access and privacy,risky,S109,5,risky,risky,True,True
+The resident must accept replacement equipment of any condition as a full discharge of outstanding repair requests.,Maintenance and repairs,risky,S110,4,risky,fair,True,False
+Unoccupied flats shall be excluded from the allocation denominator so their share of common charges is passed to existing tenants.,Utilities and additional charges,risky,S111,2,fair,fair,False,False
+The owner may prohibit ordinary laundering in the flat for aesthetic reasons and require use of an affiliated paid laundry.,Tenant responsibilities,risky,S112,3,risky,risky,True,True
+A resident's identity verification details shall be collected through a disclosed secure process for a defined purpose.,Landlord access and privacy,fair,S113,4,fair,fair,True,True
+Guests staying beyond a disclosed reasonable period may be subject to an occupancy review.,Guests and subletting,fair,S114,5,fair,fair,True,True
+The resident may obtain a second estimate where the proposed restoration cost appears unreasonable.,Property damage and liability,fair,S115,1,fair,fair,True,True
+"Rent shall rise by the greater of inflation or the manager's estimated neighbourhood appreciation, with no calculation disclosed.",Rent and late fees,risky,S116,2,risky,risky,True,True
+A guest using the communal guest parking area shall follow the published parking limits and tariffs.,Guests and subletting,fair,S117,4,fair,fair,True,True
+Any liability for damage caused by an authorised contractor shall follow responsibility for that contractor's actions.,Property damage and liability,fair,S118,3,risky,fair,False,True
+"A complaint must be submitted to the owner's internal committee before the resident may seek any external assistance, regardless of urgency.",Dispute resolution and other terms,risky,S119,5,risky,risky,True,True
+A meter reader may access the common meter cabinet at reasonable hours without entering the dwelling.,Landlord access and privacy,fair,S120,2,fair,fair,True,True
+Any ceiling damage found within the tenant's dwelling shall be recoverable directly from that tenant.,Property damage and liability,risky,S121,5,fair,fair,False,False
+"The parties may agree to release the deposit in instalments, provided amounts and dates are recorded and signed by both.",Security deposit,fair,S122,5,fair,fair,True,True
+The charges for a prepaid utility meter shall reflect the published tariff and applicable taxes without undisclosed multipliers.,Utilities and additional charges,fair,S123,3,fair,fair,True,True
+The owner may reject the entire monthly remittance until the resident pays a contested surcharge.,Rent and late fees,risky,S124,4,risky,risky,True,True
+The owner shall replace a defective supplied smoke alarm at the owner's cost; the tenant shall report any warning signal.,Maintenance and repairs,fair,S125,1,fair,fair,True,True
+The owner may reject a safe repair solely to upgrade to a higher-specification fixture and recover all upgrade costs from the resident.,Property damage and liability,risky,S126,3,risky,risky,True,True
+A bicycle may be stored in the designated area subject to reasonable shared-access rules.,Tenant responsibilities,fair,S127,2,fair,fair,True,True
+A rent concession during an agreed interruption of occupancy shall be recorded in the temporary relocation arrangement.,Rent and late fees,fair,S128,4,fair,fair,True,True
+The tenant shall replace depleted remote-control batteries but need not replace a failed appliance through normal use.,Maintenance and repairs,fair,S129,5,fair,fair,True,True
+Rent remains fixed throughout the contracted period unless an expressly agreed variation is signed.,Rent and late fees,fair,S130,5,fair,fair,True,True
+"The tenant shall return any borrowed communal equipment in substantially the condition in which it was supplied, allowing normal use.",Tenant responsibilities,fair,S131,2,risky,fair,False,True
+Payment of several months in advance is treated as a separate commitment fee unless the owner expressly elects to allocate it to rent.,Rent and late fees,risky,S132,3,risky,risky,True,True
+Respectful inspection of the tenancy shall not extend to the resident's private correspondence.,Landlord access and privacy,fair,S133,4,fair,fair,True,True
+Marketing appointments may be booked throughout business hours without confirmation once a notice of sale has been issued.,Landlord access and privacy,risky,S134,4,risky,fair,True,False
+Reimbursement for authorised work will be considered only against future rent after the tenancy is renewed.,Maintenance and repairs,risky,S135,5,fair,fair,False,False
+Shared accommodation occupants shall agree on the use of their private and common rooms within the stated lease boundaries.,Guests and subletting,fair,S136,1,fair,fair,True,True
+A report of suspected rule-breaking shall constitute an emergency allowing the manager to access the flat unannounced.,Landlord access and privacy,risky,S137,2,risky,risky,True,True
+A serious nuisance allegation shall be addressed using documented evidence and applicable notice procedures.,Termination and eviction,fair,S138,3,fair,fair,True,True
+Images gathered during inspection may be used in promotional materials without separate permission from the resident.,Landlord access and privacy,risky,S139,2,fair,fair,False,False
+The parties shall photograph existing scratches and stains at possession so that these are excluded from the final deposit assessment.,Security deposit,fair,S140,3,fair,fair,True,True
+Bank details for refund shall be confirmed by the resident and payment confirmation supplied on remittance.,Security deposit,fair,S141,4,fair,fair,True,True
+A general maintenance notice authorises subsequent visits for any unrelated work considered useful by the owner.,Landlord access and privacy,risky,S142,1,risky,risky,True,True
+Each party may obtain independent advice before accepting a proposed variation.,Dispute resolution and other terms,fair,S143,2,fair,fair,True,True
+A change in the receiving bank account shall require authenticated written instructions from the owner.,Rent and late fees,fair,S144,5,risky,fair,False,True
+A tenant wishing to assign the remaining tenancy shall obtain the required written consent before transfer.,Guests and subletting,fair,S145,3,fair,fair,True,True
+"Where a supplied carpet has reached the end of its normal service life, replacement shall be treated as an owner expense absent additional damage.",Property damage and liability,fair,S146,4,risky,fair,False,True
+"Where serious damage renders the home uninhabitable, the tenant may exercise available termination rights without additional exit charges.",Termination and eviction,fair,S147,1,fair,fair,True,True
+"If a resident receives a formal notice concerning structural safety, it shall be passed promptly to the owner.",Tenant responsibilities,fair,S148,5,risky,fair,False,True
+Domestic housekeeping shall be performed by a service nominated by the manager and charged at an undisclosed monthly rate.,Tenant responsibilities,risky,S149,1,risky,fair,True,False
+Rent for an agreed mid-month commencement shall be apportioned by occupied calendar days.,Rent and late fees,fair,S150,5,fair,fair,True,True
+"If the resident overpays, the excess shall be refunded or credited to the next instalment as agreed.",Rent and late fees,fair,S151,3,fair,fair,True,True
+No personal items shall be moved during a non-emergency condition inspection without permission.,Landlord access and privacy,fair,S152,4,fair,fair,True,True
+Water ingress around windows is classified as a domestic cleaning matter for which the owner has no maintenance duty.,Maintenance and repairs,risky,S153,1,risky,risky,True,True
+Any retained key shall be securely held and used only for agreed access or immediate safety needs.,Landlord access and privacy,fair,S154,5,fair,fair,True,True
+Copies of identity cards shall remain displayed in the management office where other occupants may inspect them.,Landlord access and privacy,risky,S155,2,fair,fair,False,False
+Personal data collected for tenancy administration shall be used for disclosed legitimate purposes and protected appropriately.,Dispute resolution and other terms,fair,S156,3,fair,fair,True,True
+A lockbox for sale viewings may be installed only with the tenant's express agreement and safeguards for key use.,Landlord access and privacy,fair,S157,4,fair,fair,True,True
+The cost of making good any wall marks shall include replacement of the entire wall finish even for approved minor picture fittings.,Tenant responsibilities,risky,S158,1,risky,risky,True,True
+The resident may opt out of a separately priced optional gym membership without affecting occupancy rights.,Utilities and additional charges,fair,S159,2,fair,risky,True,False
+The tenant may surrender early on the terms set out in the signed break clause and handover arrangement.,Termination and eviction,fair,S160,4,fair,fair,True,True
+A resident vacating at expiry shall have reasonable access to common areas for removal of belongings.,Termination and eviction,fair,S161,5,fair,fair,True,True
+A duplicate key may be issued to any contractor assigned work in the building for convenient access to individual flats.,Landlord access and privacy,risky,S162,1,fair,risky,False,True
+The tenant shall take reasonable measures to minimise damage following discovery of a leak without undertaking unsafe work.,Property damage and liability,fair,S163,2,fair,fair,True,True
+Any sharing of household expenses with an existing family member shall be deemed unauthorised paid subletting.,Guests and subletting,risky,S164,3,fair,fair,False,False
+The resident may contest an alleged breach through available legal remedies while complying with lawful orders.,Termination and eviction,fair,S165,4,fair,fair,True,True
+External contractors visiting private quarters must be identified by the owner before scheduled access.,Landlord access and privacy,fair,S166,5,risky,fair,False,True
+The lessor's building insurance remains their responsibility unless a specifically disclosed arrangement provides otherwise.,Property damage and liability,fair,S167,1,fair,fair,True,True
+"If the property changes hands, recovery of the advance is solely a matter between the occupier and purchaser regardless of whether funds were transferred.",Security deposit,risky,S168,3,risky,risky,True,True
+The payment date may be advanced in any month to accommodate the owner's cash-flow requirements.,Rent and late fees,risky,S169,2,risky,risky,True,True
+No increase in the refundable advance is due during the fixed term unless reciprocally agreed in writing.,Security deposit,fair,S170,5,fair,fair,True,True
+The tenant shall permit the installer to investigate a recurring fault in a recently fitted owner-supplied appliance.,Maintenance and repairs,fair,S171,1,fair,risky,True,False
+A commissioned valuation report permits the valuer to return repeatedly without arranging later appointments.,Landlord access and privacy,risky,S172,2,risky,risky,True,True
+Compliance with any checklist circulated on departure shall be required even if it imposes new obligations absent from the signed lease.,Tenant responsibilities,risky,S173,3,risky,risky,True,True
+The resident may air-dry clothes in areas designated by reasonable building rules disclosed at signing.,Tenant responsibilities,fair,S174,4,fair,fair,True,True
+Any tarnish found on supplied metal fittings will be treated as improper cleaning requiring new fittings.,Property damage and liability,risky,S175,5,risky,fair,True,False
+Reasonable steps should be taken to secure windows and doors when the residence is unoccupied.,Tenant responsibilities,fair,S176,4,fair,risky,True,False
+Inspection appointments shall proceed in the resident's absence whenever management cannot arrange attendance on its preferred date.,Landlord access and privacy,risky,S177,1,fair,fair,False,False
+An unanswered renewal proposal automatically creates a further fixed term carrying the owner's revised conditions.,Termination and eviction,risky,S178,2,risky,risky,True,True
+Either party may give written termination notice in accordance with the agreed period and mandatory legal requirements.,Termination and eviction,fair,S179,2,fair,fair,True,True
+An approved colour change shall entitle the owner to recover the expense of redecorating adjoining unaffected rooms.,Property damage and liability,risky,S180,5,risky,fair,True,False
+The owner may retain advance rent for released months as compensation even after accepting rent from a new occupant for those same dates.,Termination and eviction,risky,S181,1,risky,risky,True,True
+A departing co-tenant shall remain liable after the owner signs a new lease with a substitute and expressly accepts surrender.,Termination and eviction,risky,S182,5,risky,risky,True,True
+Notices sent to an agreed email address shall be retained with delivery details; changes of address may be recorded in writing.,Dispute resolution and other terms,fair,S183,2,fair,fair,True,True
+Any balance not in dispute shall be released while the parties resolve a contested repair invoice.,Security deposit,fair,S184,3,fair,fair,True,True
+The lessor may reassign rent credits between accounting periods without notifying the resident.,Rent and late fees,risky,S185,4,risky,risky,True,True
+The occupier must gross up every payment to compensate the owner for their personal income tax obligations regardless of the law.,Rent and late fees,risky,S186,1,risky,risky,True,True
+A visitor may be asked for necessary identification through the building's disclosed security procedure.,Guests and subletting,fair,S187,2,fair,fair,True,True
+The owner may repay the advance in monthly instalments determined by available rental proceeds from the next occupant.,Security deposit,risky,S188,3,risky,risky,True,True
+A relative collecting belongings is automatically personally responsible for the deceased tenant's entire outstanding contractual term.,Termination and eviction,risky,S189,4,risky,risky,True,True
+The resident agrees that night-shift working hours do not affect management's ability to conduct morning inspections without confirmation.,Landlord access and privacy,risky,S190,1,risky,risky,True,True
+The tenant's lawful request for a payment or complaint record shall not attract a retaliatory increase in charges.,Dispute resolution and other terms,fair,S191,2,fair,fair,True,True
+The tenant shall receive a final statement of apportioned utility costs when vacating.,Utilities and additional charges,fair,S192,4,fair,fair,True,True
+Failure to comply with any house rule may trigger cancellation without warning or opportunity to correct the conduct.,Termination and eviction,risky,S193,5,risky,risky,True,True
+"Where a survey requires measurements in the home, the surveyor's visit shall be arranged in advance.",Landlord access and privacy,fair,S194,4,fair,fair,True,True
+Electricity charges shall be calculated from readings of the unit's meter at the beginning and end of occupancy.,Utilities and additional charges,fair,S195,3,fair,risky,True,False
+A charge shall be imposed on the tenant for each home delivery solely for allowing the delivery person to approach the unit.,Guests and subletting,risky,S196,3,risky,risky,True,True
+An authorised manager shall provide evidence of their authority when requesting changes to payment or contractual arrangements.,Dispute resolution and other terms,fair,S197,1,fair,fair,True,True
+"When a utility company changes its tariff, the revised published rate applies to later consumption from the effective date.",Utilities and additional charges,fair,S198,2,risky,risky,False,False
+Mould on interior walls is deemed a ventilation issue attributable to the occupant irrespective of the source of dampness.,Maintenance and repairs,risky,S199,4,risky,risky,True,True
+The tenant shall compensate the owner for actual damage resulting from the tenant's negligent use of the premises.,Property damage and liability,fair,S200,5,risky,fair,False,True
+A refundable cable television equipment deposit shall be distinguished from subscription charges in the billing schedule.,Utilities and additional charges,fair,S201,2,fair,fair,True,True
+Relocation necessitated by an employer does not excuse a separate exit premium to be set when notice is received.,Termination and eviction,risky,S202,4,fair,fair,False,False
+An application to add a long-term occupant shall be assessed against lawful occupancy limits and the proposed contractual arrangement.,Guests and subletting,fair,S203,5,fair,fair,True,True
+Continued occupancy is conditional on providing the current work schedules and contact details of all household members every week.,Tenant responsibilities,risky,S204,1,risky,risky,True,True
+The owner shall remain responsible for the safety of common areas under their control.,Property damage and liability,fair,S205,3,fair,fair,True,True
+A resident shall maintain reasonable arrangements for receiving important tenancy communications.,Tenant responsibilities,fair,S206,1,fair,fair,True,True
+Backup power expenses shall include a proportion of the owner's generator financing costs in addition to the disclosed usage tariff.,Utilities and additional charges,risky,S207,2,risky,risky,True,True
+"If a repair presents immediate danger, the parties shall prioritise making the premises safe before discussing costs.",Maintenance and repairs,fair,S208,5,fair,fair,True,True
+Interest on a separately agreed deposit-bearing account shall be allocated according to the signed deposit schedule.,Security deposit,fair,S209,3,fair,fair,True,True
+The owner shall bear fees for the collection method they require; optional convenience services may be charged at disclosed cost.,Rent and late fees,fair,S210,4,fair,fair,True,True
+The parties may agree to a handover date different from the notice expiry and record any final payment adjustments.,Termination and eviction,fair,S211,3,fair,fair,True,True
+"Brokerage payable by the tenant, if agreed, shall be separately stated with the services and amount identified in advance.",Dispute resolution and other terms,fair,S212,1,fair,fair,True,True
+The resident is expected to operate supplied appliances according to reasonable instructions made available at handover.,Tenant responsibilities,fair,S213,2,fair,risky,True,False
+A joint tenant's requested release shall be considered under a documented substitution process accepted by the relevant parties.,Termination and eviction,fair,S214,4,fair,fair,True,True
+The occupier may nominate a trusted family member to assist with moving belongings on the handover day.,Guests and subletting,fair,S215,5,risky,risky,False,False
+"Any approved sublease shall define the period, permitted areas and continuing responsibilities of the original tenant.",Guests and subletting,fair,S216,1,fair,fair,True,True
+A written deduction schedule shall distinguish unpaid rent from other amounts and identify supporting invoices.,Security deposit,fair,S217,3,fair,fair,True,True
+An internet subscription supplied with the apartment may be renewed at a price mutually agreed before the next billing period.,Utilities and additional charges,fair,S218,2,fair,risky,True,False
+Emergency entry is permitted where immediate action is necessary to prevent serious harm or property loss.,Landlord access and privacy,fair,S219,4,fair,fair,True,True
+Entry by a non-resident caregiver is prohibited unless the landlord receives a separate care-related deposit.,Guests and subletting,risky,S220,4,risky,fair,True,False
+Any advance for piped gas consumption shall be reconciled once an actual bill is received.,Utilities and additional charges,fair,S221,5,fair,fair,True,True
+"If the tenant dies, the parties' representatives shall deal with remaining obligations according to applicable law and the estate arrangements.",Termination and eviction,fair,S222,1,fair,fair,True,True
+Written consent to minor decoration transfers responsibility for any later structural cracking in the surrounding wall to the resident.,Maintenance and repairs,risky,S223,2,risky,risky,True,True
+A transfer to the original payer's account shall discharge all refund obligations even after written notice that the account is closed.,Security deposit,risky,S224,3,risky,risky,True,True
+Receipt of a preliminary redevelopment proposal permits immediate withdrawal of all tenancy protections.,Termination and eviction,risky,S225,4,risky,fair,True,False
+The parties shall attempt good-faith discussion before formal proceedings without restricting urgent lawful remedies.,Dispute resolution and other terms,fair,S226,5,fair,fair,True,True
+The owner shall make reasonable arrangements to restore a failed supplied water heater and advise the tenant of progress.,Maintenance and repairs,fair,S227,3,fair,fair,True,True
+Management may impose a celebration fee on any domestic gathering even when no shared space or service is used.,Guests and subletting,risky,S228,1,risky,risky,True,True
+The lease permits social visits only if the owner approves each visitor's relationship with the resident in advance.,Guests and subletting,risky,S229,2,risky,risky,True,True
+The property office may suspend water supply pending resolution of contested building contributions.,Utilities and additional charges,risky,S230,3,risky,fair,True,False
+The owner may charge the resident for removing temporary decorations whenever they differ from the owner's preferred appearance.,Tenant responsibilities,risky,S231,2,risky,risky,True,True
+"If essential repair requires temporary removal of furniture, arrangements for reasonable safe storage shall be agreed first.",Maintenance and repairs,fair,S232,4,fair,fair,True,True
+Any request for assignment shall immediately make the remaining rental instalments payable irrespective of whether the request is accepted.,Guests and subletting,risky,S233,5,risky,risky,True,True
+All occupants must purchase new identity cards at a manager-set price whenever the building changes the card design.,Utilities and additional charges,risky,S234,1,risky,risky,True,True
+Missing furniture after a break-in shall be replaced by the tenant even where the owner failed to repair a defective entrance lock.,Property damage and liability,risky,S235,3,risky,risky,True,True
+A revision linked to the owner's mortgage instalments shall apply immediately upon any change in financing costs.,Rent and late fees,risky,S236,2,risky,risky,True,True
+Only the property manager may determine the condition of the unit for refund purposes; inspection records are not open to review.,Security deposit,risky,S237,4,risky,fair,True,False
+The owner may require every proposed substitute to pay a non-refundable consideration fee before even deciding whether substitution is possible.,Guests and subletting,risky,S238,5,risky,risky,True,True
+Any household substance on a list later circulated by the manager may be seized and disposed of without notice.,Tenant responsibilities,risky,S239,2,risky,risky,True,True
+A written arrears plan may divide overdue rent into agreed instalments without altering future obligations unless stated.,Rent and late fees,fair,S240,3,fair,fair,True,True
+Access to the service elevator for moving shall require a daily facilitation payment determined by the supervisor at the time of use.,Utilities and additional charges,risky,S241,4,risky,fair,True,False
+The resident must contract for an annual maintenance package nominated by the manager at whatever tariff the vendor quotes.,Maintenance and repairs,risky,S242,5,risky,risky,True,True
+A challenge to even one deduction suspends reimbursement of the entire security amount until final settlement.,Security deposit,risky,S243,1,risky,risky,True,True
+The pet security shall become a retention fee on move-out even where no animal-related loss has occurred.,Security deposit,risky,S244,2,risky,risky,True,True
+The landlord's preferred interpretation automatically controls when any two versions of the agreement differ.,Dispute resolution and other terms,risky,S245,3,risky,risky,True,True
+Every trip away from the premises shall be accompanied by submission of transport bookings and planned return details.,Landlord access and privacy,risky,S246,4,fair,fair,False,False
+Inspection intervals shall be reasonable and additional visits justified by specific concerns.,Landlord access and privacy,fair,S247,5,fair,fair,True,True
+"The owner may account for deposit deductions under a single heading of incidental expenses, with no breakdown required.",Security deposit,risky,S248,2,risky,risky,True,True
+The manager may correct clerical omissions retrospectively by inserting new payment obligations into the original schedule.,Dispute resolution and other terms,risky,S249,3,risky,risky,True,True
+The remaining term's rent becomes a lump-sum exit fee regardless of whether the owner incurs any loss.,Termination and eviction,risky,S250,4,risky,risky,True,True
+A party affected by a genuine event beyond reasonable control shall notify the other and seek an appropriate arrangement consistent with applicable law.,Dispute resolution and other terms,fair,S251,5,fair,fair,True,True
+"No emergency work may begin until the resident deposits the contractor's estimated fee, even for an owner's structural defect.",Maintenance and repairs,risky,S252,4,risky,risky,True,True
+Failure to follow an instruction not supplied to the occupant voids all appliance-related maintenance commitments.,Tenant responsibilities,risky,S253,1,risky,risky,True,True
+A delayed bank credit supported by a timely transfer receipt shall be investigated before fees are assessed.,Rent and late fees,fair,S254,2,fair,fair,True,True
+An early-exit charge shall be proportionate to the reasonable documented costs permitted under the agreement and applicable law.,Termination and eviction,fair,S255,5,fair,fair,True,True
+A processing charge accrues for every reminder sent in connection with the same missed instalment.,Rent and late fees,risky,S256,3,risky,risky,True,True
+"A modest disclosed late charge applies once to an overdue instalment after the agreed grace period, subject to applicable limits.",Rent and late fees,fair,S257,3,fair,fair,True,True
+Maintenance obligations arise only after the owner's office issues an approved ticket during business hours.,Maintenance and repairs,risky,S258,1,risky,risky,True,True
+A job transfer may be covered by a mutually agreed early release provision stating its notice and cost limits.,Termination and eviction,fair,S259,2,fair,fair,True,True
+Charges for shared laundry shall be disclosed before use and collected only for services actually requested.,Utilities and additional charges,fair,S260,5,fair,fair,True,True
+Water tank cleaning shall be undertaken on an agreed building schedule with reasonable advance notification of interruptions.,Maintenance and repairs,fair,S261,2,fair,fair,True,True
+"Property ownership taxes remain payable by the owner, while agreed consumption charges are borne by the resident.",Utilities and additional charges,fair,S262,5,risky,fair,False,True
+Surplus amounts credited to the rent ledger shall expire at the end of each quarter.,Rent and late fees,risky,S263,2,fair,fair,False,False
+All extermination expenses after the first week of occupancy shall be assigned to the resident without inquiry into the infestation source.,Maintenance and repairs,risky,S264,1,risky,risky,True,True
+The tenant shall obey applicable capacity limits on the unit and notify the owner of proposed permanent occupant changes.,Tenant responsibilities,fair,S265,3,fair,fair,True,True
+The tenant accepts that any inaccuracies in a translated agreement supplied by the landlord are solely the tenant's responsibility.,Dispute resolution and other terms,risky,S266,4,risky,risky,True,True
+The supervising manager's recommendation that a repair is occupant-related is sufficient for billing without further assessment.,Maintenance and repairs,risky,S267,2,risky,risky,True,True
+Registration for building laundry services automatically renews as a compulsory charge even after equipment is removed from service.,Utilities and additional charges,risky,S268,1,risky,risky,True,True
+The tenant shall not advertise the apartment for short-term paid accommodation without permission and required approvals.,Guests and subletting,fair,S269,3,fair,fair,True,True
+Personnel wearing the building's general service badge are entitled to access any occupied residence without a confirmed work order.,Landlord access and privacy,risky,S270,4,risky,risky,True,True
+The owner may address repeated substantiated disturbances caused by visitors through the ordinary breach process.,Guests and subletting,fair,S271,5,risky,fair,False,True
+A refundable holding payment shall be credited against the specified security amount once the tenancy commences.,Security deposit,fair,S272,1,fair,fair,True,True
+"The tenant must obtain prior consent to make permanent changes to the premises, with ordinary hanging of pictures treated separately.",Tenant responsibilities,fair,S273,5,risky,fair,False,True
+The owner shall return prepaid sums separately from deposit deductions when possession ends before a paid period expires by agreement.,Security deposit,fair,S274,2,fair,fair,True,True
+"Mediation may be arranged by mutual consent through an independent mediator, without limiting mandatory rights.",Dispute resolution and other terms,fair,S275,3,fair,fair,True,True
+All marks recorded at check-out shall be presumed to have arisen during occupation unless the resident produces independent proof to the contrary.,Security deposit,risky,S276,4,fair,risky,False,True
+A friend checking plants and mail while the resident is away automatically triggers a commercial subletting penalty.,Guests and subletting,risky,S277,4,risky,risky,True,True
+Notices left with any building employee shall be deemed delivered to the tenant even if they never reach the resident.,Dispute resolution and other terms,risky,S278,1,risky,risky,True,True
+The deposit is security rather than prepaid rent and cannot be applied to the last month except by written consent.,Security deposit,fair,S279,2,fair,fair,True,True
+The manager may institute daily checks for a period of its choosing following a minor housekeeping observation.,Landlord access and privacy,risky,S280,5,risky,risky,True,True
+A missing item listed on the jointly accepted inventory shall be investigated and valued reasonably if the tenant is responsible.,Property damage and liability,fair,S281,5,fair,fair,True,True
+The owner accepts no responsibility for possessions removed by contractors carrying out authorised work in the tenant's absence.,Maintenance and repairs,risky,S282,1,risky,risky,True,True
+The resident may host a small gathering while following occupancy and noise requirements.,Guests and subletting,fair,S283,2,fair,fair,True,True
+A percentage collection fee applies to all payments made through the sole account nominated by the manager.,Rent and late fees,risky,S284,3,risky,risky,True,True
+The resident shall pay the difference between the building's total meter and all amounts recovered from other flats.,Utilities and additional charges,risky,S285,4,risky,risky,True,True
+Each flat's share of common electricity shall follow the allocation formula stated in the lease.,Utilities and additional charges,fair,S286,1,fair,fair,True,True
+"If the owner withdraws a termination notice and the tenant agrees to remain, the revised arrangement shall be confirmed in writing.",Termination and eviction,fair,S287,4,fair,fair,True,True
+Water damage originating in an upstairs flat shall be investigated before liability is allocated among responsible parties.,Property damage and liability,fair,S288,2,fair,fair,True,True
+The resident shall reimburse any building loss occurring on the same day as a guest visit even if unrelated to the guest.,Guests and subletting,risky,S289,3,risky,risky,True,True
+A missed inspection appointment attracts a fixed charge even when management changes the time on short notice.,Landlord access and privacy,risky,S290,5,risky,risky,True,True
+"Routine servicing of the supplied air conditioner is arranged annually by the owner, with resident-caused damage billed separately.",Maintenance and repairs,fair,S291,4,fair,risky,True,False
+The tenant must retain copies of each visitor's personal identity documents and surrender them for permanent management storage.,Guests and subletting,risky,S292,1,risky,risky,True,True
+Guest parking charges apply to all visitors even those arriving on foot or by public transport.,Guests and subletting,risky,S293,5,risky,fair,True,False
+Ordinary corrosion in bathroom fittings shall be addressed through maintenance rather than tenant damage charges.,Property damage and liability,fair,S294,2,fair,fair,True,True
+Reasonable enforcement costs may be recoverable from a party responsible for a substantial breach where documented and legally permitted.,Dispute resolution and other terms,fair,S295,3,fair,fair,True,True
+Delivery personnel shall follow reasonable entry procedures and be permitted access consistent with building rules.,Guests and subletting,fair,S296,1,fair,fair,True,True
+Any increase required by a mutually selected index shall follow the published calculation and contractual notice procedure.,Rent and late fees,fair,S297,2,fair,fair,True,True
+The manager may confiscate a bicycle left outside the preferred rack and retain it until unrelated rent arrears are settled.,Tenant responsibilities,risky,S298,3,risky,risky,True,True
+Any new municipal levy on the ownership of the premises shall be passed through to the tenant as a service expense.,Utilities and additional charges,risky,S299,5,risky,fair,True,False
+A dishonoured cheque results in forfeiture of all future payment grace periods and acceleration of the year's rent.,Rent and late fees,risky,S300,2,risky,risky,True,True
+A cheque returned unpaid may attract documented bank charges and the tenant shall be offered an alternate payment method.,Rent and late fees,fair,S301,3,fair,fair,True,True
+The parties shall record which existing utility accounts the tenant is authorised to use or transfer.,Utilities and additional charges,fair,S302,4,fair,fair,True,True
+The owner may recover an unspecified brokerage contribution from the resident at each renewal even where no broker is involved.,Dispute resolution and other terms,risky,S303,5,risky,risky,True,True
+The building association's disclosed move-in booking fee shall be paid once against a receipt.,Utilities and additional charges,fair,S304,3,fair,fair,True,True
+All bank charges associated with holding the owner's pooled deposit account shall be recovered from the resident's security.,Security deposit,risky,S305,1,risky,risky,True,True
+Any interruption beyond the owner's control releases the owner from every contractual obligation while the resident's duties continue unchanged.,Dispute resolution and other terms,risky,S306,4,risky,risky,True,True
+The resident may receive repair technicians they have lawfully arranged subject to proportionate security rules.,Guests and subletting,fair,S307,5,fair,fair,True,True
+Use of any alternative repair provider invalidates all maintenance obligations of the lessor for the remaining term.,Maintenance and repairs,risky,S308,2,risky,risky,True,True
+Loss of a single access card will entitle management to retain the entire caution amount as a security precaution.,Security deposit,risky,S309,3,risky,risky,True,True
+The resident may request permission to appoint another qualified technician if the nominated vendor cannot attend promptly.,Maintenance and repairs,fair,S310,5,risky,fair,False,True
+All personal cupboards shall remain accessible for the manager's inventory of items kept on the premises.,Landlord access and privacy,risky,S311,1,risky,risky,True,True
+The tenant remains accountable for damage actually caused by their invited guests.,Guests and subletting,fair,S312,4,fair,risky,True,False
+An accidental spill on a supplied sofa may be charged at the evidenced cost of necessary cleaning or restoration.,Property damage and liability,fair,S313,1,fair,fair,True,True
+A standard professional cleaning fee shall be retained on departure even if the dwelling requires no cleaning.,Security deposit,risky,S314,2,risky,risky,True,True
+Any portion of a shared solar electricity credit attributable to the tenant's metered consumption shall reduce the relevant bill.,Utilities and additional charges,fair,S315,3,fair,risky,True,False
+The utility collection agent may enter the living area to verify readings whenever payment is being collected.,Landlord access and privacy,risky,S316,4,risky,risky,True,True
+The occupier is responsible for ordinary cleaning of the private kitchen and bathroom.,Tenant responsibilities,fair,S317,5,fair,fair,True,True
+"Within thirty days of surrendering the keys, the owner shall refund the deposit less itemised losses attributable to the occupier.",Security deposit,fair,S318,1,risky,risky,False,False
+The owner may charge both the inclusive maintenance amount and a separate compulsory waste management fee introduced during the term.,Utilities and additional charges,risky,S319,5,risky,risky,True,True
+Reasonable residential work from home is permitted provided it creates no nuisance and complies with applicable restrictions.,Tenant responsibilities,fair,S320,3,fair,fair,True,True
+For joint tenants the agreed total monthly rent remains the amount in the schedule notwithstanding how they split payment.,Rent and late fees,fair,S321,4,fair,risky,True,False
+An early departure request may be declined until the owner secures a replacement prepared to pay a higher rent.,Termination and eviction,risky,S322,1,risky,risky,True,True
+A list of house rules shall be supplied before signature and updates shall be reasonable and consistent with the tenancy.,Dispute resolution and other terms,fair,S323,2,fair,fair,True,True
+All blockages reported after commencement shall be chargeable to the tenant even if the obstruction is in a shared sewer.,Maintenance and repairs,risky,S324,3,risky,fair,True,False
+"Tolerance of a minor breach by the lessor shall not affect the lessor's rights, but any delay by the tenant in making a complaint permanently extinguishes it.",Dispute resolution and other terms,risky,S325,4,fair,fair,False,False
+The lessor's regular business consultant shall determine disputes conclusively and need not disclose any relationship with the owner.,Dispute resolution and other terms,risky,S326,5,risky,fair,True,False
+An overstay in a communal facility by an unidentified visitor allows penalties to be levied on every tenant on the visitor's floor.,Guests and subletting,risky,S327,3,risky,risky,True,True
+Any visitor entry record shall be kept only as needed for disclosed building security purposes.,Landlord access and privacy,fair,S328,1,fair,fair,True,True
+"A fire originating in a faulty concealed owner-supplied installation shall be addressed by the owner, subject to applicable rights.",Property damage and liability,fair,S329,2,fair,fair,True,True
+An electronic receipt shall identify the period to which each payment relates.,Rent and late fees,fair,S330,4,fair,fair,True,True
+"The resident must bear all equipment loss claims arising under the owner's television account, including claims for devices elsewhere.",Utilities and additional charges,risky,S331,5,risky,risky,True,True
+Only the date of manual reconciliation by the owner's accountant determines whether a payment is late.,Rent and late fees,risky,S332,1,risky,risky,True,True
+"Where the tenant requests additional access credentials, the stated actual issuance cost may be charged.",Utilities and additional charges,fair,S333,2,fair,fair,True,True
+The owner may revise the tenancy schedule by distributing a new version through the building messaging group.,Dispute resolution and other terms,risky,S334,3,risky,risky,True,True
+"Release of the advance shall await the owner's final satisfaction, without a prescribed time for settlement.",Security deposit,risky,S335,4,risky,fair,True,False
+"A multilingual version of the agreement may be provided, with material discrepancies addressed through a mutually agreed correction.",Dispute resolution and other terms,fair,S336,1,fair,fair,True,True
+An optional furnished-unit premium is included in the monthly total specified in the rent schedule.,Rent and late fees,fair,S337,5,risky,risky,False,False
+"Where a building is scheduled for demolition, required relocation notices and any applicable tenant entitlements shall be observed.",Termination and eviction,fair,S338,2,fair,fair,True,True
+Consent previously granted by the owner shall be recorded so the parties can verify its scope and duration.,Dispute resolution and other terms,fair,S339,3,fair,fair,True,True
+Failed transactions through the owner's designated portal incur a delay surcharge even where the portal itself is unavailable.,Rent and late fees,risky,S340,2,risky,risky,True,True
+Any alarm code required for emergency service shall be exchanged through a secure arrangement agreed by the resident.,Landlord access and privacy,fair,S341,1,fair,fair,True,True
+Ordinary fading of curtains from sunlight does not constitute compensable damage.,Property damage and liability,fair,S342,3,risky,fair,False,True
+"If an individual provision is unenforceable, the remainder shall continue where permitted by law.",Dispute resolution and other terms,fair,S343,5,fair,fair,True,True
+The resident shall dispose of household refuse at the designated collection points and comply with disclosed segregation rules.,Tenant responsibilities,fair,S344,4,fair,fair,True,True
+A temporary concession in rent shall be documented with its expiry date and any repayment conditions.,Rent and late fees,fair,S345,4,fair,fair,True,True
+The full caution money may remain with the lessor until the utility company has closed every outstanding account for the building.,Security deposit,risky,S346,1,risky,risky,True,True
+"A complaint about noise, whether corroborated or not, automatically incurs an amount set by the complainant.",Tenant responsibilities,risky,S347,2,risky,fair,True,False
+Any reasonable reimbursement for a necessary approved repair made by the resident shall be settled against the invoice.,Maintenance and repairs,fair,S348,3,fair,fair,True,True
+Waste collection fees are included in the monthly maintenance amount unless an additional service is separately requested.,Utilities and additional charges,fair,S349,5,risky,fair,False,True
+A fixed gas advance is charged in every billing cycle in addition to the full actual consumption invoice.,Utilities and additional charges,risky,S350,3,risky,risky,True,True
+The landlord may add items to the move-in inventory after departure before calculating compensation for missing contents.,Property damage and liability,risky,S351,2,risky,risky,True,True
+Outstanding rent authorises building staff to disable the occupier's access card as an interim recovery measure.,Termination and eviction,risky,S352,4,risky,risky,True,True
+Any property remaining after the handover appointment immediately becomes the owner's property without notice.,Termination and eviction,risky,S353,5,risky,risky,True,True
+"If possession cannot be offered by the agreed commencement date and the applicant declines a revised date, the refundable advance shall be repaid.",Security deposit,fair,S354,5,fair,fair,True,True
+Changes in marital or family status require renegotiation of the tenancy at a rent determined by the landlord.,Tenant responsibilities,risky,S355,1,risky,risky,True,True
+"When a renewal proposal is rejected, the tenancy shall end in accordance with existing termination provisions.",Termination and eviction,fair,S356,2,fair,fair,True,True
+"If a storm breaks external glazing, the owner shall arrange restoration unless the resident's own conduct materially contributed.",Property damage and liability,fair,S357,3,fair,risky,True,False
+"Furniture usage charges may be separately introduced after possession, although the home was advertised and let as furnished.",Rent and late fees,risky,S358,4,fair,risky,False,True
+Errors in the contact or inventory schedule may be rectified with acknowledgement by both parties.,Dispute resolution and other terms,fair,S359,3,fair,fair,True,True
+The resident shall be allowed a reasonable opportunity to correct a clerical error in the payment reference.,Rent and late fees,fair,S360,5,fair,fair,True,True
+"Where a payment gateway fails, the resident may use a documented alternative account notified by the owner.",Rent and late fees,fair,S361,2,risky,risky,False,False
+"Where a pet deposit is agreed, it shall cover documented pet-related damage and any unused amount shall be returned.",Security deposit,fair,S362,4,fair,fair,True,True
+Monthly occupancy charges are payable by the seventh day through any listed payment channel.,Rent and late fees,fair,S363,5,risky,risky,False,False
+A utility dispute shall be handled through the billing process without disrupting essential services except as lawfully required.,Utilities and additional charges,fair,S364,1,fair,fair,True,True
+The owner shall provide copies of invoices supporting separately billed power backup usage.,Utilities and additional charges,fair,S365,3,risky,fair,False,True
+"The payment ledger shall be available upon reasonable request, including credits and reversals.",Rent and late fees,fair,S366,2,fair,fair,True,True
+A visitor requiring temporary wheelchair access may use available accessible routes under building safety procedures.,Guests and subletting,fair,S367,4,fair,fair,True,True
+"If any bilingual description creates uncertainty about a material obligation, the parties shall clarify the wording before enforcement.",Dispute resolution and other terms,fair,S368,5,fair,fair,True,True
+A proposed non-renewal shall be communicated as required by the agreed notice provisions and applicable protections.,Termination and eviction,fair,S369,1,fair,fair,True,True
+The tenant shall promptly report a lost building access card and cooperate with reasonable security measures.,Tenant responsibilities,fair,S370,3,fair,fair,True,True
+Management may order an occupant to leave based solely on anonymous complaints from the building group chat.,Termination and eviction,risky,S371,4,risky,risky,True,True
+Reporting the loss of an access card constitutes an admission of responsibility for any subsequent security incident in the building.,Tenant responsibilities,risky,S372,5,risky,risky,True,True
+The parties will schedule non-urgent cosmetic repairs at a convenient time without affecting necessary safety work.,Maintenance and repairs,fair,S373,1,fair,fair,True,True
+Any improperly sorted refuse found near the tenant's floor shall be charged to that tenant without evidence of its origin.,Tenant responsibilities,risky,S374,2,fair,risky,False,True
+All residents must ensure that neighbouring balconies comply with safety rules and bear penalties for non-compliance by others.,Tenant responsibilities,risky,S375,5,fair,fair,False,False
+A tenant who discovers termites shall report them promptly; structural treatment remains the owner's responsibility.,Maintenance and repairs,fair,S376,3,risky,risky,False,False
+Ledger entries certified internally by the manager constitute conclusive evidence of arrears.,Rent and late fees,risky,S377,4,risky,risky,True,True
+A repainting request permits the manager to postpone unrelated functional repairs until cosmetic work has been completed.,Maintenance and repairs,risky,S378,3,risky,risky,True,True
+Full rent is due during closure for owner-initiated renovations even where the resident cannot occupy any part of the home.,Rent and late fees,risky,S379,3,risky,risky,True,True
+An annual change in common-service charges shall be evidenced by the building association's revised statement and advance notice.,Utilities and additional charges,fair,S380,1,fair,fair,True,True
+Discolouration of fabrics from exposure to daylight shall render the resident liable for a complete set of new soft furnishings.,Property damage and liability,risky,S381,2,risky,risky,True,True
+"If the lessor agrees to release the resident early, prepaid rent for the unused period shall be settled according to that agreement.",Termination and eviction,fair,S382,5,fair,fair,True,True
+"Management may apply a private conversion factor to metered units when calculating electricity costs, without revealing the factor.",Utilities and additional charges,risky,S383,1,risky,risky,True,True
+The resident indemnifies the lessor against all workmanship defects arising from visits by the lessor's own repair workers.,Property damage and liability,risky,S384,3,risky,risky,True,True
+Only visitors whose professions appear on a management-approved list may enter the private residence.,Guests and subletting,risky,S385,2,risky,risky,True,True
+Management may demand an access-control fee for allowing invited guests to use ordinary living areas included in the resident's lease.,Guests and subletting,risky,S386,4,risky,risky,True,True
+Every overnight visitor shall be considered a permanent additional resident for rent calculation purposes.,Guests and subletting,risky,S387,5,fair,fair,False,False
+The tenant shall advise management of an updated emergency contact when reasonably practicable.,Tenant responsibilities,fair,S388,4,fair,fair,True,True
+Pest treatment following evidence of pre-existing infestation shall be arranged by the lessor.,Maintenance and repairs,fair,S389,1,fair,fair,True,True
+"Should handover be postponed by the owner, all advance payments remain committed until replacement accommodation is secured.",Security deposit,risky,S390,3,risky,fair,True,False
+The resident shall bear the cost of replacing all building locks if the original supplied cylinder fails mechanically.,Maintenance and repairs,risky,S391,5,risky,risky,True,True
+The landlord may notify non-renewal after expiry and charge increased daily occupancy fees for the resident's unavoidable packing period.,Termination and eviction,risky,S392,2,risky,risky,True,True
+Emergency access may be recorded solely in internal management records with no obligation to inform the occupier afterward.,Landlord access and privacy,risky,S393,1,risky,fair,True,False
+"The incoming owner shall acknowledge receipt of the transferred deposit, with the outgoing owner responsible until that acknowledgement is delivered.",Security deposit,fair,S394,3,risky,fair,False,True
+The tenant shall pay a fresh call-out charge each time the owner's plumber returns to correct the same defective repair.,Maintenance and repairs,risky,S395,5,risky,risky,True,True
+Charges for missing access cards shall reflect actual replacement fees imposed by the building.,Security deposit,fair,S396,4,fair,fair,True,True
+A short visit by one room tenant's relative permits management to restrict all tenants' use of the common kitchen.,Guests and subletting,risky,S397,4,risky,risky,True,True
+The resident may nominate a contact for urgent access during extended travel without disclosing their itinerary.,Landlord access and privacy,fair,S398,1,fair,fair,True,True
+A resident may choose whether to obtain personal contents insurance unless an agreed lawful requirement specifies otherwise.,Property damage and liability,fair,S399,2,fair,fair,True,True
+The tenant shall not undertake alterations to load-bearing walls without the owner and required regulatory approvals.,Maintenance and repairs,fair,S400,2,fair,fair,True,True
+The occupant must certify compliance with all structural safety notices issued in respect of the property even without control over remedial work.,Tenant responsibilities,risky,S401,1,risky,risky,True,True
+A tenant responsible for damaging a shared gate shall pay a reasonable proportion of the repair reflecting their actual contribution.,Property damage and liability,fair,S402,4,fair,fair,True,True
+A quotation obtained from the owner's preferred contractor shall be accepted as the final value of any claimed loss.,Property damage and liability,risky,S403,3,risky,risky,True,True
+For a routine inspection the owner shall give at least one day's notice and arrange an appropriate appointment with the resident.,Landlord access and privacy,fair,S404,5,fair,fair,True,True
+Electronic signatures may be accepted through a method that verifies each party's express agreement.,Dispute resolution and other terms,fair,S405,1,fair,fair,True,True
+The lessor is responsible for arrears incurred before handover of the dwelling.,Utilities and additional charges,fair,S406,1,risky,fair,False,True
+Only the owner shall retain the executed agreement; the tenant's unsigned draft is sufficient for all future reference.,Dispute resolution and other terms,risky,S407,5,risky,fair,True,False
+The owner may discontinue scheduled tank cleaning when contributions from any other unit are outstanding.,Maintenance and repairs,risky,S408,3,risky,risky,True,True
+Approval of an additional occupant is conditional on surrender of all previously negotiated rental concessions regardless of their relevance.,Guests and subletting,risky,S409,2,risky,risky,True,True
+A transfer of the owner's utility subscription to the resident shall carry responsibility for all pre-transfer contractual penalties.,Utilities and additional charges,risky,S410,4,risky,fair,True,False
+Acceptance of an arrears payment plan authorises the owner to add a recurring supervision charge at a later date.,Rent and late fees,risky,S411,3,risky,risky,True,True
+The owner may designate the governing rules of another jurisdiction whenever local requirements would restrict an enforcement action.,Dispute resolution and other terms,risky,S412,4,risky,risky,True,True
+A tenant shall compensate the owner for theft from any other dwelling during periods when the tenant was travelling.,Tenant responsibilities,risky,S413,1,fair,fair,False,False
+Only the resident's share of proven losses in a shared flat shall be recovered from their individually recorded deposit.,Security deposit,fair,S414,2,fair,risky,True,False
+A slip occurring anywhere on the property's common stairs shall be deemed the responsibility of the occupier inviting the injured person.,Property damage and liability,risky,S415,5,risky,risky,True,True
+Windows damaged by extreme weather shall be replaced from tenant funds as the tenant has exclusive possession.,Property damage and liability,risky,S416,2,fair,fair,False,False
+The tenant shall defend the owner against claims arising from the owner's negligent acts whenever those acts concern the premises.,Property damage and liability,risky,S417,1,risky,risky,True,True
+"If a supplied lock becomes unreliable through ordinary wear, the landlord will arrange a suitable replacement and provide working keys.",Maintenance and repairs,fair,S418,3,fair,risky,True,False
+"The resident is liable for any insurer's refusal of coverage, including refusals due to the owner's inaccurate insurance declarations.",Property damage and liability,risky,S419,4,risky,risky,True,True
+The occupier assumes ongoing responsibility for the adequacy of installed fire safety equipment from the day keys are received.,Maintenance and repairs,risky,S420,4,risky,risky,True,True
+The inventory clerk may rearrange personal belongings as needed to obtain unobstructed photographs for the owner's records.,Landlord access and privacy,risky,S421,1,risky,risky,True,True
+A declaration of possible future family use entitles the owner to shorten any previously agreed minimum occupancy period.,Termination and eviction,risky,S422,5,risky,risky,True,True
+Each joint resident must pay the full monthly amount separately whenever another joint tenant's contribution is delayed.,Rent and late fees,risky,S423,2,risky,risky,True,True
+A remediable breach shall be described in writing with reasonable time for rectification before further steps where permitted.,Termination and eviction,fair,S424,3,fair,fair,True,True
+The occupier shall pay the original carpet's full purchase price if replacement becomes necessary during the tenancy.,Property damage and liability,risky,S425,1,risky,risky,True,True
+The tenant's water bill shall be based on the agreed share of the provider's invoice for the relevant period.,Utilities and additional charges,fair,S426,2,fair,risky,True,False
+Photographs for a condition assessment shall focus on relevant fixtures and exclude personal documents wherever practicable.,Landlord access and privacy,fair,S427,3,fair,fair,True,True
+Any action to recover possession shall proceed through the applicable lawful process.,Termination and eviction,fair,S428,4,fair,fair,True,True
+The renewal rate will take effect automatically unless the resident objects within forty-eight hours of a message from the broker.,Rent and late fees,risky,S429,5,risky,risky,True,True
+Replacement of essential fixtures may be deferred indefinitely while the owner compares quotations.,Maintenance and repairs,risky,S430,5,risky,risky,True,True
+An unresolved factual disagreement may be supported by independent documentation and considered through appropriate lawful procedures.,Dispute resolution and other terms,fair,S431,1,fair,fair,True,True
+A resident may ask a trusted person to attend a non-urgent visit on their behalf.,Landlord access and privacy,fair,S432,2,fair,fair,True,True
+A neighbour's objection to an unknown guest shall give management power to refuse the guest all future access without investigation.,Guests and subletting,risky,S433,4,risky,fair,True,False
+Workmanship defects identified within a contractor's warranty shall be referred to that contractor by the appointing party.,Maintenance and repairs,fair,S434,1,fair,fair,True,True
+Damage due to the building settling naturally shall be distinguished from damage resulting from the tenant's alterations.,Property damage and liability,fair,S435,2,fair,risky,True,False
+Amounts received before possession may be treated as booking charges rather than refundable security at the owner's election.,Security deposit,risky,S436,3,risky,risky,True,True
+"A reservation sum is additional to the advance and becomes non-refundable when the owner prepares a draft lease, even if terms materially change.",Security deposit,risky,S437,4,risky,risky,True,True
+"In the event of an accidental breakage, the tenant may propose a qualified repair before replacement is required.",Property damage and liability,fair,S438,4,fair,fair,True,True
+The owner shall arrange treatment for moisture penetrating exterior walls and the tenant shall permit reasonable access.,Maintenance and repairs,fair,S439,5,fair,fair,True,True
+An occupant who borrows communal equipment must fund its replacement if it later fails while held by another user.,Tenant responsibilities,risky,S440,3,risky,risky,True,True
+A communication announcing the owner's intention to recover possession is effective immediately regardless of the notice schedule.,Termination and eviction,risky,S441,2,risky,risky,True,True
+A resident who requests a formal copy of a complaint decision shall bear an additional case-handling fee at a rate established after submission.,Dispute resolution and other terms,risky,S442,4,risky,fair,True,False
+The end-of-tenancy checklist shall reflect the agreed inventory and reasonable standards of cleanliness.,Tenant responsibilities,fair,S443,5,fair,fair,True,True
+The occupant shall indemnify the lessor for losses arising from an electrical fire even if an existing wiring defect caused it.,Property damage and liability,risky,S444,5,risky,fair,True,False
+The lease shall be interpreted consistently with mandatory legal requirements of the property's jurisdiction.,Dispute resolution and other terms,fair,S445,1,risky,fair,False,True
+A shared lobby camera shall be disclosed and positioned so that footage does not capture the interior of private homes.,Landlord access and privacy,fair,S446,2,fair,risky,True,False
+The resident shall avoid excessive noise during the quiet hours notified in advance.,Tenant responsibilities,fair,S447,3,fair,fair,True,True
+A deposit deduction for repainting shall be confined to extraordinary staining or unauthorised alterations requiring restoration.,Security deposit,fair,S448,4,fair,fair,True,True
+Keys may be accepted early while the resident remains liable for vacant periods until the owner's next letting begins without limit.,Termination and eviction,risky,S449,2,risky,risky,True,True
+The security deposit shall equal two months' rent.,Security deposit,fair,P01,1,fair,fair,True,True
+The security deposit shall equal ten months' rent.,Security deposit,risky,P01,1,fair,fair,False,False
+The deposit balance shall be refunded within 30 days of handover.,Security deposit,fair,P02,2,fair,fair,True,True
+The deposit balance shall be refunded within 180 days of handover.,Security deposit,risky,P02,2,fair,fair,False,False
+"Even where repairs are disputed, the undisputed deposit shall be returned on time.",Security deposit,fair,P03,3,fair,fair,True,True
+"Even where repairs are disputed, the undisputed deposit shall be retained indefinitely.",Security deposit,risky,P03,3,fair,fair,False,False
+A reasonable late fee of 2% of the overdue rent applies once after a five-day grace period.,Rent and late fees,fair,P04,4,fair,risky,True,False
+A reasonable late fee of 20% of the overdue rent applies daily after a five-day grace period.,Rent and late fees,risky,P04,4,fair,risky,False,True
+Rent may increase by 5% at renewal with 60 days' written notice.,Rent and late fees,fair,P05,5,fair,fair,True,True
+Rent may increase by 35% at renewal with 60 days' written notice.,Rent and late fees,risky,P05,5,fair,fair,False,False
+Rent stays fixed for the term regardless of changes in the owner's costs.,Rent and late fees,fair,P06,3,risky,risky,False,False
+Rent may rise during the term regardless of any limit in this agreement.,Rent and late fees,risky,P06,3,risky,fair,True,False
+For routine visits the owner shall give 24 hours' notice.,Landlord access and privacy,fair,P07,1,fair,fair,True,True
+For routine visits the owner shall give 5 minutes' notice.,Landlord access and privacy,risky,P07,1,fair,fair,False,False
+The landlord may enter without prior notice only during a genuine emergency.,Landlord access and privacy,fair,P08,1,risky,fair,False,True
+The landlord may enter without prior notice whenever it is reasonable in the landlord's sole opinion.,Landlord access and privacy,risky,P08,1,risky,fair,True,False
+Either party may end the tenancy by giving 60 days' notice.,Termination and eviction,fair,P09,4,fair,fair,True,True
+"The owner may end the tenancy by giving 3 days' notice, while the tenant must give 60.",Termination and eviction,risky,P09,4,risky,risky,True,True
+The tenant may leave early by paying a reasonable fee of one month's rent.,Termination and eviction,fair,P10,2,risky,risky,False,False
+The tenant may leave early by paying a reasonable fee of nine months' rent.,Termination and eviction,risky,P10,2,fair,fair,False,False
+The owner shall repair structural defects even if they appear after handover.,Maintenance and repairs,fair,P11,5,risky,fair,False,True
+The tenant shall repair structural defects even if they existed before handover.,Maintenance and repairs,risky,P11,5,fair,fair,False,False
+The owner shall repair a failed water heater within a reasonable period of three days.,Maintenance and repairs,fair,P12,2,fair,fair,True,True
+The owner shall repair a failed water heater within a reasonable period of ninety days.,Maintenance and repairs,risky,P12,2,fair,fair,False,False
+"The tenant pays for damage caused by their negligence, regardless of when it is discovered.",Property damage and liability,fair,P13,1,risky,fair,False,True
+"The tenant pays for damage caused by any person, regardless of the tenant's negligence.",Property damage and liability,risky,P13,1,risky,risky,True,True
+Replacement cost shall be reasonable and reduced for the item's age.,Property damage and liability,fair,P14,3,fair,fair,True,True
+Replacement cost shall be reasonable and doubled for the item's age.,Property damage and liability,risky,P14,3,fair,fair,False,False
+The occupant pays electricity at the utility's published tariff.,Utilities and additional charges,fair,P15,4,risky,risky,False,False
+The occupant pays electricity at three times the utility's published tariff.,Utilities and additional charges,risky,P15,4,risky,risky,True,True
+A new service charge applies only if the tenant agrees in writing.,Utilities and additional charges,fair,P16,5,risky,fair,False,True
+A new service charge applies even if the tenant objects in writing.,Utilities and additional charges,risky,P16,5,risky,risky,True,True
+Guests may stay  without extra charge.,Guests and subletting,fair,P17,3,risky,fair,False,True
+Guests may not stay even one night without paying an extra charge.,Guests and subletting,risky,P17,3,risky,fair,True,False
+The tenant shall follow reasonable house rules given in writing before signing.,Tenant responsibilities,fair,P18,1,fair,fair,True,True
+The tenant shall follow reasonable house rules created at any later time without notice.,Tenant responsibilities,risky,P18,1,fair,fair,False,False
+Changes to this agreement require the signatures of both parties.,Dispute resolution and other terms,fair,P19,2,fair,fair,True,True
+Changes to this agreement require the signature of the owner alone.,Dispute resolution and other terms,risky,P19,2,risky,fair,True,False
+"Either party may approach a court, even after attempting mediation.",Dispute resolution and other terms,fair,P20,4,risky,fair,False,True
+"Only the owner may approach a court, even after attempting mediation.",Dispute resolution and other terms,risky,P20,4,risky,risky,True,True

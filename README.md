@@ -50,134 +50,65 @@ flowchart TD
     I --> G
 ```
 
-## Experimental Evaluation: Sarvam 105B
+## Evaluation
 
-Tested with and without retrieval on 68 labelled clauses (`test.csv`).
+The studies below use different test sets, so compare numbers only within a table.
 
-| Metric | Without Retrieval | With Retrieval |
+### Model comparison (5-fold cross-validation, 490 clauses)
+
+450 clauses plus 20 contrast pairs (40 clauses), split so that both halves of a pair stay in the same fold. Code: [model_comparison.ipynb](model_comparison.ipynb).
+
+| Model | Accuracy | Macro F1 | Risky precision | Risky recall | Contrast clauses correct | Pairs fully correct |
+|---|---:|---:|---:|---:|---:|---:|
+| TF-IDF + logistic regression | 84% | 0.84 | 0.84 | 0.85 | 20/40 | 2/20 |
+| XLM-RoBERTa (fine-tuned) | 81% | 0.80 | 0.86 | 0.73 | 22/40 | 4/20 |
+
+Both models are close to chance on the contrast clauses, which differ in a key term. This suggests they rely heavily on wording.
+
+![Results](results.png)
+
+Per-category scores are in [results/category_results.csv](results/category_results.csv). Each category has only 46 to 52 clauses.
+
+### Sarvam 105B on the contrast pairs
+
+Sarvam 105B labelled 35 of 40 clauses correctly (15 of 20 pairs). Four of its five errors were risky terms called fair. This is not a like-for-like comparison: the trained models saw other pairs during cross-validation, while Sarvam received a prompt defining "risky". Code: `pairs_eval.py`.
+
+### Multilingual classification with a Sarvam model (50 clauses)
+
+| Language | Accuracy | Risky recall | Fair clauses called risky |
+|---|---:|---:|---:|
+| English | 90% | 100% | 5 |
+| Kannada | 86% | 100% | 7 |
+| Telugu | 86% | 96% | 6 |
+| Tamil | 84% | 96% | 7 |
+| Hindi | 82% | 100% | 9 |
+
+All five languages gave the same label on 36 of 50 clauses, and all five were correct on 34. With 50 clauses, one clause is worth 2 points, so small differences between languages are not meaningful. Translation quality was not separately measured. The base script defining the model and prompt (`multilingual_eval.py`) is not yet in this repository.
+
+### Sarvam 105B with and without retrieval (68 clauses)
+
+| Metric | Without retrieval | With retrieval |
 |---|---:|---:|
 | Precision | 96% | 88% |
 | Recall | 77% | 83% |
-| F1-score (approx.) | 85% | 85% |
-| Skipped predictions | 0 | 0 |
+| F1 (approx.) | 85% | 85% |
 
-Retrieval raised recall by 6 points but lowered precision by 8 points,
-leaving F1 almost unchanged. The prompt was tuned after reviewing mistakes
-on this test set, so these results are not from unseen data. They are not
-directly comparable with the 490-clause model comparison.
+The prompt was tuned after reviewing mistakes on this test set, so these results are not from unseen data.
 
-## Run Locally
+### Meaning sensitivity (paraphrase and flip)
 
-### 1. Install dependencies
+`stage4_sensitivity.py` and `sensitivity_variants.csv` test whether a label stays the same after a paraphrase and changes after the meaning is reversed. Results are not reported here until the result and review files are added.
 
-```bash
-pip install sarvamai streamlit pypdf
-```
+## Label review
 
-If using the repository's maintained dependency file, install it instead:
-
-```bash
-pip install -r requirements.txt
-```
-
-### 2. Configure your API key
-
-Create a `.env` file in the project root:
-
-```env
-SARVAM_API_KEY=your_key
-```
-
-Never commit your API key or `.env` file to GitHub.
-
-### 3. Launch the application
-
-```bash
-python -m streamlit run ui.py
-```
-
-### 4. Run the classification evaluation
-
-```bash
-python evaluate.py
-```
-
-## Project Structure
-
-```text
-fine-print-negotiator/
-├── ui.py
-├── pages/
-│   ├── 1_Full_Report.py
-│   └── 2_Grounded_Check.py
-├── evaluate.py
-├── reference.pdf
-├── test.csv
-├── requirements.txt
-├── .gitignore
-└── README.md
-```
-## Model comparison (5-fold cross-validation, 490 clauses)
-| Model | Macro F1 | Risky recall | Contrast-pair accuracy |
-|---|---|---|---|
-| TF-IDF + logistic regression | 0.84 | 0.84 | 0.50 |
-| XLM-RoBERTa (fine-tuned) | 0.78 | 0.72 | 0.48 |
-
-Both models achieve near-chance accuracy on contrast-pair clauses that differ only in a key contractual term, indicating limited sensitivity to changes in contractual meaning.
-
-Although the dataset contains AI-generated clauses, a representative sample of 50 clauses across 10 contractual categories was manually validated by two reviewers with practical residential tenancy experience in separate households.
-
-### Human Validation and Label Agreement
-
-| Metric | Result |
-|---|---:|
-| Human reviewers | 2 |
-| Validated clauses | 50 |
-| Contractual categories | 10 |
-| Observed agreement | 100% |
-| Cohen's Kappa | 1.00 |
-| Disagreements | 0 |
-
-The recorded annotations demonstrate complete agreement across the validation sample. Professional legal expert validation and improved contrast-pair performance remain areas for future work.
-
-[View Human Validation Dataset](validation.csv)
-
-![Results](results.png)
-### Meaning sensitivity: paraphrase and flip test (Sarvam 105B, English)
-
-Across 20 contrast pairs, TF-IDF assigned the same label to both clauses in 16 pairs, and XLM-RoBERTa did so in 14. The models correctly classified both members of only 2 and 4 pairs, respectively. This suggests that both models often missed changes in wording that altered the assigned risk label.
-
-- Reviewer agreement: 100% (40 of 40)
-- Variants excluded after review: 0
-- Original clause accuracy: 95% (19 of 20)
-
-| Edit | n | Accuracy | Original and variant both correct | Prediction changed |
-|---|---|---|---|---|
-| Paraphrase | 20 | 100% | 95% | 5% (lower is better) |
-| Flip | 20 | 85% | 80% | 80% (higher is better) |
-
-All three errors were fair variants of risky clauses that the model still
-labelled risky (property damage, tenant responsibilities, access and privacy).
-
-Limitations: small sample, English only, and TF-IDF and XLM-RoBERTa
-were not tested on these variants.
-
-### Sarvam 105B on the 40 contrast-pair clauses
-
-Sarvam 105B labelled 35 of 40 clauses correctly (15 of 20 pairs fully
-correct), against 20 of 40 for TF-IDF and 19 of 40 for XLM-RoBERTa. Four of
-its five errors were risky terms called fair. The comparison is not like for
-like: the two trained models saw other pairs during cross-validation, while
-Sarvam received a prompt with a definition of "risky".
-
-
+The dataset is partly or fully AI-generated. Two reviewers checked 50 clauses across 10 categories ([validation.csv](validation.csv)), and their labels match the dataset on all 50. This is reported as a review, not as a blind inter-annotator agreement study or legal expert validation.
 
 ## Future Improvements
 
-- Add many more contrast pairs, especially with different numbers and time limits.
-- Have an independent reviewer label a sample and measure agreement.
+- Add many more contrast pairs where a number or time limit carries the risk.
+- Run a blind labelling study and obtain legal expert review.
+- Check translation quality and expand the multilingual test set.
 - Improve retrieval relevance and reduce false positives.
-- Evaluate separately by clause type and language.
 
 ## Disclaimer
 
